@@ -28,7 +28,24 @@
 | 17  | What improvements would you make?                                                                                                                          | Gather improvement ideas                   |
 
 
-
+- ### *Daniela Echavarria - CityLink:*
+|Q# | Question | Purpose|
+|-- | -- | --|
+|1 | What made you choose that transport option the last time you traveled? | Understand the main decision-making factor for transport choice|
+|2 | How did you feel about the price and travel time? | Assess perception of value and satisfaction|
+|3 | When you mentioned [specific problem], how did it impact your plans? | Understand the real impact of problems on travel experience|
+|4 | You said you value comfort—what does comfort mean for you? More space, fewer stops, friendly driver? | Explore what comfort means to the interviewee|
+|5 | If you could change one thing about your usual travel option, what would it be? | Identify opportunities for improvement|
+|6 | You mentioned delays—how often does that happen to you? | Measure frequency of punctuality issues|
+|7 | If your transport is late, what do you usually do while you wait? | Learn how the user manages unexpected situations|
+|8 | When you choose a driver or company, what’s the main factor you consider first? | Identify the top priority in service selection|
+|9 | Have you ever wished there was a direct ride to your destination at the time you needed? | Detect demand for direct routes and flexible schedules|
+|10 | You mentioned safety—what kind of safety measures would make you feel more confident traveling with someone? | Identify safety expectations|
+|11 | When you said the price was too high, what would have been a fair price for you? | Obtain reference prices considered acceptable|
+|12 | If a driver was going to your destination and had an empty seat, how would you like to be contacted about it? | Determine preferred communication channel|
+|13 | What makes you trust or not trust someone offering a ride? | Identify trust and distrust factors|
+|14 | Have you ever had an unexpected positive experience with a driver or transport service? | Discover elements that create memorable experiences|
+|15 | If this app existed already, what would be the number one thing it would need for you to use it? | Identify the most important feature for adoption|
 
 ## Interview Summary
 
@@ -37,6 +54,24 @@
 Daniela Garcia Barona, a 22-year-old student, shared her university experiences, noting that extensive coursework sometimes overwhelms her and impacts her social. She primarily uses social media for entertainment and university-related information, attending events like "Relaja" after friends informed her, rather than official advertisements. Daniela suggested that university community pages improve by avoiding "hate posts" and adding descriptions to posts to facilitate easier searching, as she finds it challenging to locate specific information on them.
 - [Link to hihglights of the interview](https://www.youtube.com/watch?v=J9qrgay3hAI&ab_channel=ManuelG%C3%B3mez)
 - [Link to the complete interview](https://youtu.be/1EHw31nPQFY)
+
+- ### *Daniela Echavarria - CityLink:*
+
+<audio controls>
+  <source src="https://uniandes-my.sharepoint.com/:u:/g/personal/d_echavarria_uniandes_edu_co/EVIB6DyJcBxFnmoYITX5KL8B5uOelm-Pc_Rd-GPZGqQopQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iWdbeY" type="audio/mpeg">
+  Tu navegador no soporta audio.
+</audio>
+Interviewer: You mentioned earlier… when was the last time you traveled to another city?
+Interviewee: The last time I traveled to another city was about… a month ago? Yes.
+Interviewer: How often do you actually travel, or at least to Pamplona?
+Interviewee: Yes, yes, a few times. It was because a friend conveniently was going too and could give me a ride.
+Interviewer: And that trip with your friend, was it by car?
+Interviewee: Ah, well… I’ve also traveled with family several times, because it’s a long route. So, during the trip, part of the plan is that the driver, who is from the Canary Islands, talks and plays good music on the radio. We talk while driving, and we stop somewhere to eat or rest. That makes the trip better. We even plan to stop at certain points to have a meal and stretch, so the trip feels nicer. For example, from Pamplona to Bucaramanga, or from Pamplona to Bogotá.
+Interviewer: And in terms of cost?
+Interviewee: Cost also matters, because taking the bus is much more expensive, especially if you compare it with going by carpool. The difference is big—more or less, it depends on the season. If you buy the ticket in advance, it can be cheaper, but if you’re traveling with a pet, it’s more complicated. In contrast, in a car you don’t have that problem, and it’s much more comfortable and faster. Also, since it’s a trip with someone you know, you can talk along the way, which is different from being on a bus with strangers. There’s also more flexibility to stop or change the route if needed.
+Interviewer: And do you prefer traveling with friends or family?
+Interviewee: Yes, I prefer going with friends or family, in the car of someone I know. It’s more comfortable and enjoyable.
+
 
 
 ## Identified Situations
