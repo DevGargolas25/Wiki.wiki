@@ -71,9 +71,15 @@ Interviewee: Cost also matters, because taking the bus is much more expensive, e
 Interviewer: And do you prefer traveling with friends or family?
 Interviewee: Yes, I prefer going with friends or family, in the car of someone I know. It’s more comfortable and enjoyable.
 
-
-
 ## Identified Situations
+### **Manuel Gómez - LaCabra Blog**
+- Inefficient search functionality: Students struggle to locate previously seen posts, leading to frustration and abandonment of the search.
+
+- Low content relevance: Community pages often contain posts unrelated to academic or university needs, reducing their value as problem-solving tools.
+
+- Prevalence of negative content: The presence of “hate posts” creates a less constructive environment and discourages engagement.
+
+- User-driven improvement suggestions: Adding short descriptions to posts and moderating harmful content could enhance search efficiency and overall platform usefulness.
 
 ## Journey Maps
 
