@@ -57,10 +57,8 @@ Daniela Garcia Barona, a 22-year-old student, shared her university experiences,
 
 - ### *Daniela Echavarria - CityLink:*
 
-<audio controls>
-  <source src="https://uniandes-my.sharepoint.com/:u:/g/personal/d_echavarria_uniandes_edu_co/EVIB6DyJcBxFnmoYITX5KL8B5uOelm-Pc_Rd-GPZGqQopQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iWdbeY" type="audio/mpeg">
-  Tu navegador no soporta audio.
-</audio>
+[🎧 Listen to Full Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/d_echavarria_uniandes_edu_co/EXou_CImG5ZPsvODyr56A4wB6uDIPy_vLdq0Zonp0qKOgQ?e=SNjuYN)
+[🎧 Listen to the shorter version Interview](https://uniandes-my.sharepoint.com/:u:/g/personal/d_echavarria_uniandes_edu_co/EVIB6DyJcBxFnmoYITX5KL8B5uOelm-Pc_Rd-GPZGqQopQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iWdbeY)
 Interviewer: You mentioned earlier… when was the last time you traveled to another city?
 Interviewee: The last time I traveled to another city was about… a month ago? Yes.
 Interviewer: How often do you actually travel, or at least to Pamplona?
