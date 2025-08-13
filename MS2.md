@@ -35,8 +35,8 @@
 - ### **Manuel Gómez - LaCabra blog:**
 
 Daniela Garcia Barona, a 22-year-old student, shared her university experiences, noting that extensive coursework sometimes overwhelms her and impacts her social. She primarily uses social media for entertainment and university-related information, attending events like "Relaja" after friends informed her, rather than official advertisements. Daniela suggested that university community pages improve by avoiding "hate posts" and adding descriptions to posts to facilitate easier searching, as she finds it challenging to locate specific information on them.
-Link to hihglights of the interview:
-Link to the complete interview: 
+- Link to hihglights of the interview:
+- [Link to the complete interview](https://youtu.be/1EHw31nPQFY)
 
 
 ## Identified Situations
