@@ -48,6 +48,20 @@
 |14 | Have you ever had an unexpected positive experience with a driver or transport service? | Discover elements that create memorable experiences|
 |15 | If this app existed already, what would be the number one thing it would need for you to use it? | Identify the most important feature for adoption|
 
+
+- ### *Carlos Medina - digital ID:*
+| Q# | Question | Purpose |
+|----|----------|---------|
+| 1  | Can you tell me your name? | Identify participant |
+| 2  | What is your usual process to enter the university? | Understand the usual entry process |
+| 3  | Where do you usually keep your student ID card and how do you use it to get in? | Identify storage habits and usage patterns |
+| 4  | What happens when you can’t find your card quickly? | Understand the impact of delays |
+| 5  | How do you feel when there’s a line behind you and you can’t find your card? | Explore emotional response under pressure |
+| 6  | How important is it for you that the entry is quick and contactless? | Identify priorities in the entry experience |
+| 7  | What do you usually do when you forget your card at the entrance? | Learn problem-solving strategies |
+| 8  | How much time have you lost because of this? | Quantify the time impact |
+| 9  | Has this ever made you late to a class? | Measure consequences of the issue |
+
 ## Interview Summary
 
 - ### **Manuel Gómez - LaCabra blog:**
@@ -72,6 +86,12 @@ Interviewee: Cost also matters, because taking the bus is much more expensive, e
 Interviewer: And do you prefer traveling with friends or family?
 Interviewee: Yes, I prefer going with friends or family, in the car of someone I know. It’s more comfortable and enjoyable.
 
+- ### **Carlos Medina - digital ID:**
+- [🎧 Listen to the shorter version Interview](https://drive.google.com/file/d/1Dm7PSomupSp4kV0Um6o_kQKPUheKCC8e/view?usp=sharing)
+
+Sofía Pineda Jiménez, a university student, usually enters campus using her student ID card, which she keeps in the pockets of her bags or pants and is always checking to make sure it’s still there. When she can’t find it quickly, she loses time searching, and sometimes that has made her late to class. She knows there’s an app that generates a QR code for entry, but she says it’s a bit tedious to use. When there’s a line behind her and she can’t find her card, she feels pressured, frustrated, and uncomfortable because people are waiting. She doesn’t mind if the entry is contactless or not, but speed is very important to her since transportation in Bogotá is unpredictable and she often arrives just in time. If she forgets her card, she usually steps aside and asks a security guard how to get in, and they confirm she’s a student and suggest using the QR code from the app. The most time she’s lost because of this is about 10 minutes, and she says it has made her late to class more than once.
+
+
 ## Identified Situations
 ### **Manuel Gómez - LaCabra Blog**
 - Inefficient search functionality: Students struggle to locate previously seen posts, leading to frustration and abandonment of the search.
@@ -94,6 +114,20 @@ His preferences seem motivated by the desire for comfort, flexibility, and the e
 
 4. Who is involved in the situation?
 The main person is an adult who has experience traveling both by public transportation and private car, likely living in a medium or small city. His travel companions are usually friends, family members, or trusted drivers who occasionally offer rides. On some occasions, he may travel with other passengers in carpooling arrangements, although he prefers familiar company. He appears to be sociable, practical, and focused on comfort and personalization rather than standardized transportation services.
+
+- ### **Carlos Medina - digital ID:**
+
+1. What is somebody doing in a particular situation?
+She’s explaining how it usually is for her to enter the university with her student ID card. She says where she keeps it, how she’s always touching it to check it’s still there, what happens when she can’t find it fast, and what she does if she forgets it. She also mentions the app with a QR code, but says it’s kind of annoying to use.
+
+2. How is she behaving and how is she doing the observed actions?
+She’s careful with the card, always keeping it close, but when she can’t find it right away she gets stressed and frustrated, especially if there’s a line behind her. She usually arrives early, but still loses time either looking for the card or asking security what to do. You can tell she feels pressure in those moments.
+
+3. Why is she doing that in such a particular way?
+Because the card is the only way to get in fast, and transportation in Bogotá is super unpredictable. Sometimes she gets to campus just in time, so speed matters more than if it’s contactless or not. The frustration comes from losing minutes that can make her late to class.
+
+4. Who is involved in the situation?
+It’s mainly the student who’s trying to get in, but also the security guards who check she’s actually a student and help her if she forgot the card. And the people in line behind her, who make her feel that extra pressure to hurry up.
 
 ## Journey Maps
 
