@@ -128,7 +128,31 @@ Sofía Pineda Jiménez, a university student, usually enters campus using her st
 
 Esteban, a 21-year-old Systems and Computing Engineering student, reports that university life is generally positive but notes recent crowding due to many newcomers. He occasionally attends events like FOPRE, a gastronomic fair, learning about them through social media, flyers, and banners. For needs such as finding a roommate, he relies on friends, WhatsApp groups, and unofficial university “gossip” pages, which he mainly follows for entertainment but also sees as potential community problem-solving tools. However, he finds these pages inefficient—hard to search, slow to post urgent requests, and requiring indirect contact through admins—suggesting improvements in direct communication, faster moderation, and better organization of content.
 - [Link to hihglights of the interview](https://drive.google.com/file/d/1S-T1TTw_CAv1urkHl9jx5s1t6w_W7cDF/view?usp=drive_link)
-- [Link to the complete interview](https://drive.google.com/file/d/17yUptqjIaazMIJsiiL6JHQ-qNojhrnEs/view?usp=drive_link)
+- [Link to the complete interview](https://drive.google.com/file/d/17yUptqjIaazMIJsiiL6JHQ-qNojhrnEs/view?usp=drive_link) 
+- ### **Kalia Gonzalez - Brigade app:** 
+- [Listen the full interview] (https://uniandes-my.sharepoint.com/:v:/r/personal/k_gonzalezj_uniandes_edu_co/Documents/Aplicaciones/Video%20de%20WhatsApp%202025-08-11%20a%20las%2013.47.11_38e36970.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HuruZc) 
+- [Listen the short interview] (https://uniandes-my.sharepoint.com/:v:/r/personal/k_gonzalezj_uniandes_edu_co/Documents/Aplicaciones/Video%20de%20WhatsApp%202025-08-11%20a%20las%2013.47.11_38e36970.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=yL6fSu) 
+Transcription of the full interview: 
+Good afternoon, I’m Kalia González, and today we have with us Sergio Castaño, who was a brigade member at the university for one year. The purpose of this interview is to learn about the different actions and protocols that the student brigade group must follow to handle any emergency situation, and also to find out whether we, as students, have the duty to know how to react in high-risk situations. Sergio, before we begin, do I have your permission to record the interview? 
+ Yes, of course. 
+Alright, then let’s begin. What is a brigade protocol like when an emergency occurs? 
+ Well, normally the first thing is to assess the situation. Before approaching, we look in all directions to see if it’s safe to get closer and what’s going on, so we can start planning what to do next. If it’s a fire, landslide, earthquake—making sure everything is safe, that the event is over, and where exactly it’s happening—so we can approach. 
+First, before even getting close to any problem, it has to be safe for us. We can’t throw ourselves into a situation; that’s not right. And, well, if it’s to assist someone who, say, had an epileptic seizure or something like that, and it’s safer, then we get closer to help depending on the case. 
+ Ok, great. 
+Do you have any experience, while being in the brigade, that you’d like to share? 
+ No, I didn’t really have the chance; nothing serious happened where I could help. Sometimes it happens that you’re in class and they ask who’s free, but it never happened to me. Mostly it was just training and drills. 
+ Ok, and in the case that, for example, a student has to take action in a risky situation, what do you think about that—when a student is with someone and they’re not part of the brigade? 
+ Well, normally before the brigade arrives or even when we do arrive, if we get there quickly—the first thing we ask, or rather tell, a student to do is, because in a shock situation they might be lost, we tell them to go and call 0000 from any university phone or press one of the red emergency buttons—not the fire ones, but an actual red button. And normally, since we work in teams of at least two to handle emergencies, one of us goes to the person or, if it’s an earthquake, we decide how to divide up tasks. But the main thing is to inform the central office by calling that number, so they can assess the situation and send whoever is needed to help. 
+Ok, and on a scale from 1 to 5, how much do you think university students know about how to react in such situations? 
+ I’d say around 2–3. I imagine most, given the level of education, know basic protocols—like in an earthquake, don’t go near windows, move to a safe place, start evacuating the building, go to the green zones, and so on. But maybe not so much on the human side—like panic attacks, epileptic seizures, someone fainting from lack of food. Those situations are less common. Earthquakes, for example, have happened in the last year, so we’re more familiar with them, but personal emergencies happen less often. 
+Ok, and do you think that if people know how to act in risky situations, it would help the brigade in their protocol? 
+ I think it would help, but mainly, in Colombia we don’t really have paramedics for first aid. More than intervening medically—because you can’t give medical treatment unless qualified—it would help if they knew the basics, like checking the pulse, making sure the person is conscious, and especially calling to inform the qualified personnel. That would support the work a lot. 
+But do you still think students should at least know something basic for these situations? 
+ Yes, I’d say it’s necessary. Of course, you have to accept the risk that if something goes wrong, you take responsibility. That’s why I mentioned basic things—because with CPR and so on, if done incorrectly, the person who intervened could be held responsible. But with the basics, I think it would help a lot. And it’s also not bad to know more, because it might happen that you’re talking to someone and you need to perform CPR or other actions. 
+And last question: right now there’s the main phone number you mentioned to make the emergency call. If you had the chance to change that protocol, what would you change to make it more efficient and help students act better? 
+ Well, I’m not sure I’d change the protocol, but maybe inform students earlier, because many don’t know about the red button or the call number. For example, if we’re not near a classroom or a phone and I had to call right away, I could call the university number and then the extension—but many don’t know that number either. So maybe having the red button directly on their phone would be useful, like a quick-dial line, or just having more information available—maybe an infographic they have to see, or a basic course so they know how to act in these situations. 
+So the most important thing is that students at least know the number for the brigade and have prior information on how to act. Yes, of course keeping calm is complicated, but they can still report the situation so the DECA team or the brigade can determine what to do and have control over it. Above all, having the information helps to respond faster.  
+Ok, perfect, thank you very much for your time, Sergio.
 
 
 ## Identified Situations
@@ -179,7 +203,29 @@ He is talking in a relaxed manner, however you can tell a certain tone of frustr
 He has interacted with the pages in a mostly detached manner, as he uses them mostly to find entertainment in the gossip that is posted. This is why he is mostly calm, as he hasn't really faced the difficulties that he stated as he hasn't had any necessities that have required him to face these issues.
 
 4. Who is involved in the situation?
-The person that is involved the most is the interviewee, Esteban, a 21 year old student that is being interviewed. The interviewer is less involved as he does not speak that frequently and only asks questions.
+The person that is involved the most is the interviewee, Esteban, a 21 year old student that is being interviewed. The interviewer is less involved as he does not speak that frequently and only asks questions. 
+- ### **Kalia Gonzalez - Brigade app:** 
+Situation-1 : Assessing Safety Before Intervening  
+What?: Verify the surroundings before approaching the emergency (fire, earthquake, landslide, etc.) . 
+How ?: Look in all directions, confirm that the event has ended, identify the exact location and any residual risks before acting. 
+Why ?: The safety of the brigadier and the team is a priority to prevent rescuers from becoming victims themselves. 
+Who ?: Brigadiers. 
+Situation-2 : Triggering the Alert and Notifying the Command Center   
+What?: Use the university phone ( 0000) or press the red emergency button to report the situation  
+How ?: Assign someone to call or activate the alarm while others assist at the scene; follow the reporting protocol  
+Why ?: A quick and coordinated response depends on the emergency command center receiving timely information  
+Who ?: Students near the incident and  brigadiers. 
+Situation-3 : Basic Intervention in Medical Cases 
+What?: Provide basic assistance (check pulse, consciousness) and remain calm until qualified personnel arrive   
+How ?: Follow basic first aid protocols without exceeding the helper’s level of training; avoid risky practices such as improperly performed CPR  
+Why ?: Even without specialized medical treatment, initial actions can save lives  
+Who ?: Brigadiers  and personnel with first aid knowledge 
+Situation-4 : Improving Student Information and Preparedness 
+What?: Implement strategies to ensure everyone knows the brigade’s phone number, how to use the red button, and basic response actions   
+How ?: Create infographics, short trainings, drills, and technological options  
+Why ?: Many students are unaware of key protocols, which delays the response and increases risk 
+Who ?: University students and  student brigade 
+
 
 ## Journey Maps
 
