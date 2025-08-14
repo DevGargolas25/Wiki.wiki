@@ -62,6 +62,28 @@
 | 8  | How much time have you lost because of this? | Quantify the time impact |
 | 9  | Has this ever made you late to a class? | Measure consequences of the issue |
 
+- ### *Juan Pablo Castro - LaCabra blog:*
+
+| Q#  | Question                                                                                                                                                  | Purpose                                  |
+|-----|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
+| 1   | How are you?                                                                                                                                              | Build rapport                            |
+| 2   | What is your name and age?                                                                                                                                 | Identify participant                     |
+| 3   | What role do you fulfill in the university?                                                                                                               | Understand perspective                    |
+| 4   | How is university going for you?                                                                                                                          | Gauge satisfaction                        |
+| 5   | Is there anything lacking in your university life?                                                                                                        | Identify unmet needs                      |
+| 6   | Do you usually go to university events?                                                                                                                   | Learn engagement level                    |
+| 7   | Describe recent events and how you found out.                                                                                                             | Understand information channels           |
+| 8   | How do you solve problems like finding a roommate?                                                                                                        | Explore problem-solving methods           |
+| 9   | Do you usually use social media?                                                                                                                           | Check platform relevance                  |
+| 10  | Do you follow confession-type pages?                                                                                                                       | Confirm familiarity                        |
+| 11  | Why do you follow these pages?                                                                                                                             | Identify motivations                       |
+| 12  | Any other uses for these pages?                                                                                                                            | Explore alternative uses                   |
+| 13  | Have you searched for a specific post? How was it?                                                                                                         | Assess search experience                   |
+| 14  | Why search for specific posts?                                                                                                                             | Identify search motivations                 |
+| 15  | Can these pages solve community problems? How?                                                                                                            | Measure problem-solving potential          |
+| 16  | Where are these pages failing?                                                                                                                             | Find weaknesses                            |
+| 17  | What improvements would you make?                                                                                                                          | Gather improvement ideas                   |
+
 ## Interview Summary
 
 - ### **Manuel Gómez - LaCabra blog:**
@@ -90,6 +112,12 @@ Interviewee: Yes, I prefer going with friends or family, in the car of someone I
 - [🎧 Listen to the shorter version Interview](https://drive.google.com/file/d/1Dm7PSomupSp4kV0Um6o_kQKPUheKCC8e/view?usp=sharing)
 
 Sofía Pineda Jiménez, a university student, usually enters campus using her student ID card, which she keeps in the pockets of her bags or pants and is always checking to make sure it’s still there. When she can’t find it quickly, she loses time searching, and sometimes that has made her late to class. She knows there’s an app that generates a QR code for entry, but she says it’s a bit tedious to use. When there’s a line behind her and she can’t find her card, she feels pressured, frustrated, and uncomfortable because people are waiting. She doesn’t mind if the entry is contactless or not, but speed is very important to her since transportation in Bogotá is unpredictable and she often arrives just in time. If she forgets her card, she usually steps aside and asks a security guard how to get in, and they confirm she’s a student and suggest using the QR code from the app. The most time she’s lost because of this is about 10 minutes, and she says it has made her late to class more than once.
+
+- ### **Juan Pablo Castro- LaCabra blog:**
+
+Esteban, a 21-year-old Systems and Computing Engineering student, reports that university life is generally positive but notes recent crowding due to many newcomers. He occasionally attends events like FOPRE, a gastronomic fair, learning about them through social media, flyers, and banners. For needs such as finding a roommate, he relies on friends, WhatsApp groups, and unofficial university “gossip” pages, which he mainly follows for entertainment but also sees as potential community problem-solving tools. However, he finds these pages inefficient—hard to search, slow to post urgent requests, and requiring indirect contact through admins—suggesting improvements in direct communication, faster moderation, and better organization of content.
+- [Link to hihglights of the interview](https://drive.google.com/file/d/1S-T1TTw_CAv1urkHl9jx5s1t6w_W7cDF/view?usp=drive_link)
+- [Link to the complete interview](https://drive.google.com/file/d/17yUptqjIaazMIJsiiL6JHQ-qNojhrnEs/view?usp=drive_link)
 
 
 ## Identified Situations
@@ -128,6 +156,19 @@ Because the card is the only way to get in fast, and transportation in Bogotá i
 
 4. Who is involved in the situation?
 It’s mainly the student who’s trying to get in, but also the security guards who check she’s actually a student and help her if she forgot the card. And the people in line behind her, who make her feel that extra pressure to hurry up.
+
+### **Juan Pablo Castro - LaCabra Blog**
+1. What is somebody doing in a particular situation?
+The interviewee is discussing how he is interacting with social media pages that focus on gossip but also work as community problem solving tools. The interviewee makes observation on how these pages can be useful but also lack coordination and organization and therefor can be somewhat inefficient. The interviewee then makes remarks on how this could be solved by using a different medium to make the posts in a more organized manner.
+
+2. How is he behaving and how is he doing the observed actions?
+He is talking in a relaxed manner, however you can tell a certain tone of frustration when talking about the problems he has faced with the pages. On the other hand, you can tell he is not deeply affected by the problem, and is mostly calm when talking about the subject.
+
+3. Why is he doing that in such a particular way?
+He has interacted with the pages in a mostly detached manner, as he uses them mostly to find entertainment in the gossip that is posted. This is why he is mostly calm, as he hasn't really faced the difficulties that he stated as he hasn't had any necessities that have required him to face these issues.
+
+4. Who is involved in the situation?
+The person that is involved the most is the interviewee, Esteban, a 21 year old student that is being interviewed. The interviewer is less involved as he does not speak that frequently and only asks questions.
 
 ## Journey Maps
 
