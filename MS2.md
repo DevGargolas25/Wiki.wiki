@@ -4,6 +4,7 @@
 - Student brigade
 - Tutormatching
 - LaCabra blog
+- CityLink
 ## Interview Structures
 - ### *Manuel Gómez - LaCabra blog:*
 
@@ -80,6 +81,19 @@ Interviewee: Yes, I prefer going with friends or family, in the car of someone I
 - Prevalence of negative content: The presence of “hate posts” creates a less constructive environment and discourages engagement.
 
 - User-driven improvement suggestions: Adding short descriptions to posts and moderating harmful content could enhance search efficiency and overall platform usefulness.
+
+### **Daniela Echavarria - CityLink**
+1. What is somebody doing in a particular situation?
+The interviewee is describing an intercity travel experience, mainly trips to Pamplona. He recounts traveling in a private car with friends or family, making stops to eat or rest, listening to music along the way, and talking with the driver or other companions. He also mentions specific places they stop, such as Barbosa or Bucaramanga, and compares this experience with traveling by bus.
+
+2. How is he behaving and how is he doing the observed actions?
+He talks in a relaxed, conversational tone, sharing personal anecdotes and making casual comparisons with public transport. His description shows that he finds traveling by car more comfortable, flexible, and enjoyable than the bus. He emphasizes the freedom to choose when to stop, the ability to take pets, and the pleasure of listening to music or having conversations during the trip. There’s no indication of stress or discomfort — instead, the tone reflects positive associations and enjoyment.
+
+3. Why is he doing that in such a particular way?
+His preferences seem motivated by the desire for comfort, flexibility, and the enjoyment of spending time with trusted companions. Traveling by car offers him more control over the route, rest stops, and travel pace, which he values over the cost considerations. Even though it can be more expensive than the bus, he perceives it as faster, more efficient, and more enjoyable, which aligns with his need for convenience and a personalized travel experience.
+
+4. Who is involved in the situation?
+The main person is an adult who has experience traveling both by public transportation and private car, likely living in a medium or small city. His travel companions are usually friends, family members, or trusted drivers who occasionally offer rides. On some occasions, he may travel with other passengers in carpooling arrangements, although he prefers familiar company. He appears to be sociable, practical, and focused on comfort and personalization rather than standardized transportation services.
 
 ## Journey Maps
 
