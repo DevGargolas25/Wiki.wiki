@@ -132,6 +132,7 @@ Esteban, a 21-year-old Systems and Computing Engineering student, reports that u
 - ### **Kalia Gonzalez - Brigade app:** 
 - [Listen the full interview](https://uniandes-my.sharepoint.com/:v:/r/personal/k_gonzalezj_uniandes_edu_co/Documents/Aplicaciones/Video%20de%20WhatsApp%202025-08-11%20a%20las%2013.47.11_38e36970.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HuruZc) 
 - [Listen the short interview](https://uniandes-my.sharepoint.com/:v:/r/personal/k_gonzalezj_uniandes_edu_co/Documents/Aplicaciones/Video%20de%20WhatsApp%202025-08-11%20a%20las%2013.47.11_38e36970.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=yL6fSu) 
+
 Transcription of the full interview: 
 Good afternoon, I’m Kalia González, and today we have with us Sergio Castaño, who was a brigade member at the university for one year. The purpose of this interview is to learn about the different actions and protocols that the student brigade group must follow to handle any emergency situation, and also to find out whether we, as students, have the duty to know how to react in high-risk situations. Sergio, before we begin, do I have your permission to record the interview? 
  Yes, of course. 
