@@ -130,8 +130,8 @@ Esteban, a 21-year-old Systems and Computing Engineering student, reports that u
 - [Link to hihglights of the interview](https://drive.google.com/file/d/1S-T1TTw_CAv1urkHl9jx5s1t6w_W7cDF/view?usp=drive_link)
 - [Link to the complete interview](https://drive.google.com/file/d/17yUptqjIaazMIJsiiL6JHQ-qNojhrnEs/view?usp=drive_link) 
 - ### **Kalia Gonzalez - Brigade app:** 
-- [Listen the full interview] (https://uniandes-my.sharepoint.com/:v:/r/personal/k_gonzalezj_uniandes_edu_co/Documents/Aplicaciones/Video%20de%20WhatsApp%202025-08-11%20a%20las%2013.47.11_38e36970.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HuruZc) 
-- [Listen the short interview] (https://uniandes-my.sharepoint.com/:v:/r/personal/k_gonzalezj_uniandes_edu_co/Documents/Aplicaciones/Video%20de%20WhatsApp%202025-08-11%20a%20las%2013.47.11_38e36970.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=yL6fSu) 
+- [Listen the full interview](https://uniandes-my.sharepoint.com/:v:/r/personal/k_gonzalezj_uniandes_edu_co/Documents/Aplicaciones/Video%20de%20WhatsApp%202025-08-11%20a%20las%2013.47.11_38e36970.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HuruZc) 
+- [Listen the short interview](https://uniandes-my.sharepoint.com/:v:/r/personal/k_gonzalezj_uniandes_edu_co/Documents/Aplicaciones/Video%20de%20WhatsApp%202025-08-11%20a%20las%2013.47.11_38e36970.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=yL6fSu) 
 Transcription of the full interview: 
 Good afternoon, I’m Kalia González, and today we have with us Sergio Castaño, who was a brigade member at the university for one year. The purpose of this interview is to learn about the different actions and protocols that the student brigade group must follow to handle any emergency situation, and also to find out whether we, as students, have the duty to know how to react in high-risk situations. Sergio, before we begin, do I have your permission to record the interview? 
  Yes, of course. 
@@ -205,22 +205,25 @@ He has interacted with the pages in a mostly detached manner, as he uses them mo
 4. Who is involved in the situation?
 The person that is involved the most is the interviewee, Esteban, a 21 year old student that is being interviewed. The interviewer is less involved as he does not speak that frequently and only asks questions. 
 - ### **Kalia Gonzalez - Brigade app:** 
-Situation-1 : Assessing Safety Before Intervening  
+1.Assessing Safety Before Intervening  
 What?: Verify the surroundings before approaching the emergency (fire, earthquake, landslide, etc.) . 
 How ?: Look in all directions, confirm that the event has ended, identify the exact location and any residual risks before acting. 
 Why ?: The safety of the brigadier and the team is a priority to prevent rescuers from becoming victims themselves. 
 Who ?: Brigadiers. 
-Situation-2 : Triggering the Alert and Notifying the Command Center   
+
+2.Triggering the Alert and Notifying the Command Center   
 What?: Use the university phone ( 0000) or press the red emergency button to report the situation  
 How ?: Assign someone to call or activate the alarm while others assist at the scene; follow the reporting protocol  
 Why ?: A quick and coordinated response depends on the emergency command center receiving timely information  
 Who ?: Students near the incident and  brigadiers. 
-Situation-3 : Basic Intervention in Medical Cases 
+
+3.Basic Intervention in Medical Cases 
 What?: Provide basic assistance (check pulse, consciousness) and remain calm until qualified personnel arrive   
 How ?: Follow basic first aid protocols without exceeding the helper’s level of training; avoid risky practices such as improperly performed CPR  
 Why ?: Even without specialized medical treatment, initial actions can save lives  
 Who ?: Brigadiers  and personnel with first aid knowledge 
-Situation-4 : Improving Student Information and Preparedness 
+
+4.Improving Student Information and Preparedness 
 What?: Implement strategies to ensure everyone knows the brigade’s phone number, how to use the red button, and basic response actions   
 How ?: Create infographics, short trainings, drills, and technological options  
 Why ?: Many students are unaware of key protocols, which delays the response and increases risk 
