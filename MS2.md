@@ -62,6 +62,17 @@
 | 8  | How much time have you lost because of this? | Quantify the time impact |
 | 9  | Has this ever made you late to a class? | Measure consequences of the issue |
 
+- ### *Kalia Gonzalez - Brigade app:* 
+|Q#| Questions | Purpose | 
+|--|-----------|---------| 
+|1 | What is a brigade protocol like when an emergency occurs | Understand the process to help people in high-risk situation | 
+|2 | Do you have any experience, while being in the brigade, that you’d like to share | To see if they need some help based on the experience | 
+|3 | For example, a student has to take action in a risky situation, what do you think about that—when a student is with someone and they’re not part of the brigade? | To know if the students should know the basic strategies on a risk situation | 
+|4 | From 1 to 5, how much do you think university students know about how to react in such situations | Understand the level of knowledge of the students| 
+|5 | Do you think that if people know how to act in risky situations, it would help the brigade in their protocol? | Understand the impact about knowing the protocol at the brigade group | 
+|6 | Do you still think students should at least know something basic for these situations | Identify the basic steps that a pearson should know in high risk | 
+|7 | Right now there’s the main phone number you mentioned to make the emergency call. If you had the chance to change that protocol, what would you change to make it more efficient and help students act better? | Understand the actual protocol and see if they are agree with that |
+
 - ### *Juan Pablo Castro - LaCabra blog:*
 
 | Q#  | Question                                                                                                                                                  | Purpose                                  |
