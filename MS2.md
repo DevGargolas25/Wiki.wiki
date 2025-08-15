@@ -177,7 +177,7 @@ Ok, perfect, thank you very much for your time, Sergio.
 - **I was instructed not to upload a transcript because my interview is originally done in english**
 
 ## Identified Situations
-### **Manuel Gómez - LaCabra Blog**
+-### **Manuel Gómez - LaCabra Blog**
 - **What is somebody doing in a particular situation?**: The interviewee discusses her use of social media, specifically Instagram pages related to university life and the student community. Daniela explains that these pages often deviate from their intended community focus, offering more gossip and, at times, hate posts instead of valuable insights. She also notes that contacting the page administrators is a tedious process due to the sheer amount of daily request that they get. When a request is finally posted, it becomes difficult for followers to keep track due to poor organization and the challenge of finding posts after their initial publication.
 
 - **How is she behaving and how is she performing the observed actions?**: Daniela speaks openly about these problems in a relaxed tone, as she does not use these pages frequently and has never needed to publish anything herself.
@@ -195,7 +195,7 @@ Ok, perfect, thank you very much for your time, Sergio.
 
 - User-driven improvement suggestions: Adding short descriptions to posts and moderating harmful content could enhance search efficiency and overall platform usefulness.
 
-### **Daniela Echavarria - CityLink**
+-### **Daniela Echavarria - CityLink**
 | S# | What | How | Why | Who |
 |----|------|-----|-----|-----|
 | 1 |The interviewee is describing an intercity travel experience, mainly trips to Pamplona. He recounts traveling in a private car with friends or family, making stops to eat or rest, listening to music along the way, and talking with the driver or other companions. He also mentions specific places they stop, such as Barbosa or Bucaramanga, and compares this experience with traveling by bus. |He talks in a relaxed, conversational tone, sharing personal anecdotes and making casual comparisons with public transport. His description shows that he finds traveling by car more comfortable, flexible, and enjoyable than the bus. He emphasizes the freedom to choose when to stop, the ability to take pets, and the pleasure of listening to music or having conversations during the trip. There’s no indication of stress or discomfort — instead, the tone reflects positive associations and enjoyment. | His preferences seem motivated by the desire for comfort, flexibility, and the enjoyment of spending time with trusted companions. Traveling by car offers him more control over the route, rest stops, and travel pace, which he values over the cost considerations. Even though it can be more expensive than the bus, he perceives it as faster, more efficient, and more enjoyable, which aligns with his need for convenience and a personalized travel experience.| The main person is an adult who has experience traveling both by public transportation and private car, likely living in a medium or small city. His travel companions are usually friends, family members, or trusted drivers who occasionally offer rides. On some occasions, he may travel with other passengers in carpooling arrangements, although he prefers familiar company. He appears to be sociable, practical, and focused on comfort and personalization rather than standardized transportation services.|
