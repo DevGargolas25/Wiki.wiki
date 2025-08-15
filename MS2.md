@@ -267,7 +267,11 @@ From these answers and the interview, I gathered the following insights:
 
 ## Journey Maps
 
+
+
 ## Brainstorming Process & Solutions
+Following all the insights and data we found throughout our research process we as a team decided to pursue the issue of "Brigadiers" as our main problem. Consequently, together we brainstormed several ideas on how to solve this main problem, a creative process through which we came up with multiple solutions, always taking into account the context of this course, thus, our propositions were centered upon solutions that could be implemented in a mobile app. After we categorized these ideas (categories described below) the end result was the following: 
+
 <img width="679" height="743" alt="image" src="https://github.com/user-attachments/assets/699b7f70-f8ea-4f5d-a1b2-189c5acc3ca4" />
 
 ## Prototype Video & Description
