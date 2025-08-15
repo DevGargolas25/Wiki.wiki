@@ -243,29 +243,12 @@ From these answers and the interview, I gathered the following insights:
 - The lack of adequate moderation in the confession pages has made various students frustrated and discouraged from using the pages.
 
 - ### **Kalia Gonzalez - Brigade app:** 
-1.Assessing Safety Before Intervening  
-What?: Verify the surroundings before approaching the emergency (fire, earthquake, landslide, etc.) . 
-How ?: Look in all directions, confirm that the event has ended, identify the exact location and any residual risks before acting. 
-Why ?: The safety of the brigadier and the team is a priority to prevent rescuers from becoming victims themselves. 
-Who ?: Brigadiers. 
-
-2.Triggering the Alert and Notifying the Command Center   
-What?: Use the university phone ( 0000) or press the red emergency button to report the situation  
-How ?: Assign someone to call or activate the alarm while others assist at the scene; follow the reporting protocol  
-Why ?: A quick and coordinated response depends on the emergency command center receiving timely information  
-Who ?: Students near the incident and  brigadiers. 
-
-3.Basic Intervention in Medical Cases 
-What?: Provide basic assistance (check pulse, consciousness) and remain calm until qualified personnel arrive   
-How ?: Follow basic first aid protocols without exceeding the helper’s level of training; avoid risky practices such as improperly performed CPR  
-Why ?: Even without specialized medical treatment, initial actions can save lives  
-Who ?: Brigadiers  and personnel with first aid knowledge 
-
-4.Improving Student Information and Preparedness 
-What?: Implement strategies to ensure everyone knows the brigade’s phone number, how to use the red button, and basic response actions   
-How ?: Create infographics, short trainings, drills, and technological options  
-Why ?: Many students are unaware of key protocols, which delays the response and increases risk 
-Who ?: University students and  student brigade 
+| S# | What | How | Why | Who |
+|----|------|-----|-----|-----|
+| 1 | Verify the surroundings before approaching the emergency (fire, earthquake, landslide, etc.). | Look in all directions, confirm that the event has ended, identify the exact location and any residual risks before acting. | The safety of the brigadier and the team is a priority to prevent rescuers from becoming victims themselves. | Brigadiers. |
+| 2 | Use the university phone (0000) or press the red emergency button to report the situation. | Assign someone to call or activate the alarm while others assist at the scene; follow the reporting protocol. | A quick and coordinated response depends on the emergency command center receiving timely information. | Students near the incident and brigadiers. |
+| 3 | Provide basic assistance (check pulse, consciousness) and remain calm until qualified personnel arrive. | Follow basic first aid protocols without exceeding the helper’s level of training; avoid risky practices such as improperly performed CPR. | Even without specialized medical treatment, initial actions can save lives. | Brigadiers and personnel with first aid knowledge. |
+| 4 | Implement strategies to ensure everyone knows the brigade’s phone number, how to use the red button, and basic response actions. | Create infographics, short trainings, drills, and technological options. | Many students are unaware of key protocols, which delays the response and increases risk. | University students and student brigade. |
 
 - ### **Adrian Suarez - tutor matching:** 
 
