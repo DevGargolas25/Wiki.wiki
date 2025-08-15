@@ -4,7 +4,7 @@
 - Student brigade
 - LaCabra blog
 - CityLink
-- Tutormatching
+- Tutor matching
 ## Interview Structures
 
 - ### *Kalia Gonzalez - Brigade app:* 
@@ -215,7 +215,7 @@ Because the card is the only way to get in fast, and transportation in Bogotá i
 4. Who is involved in the situation?
 It’s mainly the student who’s trying to get in, but also the security guards who check she’s actually a student and help her if she forgot the card. And the people in line behind her, who make her feel that extra pressure to hurry up.
 
-### **Juan Pablo Castro - LaCabra Blog**
+- ### **Juan Pablo Castro - LaCabra Blog**
 1. What is somebody doing in a particular situation?
 The interviewee is discussing how he is interacting with social media pages that focus on gossip but also work as community problem solving tools. The interviewee makes observation on how these pages can be useful but also lack coordination and organization and therefor can be somewhat inefficient. The interviewee then makes remarks on how this could be solved by using a different medium to make the posts in a more organized manner.
 
@@ -259,6 +259,15 @@ What?: Implement strategies to ensure everyone knows the brigade’s phone numbe
 How ?: Create infographics, short trainings, drills, and technological options  
 Why ?: Many students are unaware of key protocols, which delays the response and increases risk 
 Who ?: University students and  student brigade 
+
+- ### **Adrian Suarez - tutor matching:** 
+
+| S# | What | How | Why | Who |
+|----|------|-----|-----|-----|
+| 1 | A student is looking for a tutor to help him study for the exam coming up | He is texting in public chats on the university, social media and his private chats to friends to find the tutor he needs. He struggles with it because this class is a very particularly hard one, thus no one knows enough about the subject. | He does not understand the subjects of the class and feels anxious about the coming test. He tried to look for other help channels, such as the class monitors or other university available resources, but they did not fit his schedule. | A student from the university, going through the last semesters of his career and thus taking a class that very few people still in the university have seen. |
+| 2 | A student is crying due to anxiety caused by not being able to understand a problem for a mathematics class workshop and being unable to afford a tutor. | He has been trying to solve the exercises for hours without success, searching for help online and through classmates, but he feels overwhelmed and frustrated. | He struggles with math concepts, and the pressure of deadlines and grades makes him anxious. Tutors outside the university are very expensive, and occasionally use methods not seen in class, thus confusing him more. | A first year university student who has little extra money to spend on tutoring. |
+| 3 | A student wants to give tutoring lessons in his free time but struggles to find clients whose schedules match his own. | He posts offers on social media and student chats, but many potential students are unavailable during his preferred hours. | He wants to earn extra income and help others, since teaching is something he enjoys, but his academic and personal commitments limit his availability. | A mid-career university student with strong academic and people skills. |
+| 4 | A person is trying to coordinate tutoring sessions for the upcoming week between multiple friends who are tutors and others who are looking for tutoring, but ends up overwhelmed by the scheduling complexity. | He manages communications through group chats and Excel, constantly rescheduling due to conflicts, which recently caused him to cancel an already paid class. | He wants to help their friends connect, and charge a fee in the process, but managing many schedules manually is stressful and time consuming. | A very friendly student who wants to help his friends and earn a little extra income in the process. |
 
 
 ## Journey Maps
