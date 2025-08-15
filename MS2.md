@@ -96,8 +96,16 @@
 |14 | Have you ever had an unexpected positive experience with a driver or transport service? | Discover elements that create memorable experiences|
 |15 | If this app existed already, what would be the number one thing it would need for you to use it? | Identify the most important feature for adoption|
 
-
-
+- ### *Adrian Suarez - Student Tutoring:*
+|Q# | Question | Purpose|
+|-- | -- | --|
+|1 |first I'd like to speak to you as a student, tell us about you experience trying to find tutors for different clases, specially considering you have been through different faculties, such as economics, business administration and music.| d|
+|2 | Have there been any issues to find a tutor, regarding easiness to find them, disponibility in both your and their schedule, pricing, or the like? | d|
+|3 | Now, knowing you yourself have been a tutor, and having worked coordinating match up between tutors and students, do you think the problems you encountered as a student are challenging for students? | d|
+|4 | What is the main challenge you've encountered as a tutor and coordinating these match ups between all parties involved? | d|
+|5 | What solutions have you implemented, and how have they worked?| d|
+|6 | Have these issues identified previously been tied up to technological management issues?  | d|
+|7 | Do you feel that there can be any software development that could improve these frictions encountered when trying to find academic help, and what features would be crucial for it? | d|
 
 
 ## Interview Summary
