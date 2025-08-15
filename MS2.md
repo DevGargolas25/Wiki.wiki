@@ -171,6 +171,15 @@ Ok, perfect, thank you very much for your time, Sergio.
 
 ## Identified Situations
 ### **Manuel Gómez - LaCabra Blog**
+- **What is somebody doing in a particular situation?**: The interviewee discusses her use of social media, specifically Instagram pages related to university life and the student community. Daniela explains that these pages often deviate from their intended community focus, offering more gossip and, at times, hate posts instead of valuable insights. She also notes that contacting the page administrators is a tedious process due to the sheer amount of daily request that they get. When a request is finally posted, it becomes difficult for followers to keep track due to poor organization and the challenge of finding posts after their initial publication.
+
+- **How is she behaving and how is she performing the observed actions?**: Daniela speaks openly about these problems in a relaxed tone, as she does not use these pages frequently and has never needed to publish anything herself.
+
+- **Why is she acting in that particular way?**: She follows these pages partly for gossip and partly to find useful recommendations for university life. Since she has never needed to submit a request or contact the administrators, she experiences the issues of finding posts and relevant information primarily from a viewer’s perspective.
+
+- **Who is involved in the situation?**: The interviewee does most of the talking during the interview. The interviewer asks questions and occasionally follows up with recap questions to confirm and clarify the information gathered.
+
+#### Insights:
 - Inefficient search functionality: Students struggle to locate previously seen posts, leading to frustration and abandonment of the search.
 
 - Low content relevance: Community pages often contain posts unrelated to academic or university needs, reducing their value as problem-solving tools.
