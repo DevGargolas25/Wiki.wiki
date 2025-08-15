@@ -2,11 +2,59 @@
 
 ## Selected Problems (O1)
 - Student brigade
-- Tutormatching
 - LaCabra blog
 - CityLink
+- Tutormatching
 ## Interview Structures
+
+- ### *Kalia Gonzalez - Brigade app:* 
+|Q#| Questions | Purpose | 
+|--|-----------|---------| 
+|1 | What is a brigade protocol like when an emergency occurs | Understand the process to help people in high-risk situation | 
+|2 | Do you have any experience, while being in the brigade, that you’d like to share | To see if they need some help based on the experience | 
+|3 | For example, a student has to take action in a risky situation, what do you think about that—when a student is with someone and they’re not part of the brigade? | To know if the students should know the basic strategies on a risk situation | 
+|4 | From 1 to 5, how much do you think university students know about how to react in such situations | Understand the level of knowledge of the students| 
+|5 | Do you think that if people know how to act in risky situations, it would help the brigade in their protocol? | Understand the impact about knowing the protocol at the brigade group | 
+|6 | Do you still think students should at least know something basic for these situations | Identify the basic steps that a pearson should know in high risk | 
+|7 | Right now there’s the main phone number you mentioned to make the emergency call. If you had the chance to change that protocol, what would you change to make it more efficient and help students act better? | Understand the actual protocol and see if they are agree with that |
+
+- ### *Carlos Medina - digital ID:*
+| Q# | Question | Purpose |
+|----|----------|---------|
+| 1  | Can you tell me your name? | Identify participant |
+| 2  | What is your usual process to enter the university? | Understand the usual entry process |
+| 3  | Where do you usually keep your student ID card and how do you use it to get in? | Identify storage habits and usage patterns |
+| 4  | What happens when you can’t find your card quickly? | Understand the impact of delays |
+| 5  | How do you feel when there’s a line behind you and you can’t find your card? | Explore emotional response under pressure |
+| 6  | How important is it for you that the entry is quick and contactless? | Identify priorities in the entry experience |
+| 7  | What do you usually do when you forget your card at the entrance? | Learn problem-solving strategies |
+| 8  | How much time have you lost because of this? | Quantify the time impact |
+| 9  | Has this ever made you late to a class? | Measure consequences of the issue |
+
 - ### *Manuel Gómez - LaCabra blog:*
+
+| Q#  | Question                                                                                                                                                  | Purpose                                  |
+|-----|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
+| 1   | How are you?                                                                                                                                              | Build rapport                            |
+| 2   | What is your name and age?                                                                                                                                 | Identify participant                     |
+| 3   | What role do you fulfill in the university?                                                                                                               | Understand perspective                    |
+| 4   | How is university going for you?                                                                                                                          | Gauge satisfaction                        |
+| 5   | Is there anything lacking in your university life?                                                                                                        | Identify unmet needs                      |
+| 6   | Do you usually go to university events?                                                                                                                   | Learn engagement level                    |
+| 7   | Describe recent events and how you found out.                                                                                                             | Understand information channels           |
+| 8   | How do you solve problems like finding a roommate?                                                                                                        | Explore problem-solving methods           |
+| 9   | Do you usually use social media?                                                                                                                           | Check platform relevance                  |
+| 10  | Do you follow confession-type pages?                                                                                                                       | Confirm familiarity                        |
+| 11  | Why do you follow these pages?                                                                                                                             | Identify motivations                       |
+| 12  | Any other uses for these pages?                                                                                                                            | Explore alternative uses                   |
+| 13  | Have you searched for a specific post? How was it?                                                                                                         | Assess search experience                   |
+| 14  | Why search for specific posts?                                                                                                                             | Identify search motivations                 |
+| 15  | Can these pages solve community problems? How?                                                                                                            | Measure problem-solving potential          |
+| 16  | Where are these pages failing?                                                                                                                             | Find weaknesses                            |
+| 17  | What improvements would you make?                                                                                                                          | Gather improvement ideas                   |
+
+
+- ### *Juan Pablo Castro - LaCabra blog:*
 
 | Q#  | Question                                                                                                                                                  | Purpose                                  |
 |-----|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
@@ -49,51 +97,8 @@
 |15 | If this app existed already, what would be the number one thing it would need for you to use it? | Identify the most important feature for adoption|
 
 
-- ### *Carlos Medina - digital ID:*
-| Q# | Question | Purpose |
-|----|----------|---------|
-| 1  | Can you tell me your name? | Identify participant |
-| 2  | What is your usual process to enter the university? | Understand the usual entry process |
-| 3  | Where do you usually keep your student ID card and how do you use it to get in? | Identify storage habits and usage patterns |
-| 4  | What happens when you can’t find your card quickly? | Understand the impact of delays |
-| 5  | How do you feel when there’s a line behind you and you can’t find your card? | Explore emotional response under pressure |
-| 6  | How important is it for you that the entry is quick and contactless? | Identify priorities in the entry experience |
-| 7  | What do you usually do when you forget your card at the entrance? | Learn problem-solving strategies |
-| 8  | How much time have you lost because of this? | Quantify the time impact |
-| 9  | Has this ever made you late to a class? | Measure consequences of the issue |
 
-- ### *Kalia Gonzalez - Brigade app:* 
-|Q#| Questions | Purpose | 
-|--|-----------|---------| 
-|1 | What is a brigade protocol like when an emergency occurs | Understand the process to help people in high-risk situation | 
-|2 | Do you have any experience, while being in the brigade, that you’d like to share | To see if they need some help based on the experience | 
-|3 | For example, a student has to take action in a risky situation, what do you think about that—when a student is with someone and they’re not part of the brigade? | To know if the students should know the basic strategies on a risk situation | 
-|4 | From 1 to 5, how much do you think university students know about how to react in such situations | Understand the level of knowledge of the students| 
-|5 | Do you think that if people know how to act in risky situations, it would help the brigade in their protocol? | Understand the impact about knowing the protocol at the brigade group | 
-|6 | Do you still think students should at least know something basic for these situations | Identify the basic steps that a pearson should know in high risk | 
-|7 | Right now there’s the main phone number you mentioned to make the emergency call. If you had the chance to change that protocol, what would you change to make it more efficient and help students act better? | Understand the actual protocol and see if they are agree with that |
 
-- ### *Juan Pablo Castro - LaCabra blog:*
-
-| Q#  | Question                                                                                                                                                  | Purpose                                  |
-|-----|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------|
-| 1   | How are you?                                                                                                                                              | Build rapport                            |
-| 2   | What is your name and age?                                                                                                                                 | Identify participant                     |
-| 3   | What role do you fulfill in the university?                                                                                                               | Understand perspective                    |
-| 4   | How is university going for you?                                                                                                                          | Gauge satisfaction                        |
-| 5   | Is there anything lacking in your university life?                                                                                                        | Identify unmet needs                      |
-| 6   | Do you usually go to university events?                                                                                                                   | Learn engagement level                    |
-| 7   | Describe recent events and how you found out.                                                                                                             | Understand information channels           |
-| 8   | How do you solve problems like finding a roommate?                                                                                                        | Explore problem-solving methods           |
-| 9   | Do you usually use social media?                                                                                                                           | Check platform relevance                  |
-| 10  | Do you follow confession-type pages?                                                                                                                       | Confirm familiarity                        |
-| 11  | Why do you follow these pages?                                                                                                                             | Identify motivations                       |
-| 12  | Any other uses for these pages?                                                                                                                            | Explore alternative uses                   |
-| 13  | Have you searched for a specific post? How was it?                                                                                                         | Assess search experience                   |
-| 14  | Why search for specific posts?                                                                                                                             | Identify search motivations                 |
-| 15  | Can these pages solve community problems? How?                                                                                                            | Measure problem-solving potential          |
-| 16  | Where are these pages failing?                                                                                                                             | Find weaknesses                            |
-| 17  | What improvements would you make?                                                                                                                          | Gather improvement ideas                   |
 
 ## Interview Summary
 
