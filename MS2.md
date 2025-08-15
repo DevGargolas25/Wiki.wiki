@@ -202,17 +202,10 @@ Ok, perfect, thank you very much for your time, Sergio.
 
 - ### **Carlos Medina - digital ID:**
 
-1. What is somebody doing in a particular situation?
-She’s explaining how it usually is for her to enter the university with her student ID card. She says where she keeps it, how she’s always touching it to check it’s still there, what happens when she can’t find it fast, and what she does if she forgets it. She also mentions the app with a QR code, but says it’s kind of annoying to use.
+| S# | What | How | Why | Who |
+|----|------|-----|-----|-----|
+| 1 | She’s explaining how it usually is for her to enter the university with her student ID card. She says where she keeps it, how she’s always touching it to check it’s still there, what happens when she can’t find it fast, and what she does if she forgets it. She also mentions the app with a QR code, but says it’s kind of annoying to use. | She’s careful with the card, always keeping it close, but when she can’t find it right away she gets stressed and frustrated, especially if there’s a line behind her. She usually arrives early, but still loses time either looking for the card or asking security what to do. You can tell she feels pressure in those moments. | Because the card is the only way to get in fast, and transportation in Bogotá is super unpredictable. Sometimes she gets to campus just in time, so speed matters more than if it’s contactless or not. The frustration comes from losing minutes that can make her late to class. | It’s mainly the student who’s trying to get in, but also the security guards who check she’s actually a student and help her if she forgot the card. And the people in line behind her, who make her feel that extra pressure to hurry up. |
 
-2. How is she behaving and how is she doing the observed actions?
-She’s careful with the card, always keeping it close, but when she can’t find it right away she gets stressed and frustrated, especially if there’s a line behind her. She usually arrives early, but still loses time either looking for the card or asking security what to do. You can tell she feels pressure in those moments.
-
-3. Why is she doing that in such a particular way?
-Because the card is the only way to get in fast, and transportation in Bogotá is super unpredictable. Sometimes she gets to campus just in time, so speed matters more than if it’s contactless or not. The frustration comes from losing minutes that can make her late to class.
-
-4. Who is involved in the situation?
-It’s mainly the student who’s trying to get in, but also the security guards who check she’s actually a student and help her if she forgot the card. And the people in line behind her, who make her feel that extra pressure to hurry up.
 
 - ### **Juan Pablo Castro - LaCabra Blog**
 1. What is somebody doing in a particular situation?
