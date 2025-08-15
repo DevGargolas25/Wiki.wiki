@@ -142,6 +142,8 @@ Sofía Pineda Jiménez, a university student, usually enters campus using her st
 Esteban, a 21-year-old Systems and Computing Engineering student, reports that university life is generally positive but notes recent crowding due to many newcomers. He occasionally attends events like FOPRE, a gastronomic fair, learning about them through social media, flyers, and banners. For needs such as finding a roommate, he relies on friends, WhatsApp groups, and unofficial university “gossip” pages, which he mainly follows for entertainment but also sees as potential community problem-solving tools. However, he finds these pages inefficient—hard to search, slow to post urgent requests, and requiring indirect contact through admins—suggesting improvements in direct communication, faster moderation, and better organization of content.
 - [Link to hihglights of the interview](https://drive.google.com/file/d/1S-T1TTw_CAv1urkHl9jx5s1t6w_W7cDF/view?usp=drive_link)
 - [Link to the complete interview](https://drive.google.com/file/d/17yUptqjIaazMIJsiiL6JHQ-qNojhrnEs/view?usp=drive_link) 
+
+
 - ### **Kalia Gonzalez - Brigade app:** 
 - [Listen the full interview](https://uniandes-my.sharepoint.com/:v:/r/personal/k_gonzalezj_uniandes_edu_co/Documents/Aplicaciones/Video%20de%20WhatsApp%202025-08-11%20a%20las%2013.47.11_38e36970.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=HuruZc) 
 - [Listen the short interview](https://uniandes-my.sharepoint.com/:v:/r/personal/k_gonzalezj_uniandes_edu_co/Documents/Aplicaciones/Video%20de%20WhatsApp%202025-08-11%20a%20las%2013.47.11_38e36970.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=yL6fSu) 
@@ -170,7 +172,8 @@ Ok, perfect, thank you very much for your time, Sergio.
 
 
 - ### **Adrian Suarez - tutor matching:** 
-
+- [Full interview](https://uniandes-my.sharepoint.com/:v:/r/personal/a_suarezg_uniandes_edu_co/Documents/Moviles%20MS2/Entrevista%20completa%20MS2.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rRFpHv) **I was instructed not to upload a transcript because my interview is originally done in english**
+- [Summary](https://uniandes-my.sharepoint.com/:v:/r/personal/a_suarezg_uniandes_edu_co/Documents/Moviles%20MS2/Resumen%20entrevista%20MS2.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1vr4g6)
 
 ## Identified Situations
 ### **Manuel Gómez - LaCabra Blog**
