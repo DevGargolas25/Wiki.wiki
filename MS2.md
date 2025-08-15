@@ -264,6 +264,11 @@ From these answers and the interview, I gathered the following insights:
 | 3 | A student wants to give tutoring lessons in his free time but struggles to find clients whose schedules match his own. | He posts offers on social media and student chats, but many potential students are unavailable during his preferred hours. | He wants to earn extra income and help others, since teaching is something he enjoys, but his academic and personal commitments limit his availability. | A mid-career university student with strong academic and people skills. |
 | 4 | A person is trying to coordinate tutoring sessions for the upcoming week between multiple friends who are tutors and others who are looking for tutoring, but ends up overwhelmed by the scheduling complexity. | He manages communications through group chats and Excel, constantly rescheduling due to conflicts, which recently caused him to cancel an already paid class. | He wants to help their friends connect, and charge a fee in the process, but managing many schedules manually is stressful and time consuming. | A very friendly student who wants to help his friends and earn a little extra income in the process. |
 
+- **Insights**
+- There is a significant amount of students who are demanding tutoring services in different classes of diverse faculties in the university, and this demand is not being met
+- Tutoring prices are considerably high for what a college student can afford, specially considering some of these tutors are not related to the university, they are professors from outside.
+- 
+
 
 ## Journey Maps
 
