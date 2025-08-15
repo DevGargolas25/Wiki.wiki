@@ -177,7 +177,7 @@ Ok, perfect, thank you very much for your time, Sergio.
 - **I was instructed not to upload a transcript because my interview is originally done in english**
 
 ## Identified Situations
--### **Manuel Gómez - LaCabra Blog**
+- ### **Manuel Gómez - LaCabra Blog**
 - **What is somebody doing in a particular situation?**: The interviewee discusses her use of social media, specifically Instagram pages related to university life and the student community. Daniela explains that these pages often deviate from their intended community focus, offering more gossip and, at times, hate posts instead of valuable insights. She also notes that contacting the page administrators is a tedious process due to the sheer amount of daily request that they get. When a request is finally posted, it becomes difficult for followers to keep track due to poor organization and the challenge of finding posts after their initial publication.
 
 - **How is she behaving and how is she performing the observed actions?**: Daniela speaks openly about these problems in a relaxed tone, as she does not use these pages frequently and has never needed to publish anything herself.
@@ -195,17 +195,37 @@ Ok, perfect, thank you very much for your time, Sergio.
 
 - User-driven improvement suggestions: Adding short descriptions to posts and moderating harmful content could enhance search efficiency and overall platform usefulness.
 
--### **Daniela Echavarria - CityLink**
-| S# | What | How | Why | Who |
-|----|------|-----|-----|-----|
-| 1 |The interviewee is describing an intercity travel experience, mainly trips to Pamplona. He recounts traveling in a private car with friends or family, making stops to eat or rest, listening to music along the way, and talking with the driver or other companions. He also mentions specific places they stop, such as Barbosa or Bucaramanga, and compares this experience with traveling by bus. |He talks in a relaxed, conversational tone, sharing personal anecdotes and making casual comparisons with public transport. His description shows that he finds traveling by car more comfortable, flexible, and enjoyable than the bus. He emphasizes the freedom to choose when to stop, the ability to take pets, and the pleasure of listening to music or having conversations during the trip. There’s no indication of stress or discomfort — instead, the tone reflects positive associations and enjoyment. | His preferences seem motivated by the desire for comfort, flexibility, and the enjoyment of spending time with trusted companions. Traveling by car offers him more control over the route, rest stops, and travel pace, which he values over the cost considerations. Even though it can be more expensive than the bus, he perceives it as faster, more efficient, and more enjoyable, which aligns with his need for convenience and a personalized travel experience.| The main person is an adult who has experience traveling both by public transportation and private car, likely living in a medium or small city. His travel companions are usually friends, family members, or trusted drivers who occasionally offer rides. On some occasions, he may travel with other passengers in carpooling arrangements, although he prefers familiar company. He appears to be sociable, practical, and focused on comfort and personalization rather than standardized transportation services.|
+- ### **Daniela Echavarria - CityLink**
+|S# | What | How | Why | Who
+|-- | -- | -- | -- | --
+|1 | Travels from his city to Pamplona, usually in a private car with friends or family, making stops in towns like Barbosa or Bucaramanga. | Describes the trips in a relaxed tone, mentioning eating, resting, listening to music, and chatting with companions; compares positively to bus travel. | Prefers comfort, flexibility, and social interaction during the journey over the lower cost of a bus; enjoys choosing when to stop and who to travel with. |Passanger|
+|2 | Chooses car travel even though it’s more expensive than the bus. | States that the car is faster, more comfortable, and more direct; emphasizes avoiding the long waits and indirect routes of buses. | Wants efficiency and control over travel time, perceives car as saving significant time, even if cost is higher. | Passanger|
+|3 | Engages in conversations and listens to music during the trip. | Shares anecdotes and notes that these activities make the trip feel shorter and more enjoyable; highlights freedom to choose entertainment. | Values the trip as a social and pleasant experience, not just transportation; this emotional benefit outweighs the extra cost. | Users and family and friends of them|
+|4 | Avoids sharing a car with strangers for long trips. | States he would feel uncomfortable traveling with unknown people; prefers to have some existing connection or contact. | Safety, trust, and comfort are key factors; unfamiliar passengers reduce his sense of control over the travel environment. | Passanger|
+
+#### Insights:
+- **Preference for private car travel:** The interviewee consistently chooses private cars over buses due to greater comfort, flexibility, and social enjoyment during the trip.
+
+- **Willingness to pay more for convenience:** Even with higher costs, the perceived time savings, control over stops, and overall comfort make car travel more appealing than cheaper bus alternatives.
+
+- **Importance of trusted travel companions:** Traveling with friends or family increases feelings of safety and enjoyment, while sharing rides with strangers is viewed as uncomfortable.
+
+- **Value placed on personalized travel experiences:** Features like choosing music, deciding where to stop, and bringing pets are important and contribute to a sense of control and satisfaction during the journey.
+
 
 - ### **Carlos Medina - digital ID:**
 
-| S# | What | How | Why | Who |
-|----|------|-----|-----|-----|
-| 1 | She’s explaining how it usually is for her to enter the university with her student ID card. She says where she keeps it, how she’s always touching it to check it’s still there, what happens when she can’t find it fast, and what she does if she forgets it. She also mentions the app with a QR code, but says it’s kind of annoying to use. | She’s careful with the card, always keeping it close, but when she can’t find it right away she gets stressed and frustrated, especially if there’s a line behind her. She usually arrives early, but still loses time either looking for the card or asking security what to do. You can tell she feels pressure in those moments. | Because the card is the only way to get in fast, and transportation in Bogotá is super unpredictable. Sometimes she gets to campus just in time, so speed matters more than if it’s contactless or not. The frustration comes from losing minutes that can make her late to class. | It’s mainly the student who’s trying to get in, but also the security guards who check she’s actually a student and help her if she forgot the card. And the people in line behind her, who make her feel that extra pressure to hurry up. |
+1. What is somebody doing in a particular situation?
+She’s explaining how it usually is for her to enter the university with her student ID card. She says where she keeps it, how she’s always touching it to check it’s still there, what happens when she can’t find it fast, and what she does if she forgets it. She also mentions the app with a QR code, but says it’s kind of annoying to use.
 
+2. How is she behaving and how is she doing the observed actions?
+She’s careful with the card, always keeping it close, but when she can’t find it right away she gets stressed and frustrated, especially if there’s a line behind her. She usually arrives early, but still loses time either looking for the card or asking security what to do. You can tell she feels pressure in those moments.
+
+3. Why is she doing that in such a particular way?
+Because the card is the only way to get in fast, and transportation in Bogotá is super unpredictable. Sometimes she gets to campus just in time, so speed matters more than if it’s contactless or not. The frustration comes from losing minutes that can make her late to class.
+
+4. Who is involved in the situation?
+It’s mainly the student who’s trying to get in, but also the security guards who check she’s actually a student and help her if she forgot the card. And the people in line behind her, who make her feel that extra pressure to hurry up.
 
 - ### **Juan Pablo Castro - LaCabra Blog**
 1. What is somebody doing in a particular situation?
@@ -248,5 +268,8 @@ From these answers and the interview, I gathered the following insights:
 ## Journey Maps
 
 ## Brainstorming Process & Solutions
+
+<img width="703" height="736" alt="image" src="https://github.com/user-attachments/assets/c162b4ae-3852-4fd0-afea-2655fe46b8ec" />
+
 
 ## Prototype Video & Description
