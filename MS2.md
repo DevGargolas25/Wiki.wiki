@@ -218,6 +218,14 @@ He has interacted with the pages in a mostly detached manner, as he uses them mo
 
 4. Who is involved in the situation?
 The person that is involved the most is the interviewee, Esteban, a 21 year old student that is being interviewed. The interviewer is less involved as he does not speak that frequently and only asks questions. 
+
+From these answers and the interview, I gathered the following insights:
+
+- There isn't a dedicated community problem solving tool to help Los Andes university students connect and solve their problems
+- The confession pages lack organization to find certain types of posts
+- Students struggle with finding help from other students for specific problems
+- The lack of adequate moderation in the confession pages has made various students frustrated and discouraged from using the pages.
+
 - ### **Kalia Gonzalez - Brigade app:** 
 1.Assessing Safety Before Intervening  
 What?: Verify the surroundings before approaching the emergency (fire, earthquake, landslide, etc.) . 
