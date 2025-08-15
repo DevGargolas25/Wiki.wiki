@@ -99,13 +99,13 @@
 - ### *Adrian Suarez - Student Tutoring:*
 |Q# | Question | Purpose|
 |-- | -- | --|
-|1 |first I'd like to speak to you as a student, tell us about you experience trying to find tutors for different clases, specially considering you have been through different faculties, such as economics, business administration and music.| d|
-|2 | Have there been any issues to find a tutor, regarding easiness to find them, disponibility in both your and their schedule, pricing, or the like? | d|
-|3 | Now, knowing you yourself have been a tutor, and having worked coordinating match up between tutors and students, do you think the problems you encountered as a student are challenging for students? | d|
-|4 | What is the main challenge you've encountered as a tutor and coordinating these match ups between all parties involved? | d|
-|5 | What solutions have you implemented, and how have they worked?| d|
-|6 | Have these issues identified previously been tied up to technological management issues?  | d|
-|7 | Do you feel that there can be any software development that could improve these frictions encountered when trying to find academic help, and what features would be crucial for it? | d|
+|1 |first I'd like to speak to you as a student, tell us about you experience trying to find tutors for different clases, specially considering you have been through different faculties, such as economics, business administration and music.| It is important to understand the perspective of the main stakeholder involved in this issue, students, who surely would come from different faculties, thus demanding different classes|
+|2 | Have there been any issues to find a tutor, regarding easiness to find them, disponibility in both your and their schedule, pricing, or the like? | Understanding the main factors that make the situation of finding tutors for classes a problem|
+|3 | Now, knowing you yourself have been a tutor, and having worked coordinating match up between tutors and students, do you think the problems you encountered as a student are challenging for students? | Understand the counterpart of this situation, the other main stakeholder, tutors, and how students' issues demanding classes mirror into problems for the tutors giving them|
+|4 | What is the main challenge you've encountered as a tutor and coordinating these match ups between all parties involved? | Understand the perspective of someone trying to solve this situation and how can some value be added to the current problem|
+|5 | What solutions have you implemented, and how have they worked?| Go deeper into the details of the solution established by the interviewee|
+|6 | Have these issues identified previously been tied up to technological management issues?  | Comprehend how technology, specially software engineering, can came in place to help solve the problem|
+|7 | Do you feel that there can be any software development that could improve these frictions encountered when trying to find academic help, and what features would be crucial for it? | Ask our interviewee, who has the perspective for all stakeholders in our problem, what specific solutions he thinks can be implemented to aggregate value to stakeholders|
 
 
 ## Interview Summary
