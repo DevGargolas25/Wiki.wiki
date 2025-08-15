@@ -268,8 +268,6 @@ From these answers and the interview, I gathered the following insights:
 ## Journey Maps
 
 ## Brainstorming Process & Solutions
-
-<img width="703" height="736" alt="image" src="https://github.com/user-attachments/assets/c162b4ae-3852-4fd0-afea-2655fe46b8ec" />
-
+<img width="679" height="743" alt="image" src="https://github.com/user-attachments/assets/699b7f70-f8ea-4f5d-a1b2-189c5acc3ca4" />
 
 ## Prototype Video & Description
