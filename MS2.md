@@ -267,7 +267,8 @@ From these answers and the interview, I gathered the following insights:
 - **Insights**
 - There is a significant amount of students who are demanding tutoring services in different classes of diverse faculties in the university, and this demand is not being met
 - Tutoring prices are considerably high for what a college student can afford, specially considering some of these tutors are not related to the university, they are professors from outside.
-- 
+- We found factors suggesting there is a high market friction in regarding tutoring; in other words, there are people demanding a service and people willing to offer it, but certain factors are impeding them to meet, specially communication and coordination issues
+- Many potential tutors are not finding students to teach because they have few communication channels, and even when they can find a client,  coordination and schedule issue interfere
 
 
 ## Journey Maps
