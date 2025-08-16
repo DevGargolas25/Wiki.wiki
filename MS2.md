@@ -300,13 +300,13 @@ Following all the insights and data we found throughout our research process we 
 
 <img width="679" height="743" alt="image" src="https://github.com/user-attachments/assets/699b7f70-f8ea-4f5d-a1b2-189c5acc3ca4" />
 
-**Rational**
+**Rational:** ideas that seemed more feasible. We choose ideas that we felt confident we could implement into an app with the knowledge and resources available
 
-**Delight**
+**Delight:** ideaas we think are the most attractive to a customer. 
 
-**Darling**
+**Darling:**
 
-**Long shot**
+**Long shot:**
 
 ## Prototype Video & Description
 
