@@ -300,13 +300,13 @@ Following all the insights and data we found throughout our research process we 
 
 <img width="679" height="743" alt="image" src="https://github.com/user-attachments/assets/699b7f70-f8ea-4f5d-a1b2-189c5acc3ca4" />
 
-**Rational:** ideas that seemed more feasible. We choose ideas that we felt confident we could implement into an app with the knowledge and resources available
+**Rational:** ideas that seemed more feasible. We choose ideas that we felt confident we could implement into an app with the knowledge and resources available, such as a button to call the healt center of the university, which has multiple channels to reach to.
 
-**Delight:** ideaas we think are the most attractive to a customer. 
+**Delight:** ideaas we think are the most attractive to a customer. Things like an AI assistant to help you are well into the popular opinion since AI is very trending nowadays. 
 
-**Darling:**
+**Darling:** ideas that we as a team would like to implement. An interactive map seems like a challenge that can help us learn and push our programing skills, while a SOS button is not just necesarry to accomplish this app goal, but a feature we think would add a lot of value to the user.
 
-**Long shot:**
+**Long shot:** These are ideas we would like to implemente but are a bit out of our possibilities. Stuff like live translation would be very useful and add a lot of value to the application, but are complicated and not as necessary as other features. We also include the idea to communicate the emergency button idea to greater authorities like a close hospital, yet these requiere much other complex details, thus not easily achievable.
 
 ## Prototype Video & Description
 
