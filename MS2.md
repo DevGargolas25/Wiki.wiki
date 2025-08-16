@@ -227,6 +227,18 @@ Because the card is the only way to get in fast, and transportation in Bogotá i
 4. Who is involved in the situation?
 It’s mainly the student who’s trying to get in, but also the security guards who check she’s actually a student and help her if she forgot the card. And the people in line behind her, who make her feel that extra pressure to hurry up.
 
+#### Insights:
+
+Situation 1: High dependency on the physical ID card creates vulnerability; if it’s lost or forgotten, entry is blocked.
+
+Situation 2: Even with good time management, losing minutes searching for the card disrupts punctuality and leads to academic consequences.
+
+Situation 3: Social pressure at the entrance adds emotional stress, making the experience frustrating.
+
+Situation 4: The digital alternative (QR code app) exists, but poor usability discourages adoption.
+
+Situation 5: Speed of entry is more important than whether it’s contactless; solutions must prioritize quick access over other features.
+
 - ### **Juan Pablo Castro - LaCabra Blog**
 1. What is somebody doing in a particular situation?
 The interviewee is discussing how he is interacting with social media pages that focus on gossip but also work as community problem solving tools. The interviewee makes observation on how these pages can be useful but also lack coordination and organization and therefor can be somewhat inefficient. The interviewee then makes remarks on how this could be solved by using a different medium to make the posts in a more organized manner.
