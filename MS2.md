@@ -254,17 +254,22 @@ From these answers and the interview, I gathered the following insights:
 | 2 | Use the university phone (0000) or press the red emergency button to report the situation. | Assign someone to call or activate the alarm while others assist at the scene; follow the reporting protocol. | A quick and coordinated response depends on the emergency command center receiving timely information. | Students near the incident and brigadiers. |
 | 3 | Provide basic assistance (check pulse, consciousness) and remain calm until qualified personnel arrive. | Follow basic first aid protocols without exceeding the helper’s level of training; avoid risky practices such as improperly performed CPR. | Even without specialized medical treatment, initial actions can save lives. | Brigadiers and personnel with first aid knowledge. |
 | 4 | Implement strategies to ensure everyone knows the brigade’s phone number, how to use the red button, and basic response actions. | Create infographics, short trainings, drills, and technological options. | Many students are unaware of key protocols, which delays the response and increases risk. | University students and student brigade. | 
+
 #Insights: 
-Situation 1:
+
+##Situation 1:
 1. Brigadier safety is the top priority ; if they become victims, they cannot assist, and the emergency escalates. 
 2. The first few seconds are critical: quick but cautious assessment can save both rescuers and victims. 
-Situation 2: 
+
+##Situation 2: 
 1. Following the reporting protocol ensures the command center receives accurate information.
 2. Students nearby play a key role as first reporters, bridging the gap until professional responders arrive. 
-Situation 3: 
+
+##Situation 3: 
 1. Initial actions can save lives, even without advanced medical intervention.
 2. Brigadiers act as a vital link between the incident and medical professionals, stabilizing the victim until help arrives.
-Situation 4: 
+
+##Situation 4: 
 1. Many students are lack of knowledge delays emergency responses, increasing risks.
 2. Empowering all students with basic knowledge creates a collective culture of safety instead of relying only on brigadiers.
 
