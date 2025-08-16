@@ -294,11 +294,16 @@ From these answers and the interview, I gathered the following insights:
 **Brigade problem:** in this journey map we describe the process a brigadier follows when he finds himself attending an emergency.
 <img width="1024" height="768" alt="Journey Map 1" src="https://github.com/user-attachments/assets/7673e17f-8b2e-4a4c-a344-13672eac422f" />
 
+**LaCabraproblem:** in this journey map we describe the process a student follows when he wants to solve a typical problem through social media. All images in this journey map are AI generated.
+![LaCabra Journey Map](https://github.com/MrRobot138/DPOO_Taller1/blob/6385a958fd6ff4e90ca8047a94395032aceba6b4/imagenes%20Sw/image_2025-08-15_223508941.png)
+
 
 ## Brainstorming Process & Solutions
 Following all the insights and data we found throughout our research process we as a team decided to pursue the issue of "Brigadiers" as our main problem. Consequently, together we brainstormed several ideas on how to solve this main problem, a creative process through which we came up with multiple solutions, always taking into account the context of this course, thus, our propositions were centered upon solutions that could be implemented in a mobile app. After we categorized these ideas (categories described below) the end result was the following: 
 
 <img width="679" height="743" alt="image" src="https://github.com/user-attachments/assets/699b7f70-f8ea-4f5d-a1b2-189c5acc3ca4" />
+
+
 
 **Rational:** ideas that seemed more feasible. We choose ideas that we felt confident we could implement into an app with the knowledge and resources available, such as a button to call the healt center of the university, which has multiple channels to reach to.
 
