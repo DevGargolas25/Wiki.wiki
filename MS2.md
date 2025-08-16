@@ -112,9 +112,19 @@
 
 - ### **Manuel Gómez - LaCabra blog:**
 
-Daniela Garcia Barona, a 22-year-old student, shared her university experiences, noting that extensive coursework sometimes overwhelms her and impacts her social. She primarily uses social media for entertainment and university-related information, attending events like "Relaja" after friends informed her, rather than official advertisements. Daniela suggested that university community pages improve by avoiding "hate posts" and adding descriptions to posts to facilitate easier searching, as she finds it challenging to locate specific information on them.
-- [Link to hihglights of the interview](https://www.youtube.com/watch?v=J9qrgay3hAI&ab_channel=ManuelG%C3%B3mez)
+- [Link to highlights of the interview](https://www.youtube.com/watch?v=J9qrgay3hAI&ab_channel=ManuelG%C3%B3mez)
 - [Link to the complete interview](https://youtu.be/1EHw31nPQFY)
+
+Daniela Garcia Barona, a 22-year-old student, shared her university experiences, noting that extensive coursework sometimes overwhelms her and impacts her social. She primarily uses social media for entertainment and university-related information, attending events like "Relaja" after friends informed her, rather than official advertisements. Daniela suggested that university community pages improve by avoiding "hate posts" and adding descriptions to posts to facilitate easier searching, as she finds it challenging to locate specific information on them.
+
+
+- ### **Juan Pablo Castro- LaCabra blog:**
+
+- [Link to hihglights of the interview](https://drive.google.com/file/d/1S-T1TTw_CAv1urkHl9jx5s1t6w_W7cDF/view?usp=drive_link)
+- [Link to the complete interview](https://drive.google.com/file/d/17yUptqjIaazMIJsiiL6JHQ-qNojhrnEs/view?usp=drive_link) 
+
+Esteban, a 21-year-old Systems and Computing Engineering student, reports that university life is generally positive but notes recent crowding due to many newcomers. He occasionally attends events like FOPRE, a gastronomic fair, learning about them through social media, flyers, and banners. For needs such as finding a roommate, he relies on friends, WhatsApp groups, and unofficial university “gossip” pages, which he mainly follows for entertainment but also sees as potential community problem-solving tools. However, he finds these pages inefficient—hard to search, slow to post urgent requests, and requiring indirect contact through admins—suggesting improvements in direct communication, faster moderation, and better organization of content.
+
 
 - ### *Daniela Echavarria - CityLink:*
 
@@ -133,15 +143,10 @@ Interviewer: And do you prefer traveling with friends or family?
 Interviewee: Yes, I prefer going with friends or family, in the car of someone I know. It’s more comfortable and enjoyable.
 
 - ### **Carlos Medina - digital ID:**
+
 - [🎧 Listen to the shorter version Interview](https://drive.google.com/file/d/1Dm7PSomupSp4kV0Um6o_kQKPUheKCC8e/view?usp=sharing)
 
 Sofía Pineda Jiménez, a university student, usually enters campus using her student ID card, which she keeps in the pockets of her bags or pants and is always checking to make sure it’s still there. When she can’t find it quickly, she loses time searching, and sometimes that has made her late to class. She knows there’s an app that generates a QR code for entry, but she says it’s a bit tedious to use. When there’s a line behind her and she can’t find her card, she feels pressured, frustrated, and uncomfortable because people are waiting. She doesn’t mind if the entry is contactless or not, but speed is very important to her since transportation in Bogotá is unpredictable and she often arrives just in time. If she forgets her card, she usually steps aside and asks a security guard how to get in, and they confirm she’s a student and suggest using the QR code from the app. The most time she’s lost because of this is about 10 minutes, and she says it has made her late to class more than once.
-
-- ### **Juan Pablo Castro- LaCabra blog:**
-
-Esteban, a 21-year-old Systems and Computing Engineering student, reports that university life is generally positive but notes recent crowding due to many newcomers. He occasionally attends events like FOPRE, a gastronomic fair, learning about them through social media, flyers, and banners. For needs such as finding a roommate, he relies on friends, WhatsApp groups, and unofficial university “gossip” pages, which he mainly follows for entertainment but also sees as potential community problem-solving tools. However, he finds these pages inefficient—hard to search, slow to post urgent requests, and requiring indirect contact through admins—suggesting improvements in direct communication, faster moderation, and better organization of content.
-- [Link to hihglights of the interview](https://drive.google.com/file/d/1S-T1TTw_CAv1urkHl9jx5s1t6w_W7cDF/view?usp=drive_link)
-- [Link to the complete interview](https://drive.google.com/file/d/17yUptqjIaazMIJsiiL6JHQ-qNojhrnEs/view?usp=drive_link) 
 
 
 - ### **Kalia Gonzalez - Brigade app:** 
@@ -174,19 +179,19 @@ Ok, perfect, thank you very much for your time, Sergio.
 - ### **Adrian Suarez - tutor matching:** 
 - [Full interview](https://uniandes-my.sharepoint.com/:v:/r/personal/a_suarezg_uniandes_edu_co/Documents/Moviles%20MS2/Entrevista%20completa%20MS2.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rRFpHv) 
 - [Summary](https://uniandes-my.sharepoint.com/:v:/r/personal/a_suarezg_uniandes_edu_co/Documents/Moviles%20MS2/Resumen%20entrevista%20MS2.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=1vr4g6)
-- **I was instructed not to upload a transcript because my interview is originally done in english**
+- **I was instructed not to upload a transcript because my interview is originally done in English**
 
 ## Identified Situations
 - ### **Manuel Gómez - LaCabra Blog**
-- **What is somebody doing in a particular situation?**: The interviewee discusses her use of social media, specifically Instagram pages related to university life and the student community. Daniela explains that these pages often deviate from their intended community focus, offering more gossip and, at times, hate posts instead of valuable insights. She also notes that contacting the page administrators is a tedious process due to the sheer amount of daily request that they get. When a request is finally posted, it becomes difficult for followers to keep track due to poor organization and the challenge of finding posts after their initial publication.
-
-- **How is she behaving and how is she performing the observed actions?**: Daniela speaks openly about these problems in a relaxed tone, as she does not use these pages frequently and has never needed to publish anything herself.
-
-- **Why is she acting in that particular way?**: She follows these pages partly for gossip and partly to find useful recommendations for university life. Since she has never needed to submit a request or contact the administrators, she experiences the issues of finding posts and relevant information primarily from a viewer’s perspective.
-
-- **Who is involved in the situation?**: The interviewee does most of the talking during the interview. The interviewer asks questions and occasionally follows up with recap questions to confirm and clarify the information gathered.
+|S# | What | How | Why | Who
+|-- | -- | -- | -- | --
+|1 | Posting a confession | They are concentrated on other things and just do the task without thinking to much about it | They post tens or hundreds of posts each day, so they become apathic to each post. |Administrator of a confession type page|
+|2 | Contacting someone through a confession page | They feel anxious and stressed because they have to send a private message to the other person and wait for a response | It is impossible to contact a person that answered a post unless to send a private message to them | Students |
+|3 | Commenting on a post in a confession page | Even though they feel like they are giving valuable insight, they feel exposed when commenting on those pages because of the judgmental environment. | These pages are more focused on drama and gossip, so the community turns more hostile and judgmental rather than helpful. | Students |
+|4 | Looking for a post that peaked their interest before | After seeing a post they were interested in but had to scroll past at the time, they start searching for it but find the process extremely difficult and frustrating. | There isn't any categorization or organization in these pages, and all the posts look more or less the same. | Students |
 
 #### Insights:
+
 - Inefficient search functionality: Students struggle to locate previously seen posts, leading to frustration and abandonment of the search.
 
 - Low content relevance: Community pages often contain posts unrelated to academic or university needs, reducing their value as problem-solving tools.
@@ -195,13 +200,31 @@ Ok, perfect, thank you very much for your time, Sergio.
 
 - User-driven improvement suggestions: Adding short descriptions to posts and moderating harmful content could enhance search efficiency and overall platform usefulness.
 
+- ### **Juan Pablo Castro - LaCabra Blog**
+| S# | What | How | Why | Who |
+|----|------|-----|-----|-----|
+| 1 | Looking for gossip from the university | Looking through social media posts | The person is bored and they find entertainment and happiness in looking at the gossip | University students |
+| 2 | Looking for a roommate for a new apartment | Searching through social media but struggling to find a centralized channel for community problem solving, they resort to confession type pages in which they end up even more frustrated with the lack of moderation and organization. | There isn't an easy alternative to connect students to ask questions or solve problems. Most students rely on Instagram pages that are disorganized and poorly moderated. | University students |
+| 3 | Waiting to get posted in a confessions Instagram Page | They wait in frustration as the moderators take they time looking through all the private messages to post each one. | The only way to get posted is by sending a message and the moderator then has to look a the message, screenshot it, edit it and then post it. | University students |
+| 4 | Getting posted but lacking engagement | They feel some relief after getting posted but the post doesn't get any engagement as the post is one of many posted at the same time | With the lack of organization an Instagram page has by nature, it is impossible to categorize all posts. | University students | 
+
+#### Insights: 
+
+- There isn't a dedicated community problem solving tool to help Los Andes university students connect and solve their problems
+
+- The confession pages lack organization to find certain types of posts
+
+- Students struggle with finding help from other students for specific problems
+
+- The lack of adequate moderation in the confession pages has made various students frustrated and discouraged from using the pages.
+
 - ### **Daniela Echavarria - CityLink**
 |S# | What | How | Why | Who
 |-- | -- | -- | -- | --
-|1 | Travels from his city to Pamplona, usually in a private car with friends or family, making stops in towns like Barbosa or Bucaramanga. | Describes the trips in a relaxed tone, mentioning eating, resting, listening to music, and chatting with companions; compares positively to bus travel. | Prefers comfort, flexibility, and social interaction during the journey over the lower cost of a bus; enjoys choosing when to stop and who to travel with. |Passanger|
-|2 | Chooses car travel even though it’s more expensive than the bus. | States that the car is faster, more comfortable, and more direct; emphasizes avoiding the long waits and indirect routes of buses. | Wants efficiency and control over travel time, perceives car as saving significant time, even if cost is higher. | Passanger|
+|1 | Travels from his city to Pamplona, usually in a private car with friends or family, making stops in towns like Barbosa or Bucaramanga. | Describes the trips in a relaxed tone, mentioning eating, resting, listening to music, and chatting with companions; compares positively to bus travel. | Prefers comfort, flexibility, and social interaction during the journey over the lower cost of a bus; enjoys choosing when to stop and who to travel with. |Passenger|
+|2 | Chooses car travel even though it’s more expensive than the bus. | States that the car is faster, more comfortable, and more direct; emphasizes avoiding the long waits and indirect routes of buses. | Wants efficiency and control over travel time, perceives car as saving significant time, even if cost is higher. | Passenger|
 |3 | Engages in conversations and listens to music during the trip. | Shares anecdotes and notes that these activities make the trip feel shorter and more enjoyable; highlights freedom to choose entertainment. | Values the trip as a social and pleasant experience, not just transportation; this emotional benefit outweighs the extra cost. | Users and family and friends of them|
-|4 | Avoids sharing a car with strangers for long trips. | States he would feel uncomfortable traveling with unknown people; prefers to have some existing connection or contact. | Safety, trust, and comfort are key factors; unfamiliar passengers reduce his sense of control over the travel environment. | Passanger|
+|4 | Avoids sharing a car with strangers for long trips. | States he would feel uncomfortable traveling with unknown people; prefers to have some existing connection or contact. | Safety, trust, and comfort are key factors; unfamiliar passengers reduce his sense of control over the travel environment. | Passenger|
 
 #### Insights:
 - **Preference for private car travel:** The interviewee consistently chooses private cars over buses due to greater comfort, flexibility, and social enjoyment during the trip.
@@ -215,49 +238,24 @@ Ok, perfect, thank you very much for your time, Sergio.
 
 - ### **Carlos Medina - digital ID:**
 
-1. What is somebody doing in a particular situation?
-She’s explaining how it usually is for her to enter the university with her student ID card. She says where she keeps it, how she’s always touching it to check it’s still there, what happens when she can’t find it fast, and what she does if she forgets it. She also mentions the app with a QR code, but says it’s kind of annoying to use.
-
-2. How is she behaving and how is she doing the observed actions?
-She’s careful with the card, always keeping it close, but when she can’t find it right away she gets stressed and frustrated, especially if there’s a line behind her. She usually arrives early, but still loses time either looking for the card or asking security what to do. You can tell she feels pressure in those moments.
-
-3. Why is she doing that in such a particular way?
-Because the card is the only way to get in fast, and transportation in Bogotá is super unpredictable. Sometimes she gets to campus just in time, so speed matters more than if it’s contactless or not. The frustration comes from losing minutes that can make her late to class.
-
-4. Who is involved in the situation?
-It’s mainly the student who’s trying to get in, but also the security guards who check she’s actually a student and help her if she forgot the card. And the people in line behind her, who make her feel that extra pressure to hurry up.
-
+| S# | What | How | Why | Who |
+|----|------|-----|-----|-----|
+| 1 | Entering the university using the student ID | The person is calm but a little stressed by the lines formed | They are required to enter each building with their ID, scanning it in the entrance and the continuing. | University students |
+| 2 | Entering the university with a QR code | The person is frustrated because the process to enter without and ID but with your cellphone is more unreliable and slower. There is peer pressure to enter the building fast and a line is forming behind them. | The scanners in the entrances aren't reliable when reading QR codes and the app to generate the code is slow | University students |
+| 3 | Having to help a student enter the university | They have to help students enter the university, but get stressed because the have to manage the lines and other students while ensuring that only real students enter. | If a student is struggling to enter, the guard has to verify that they are a student and give them access themselves. | University security guards |
+| 4 | Getting a friend that is not part of the university inside. | They feel stressed because they have to register the other person and then use the scanners with the other person government ID to enter. | To get a guest inside the university they have to be registered with all their data and to enter each building they must scan their government ID. | University students |
 #### Insights:
 
-Situation 1: High dependency on the physical ID card creates vulnerability; if it’s lost or forgotten, entry is blocked.
+- High dependency on the physical ID card creates vulnerability; if it’s lost or forgotten, entry is blocked.
 
-Situation 2: Even with good time management, losing minutes searching for the card disrupts punctuality and leads to academic consequences.
+- Even with good time management, losing minutes searching for the card disrupts punctuality and leads to academic consequences.
 
-Situation 3: Social pressure at the entrance adds emotional stress, making the experience frustrating.
+- Social pressure at the entrance adds emotional stress, making the experience frustrating.
 
-Situation 4: The digital alternative (QR code app) exists, but poor usability discourages adoption.
+- The digital alternative (QR code app) exists, but poor usability discourages adoption.
 
-Situation 5: Speed of entry is more important than whether it’s contactless; solutions must prioritize quick access over other features.
+- Speed of entry is more important than whether it’s contactless; solutions must prioritize quick access over other features.
 
-- ### **Juan Pablo Castro - LaCabra Blog**
-1. What is somebody doing in a particular situation?
-The interviewee is discussing how he is interacting with social media pages that focus on gossip but also work as community problem solving tools. The interviewee makes observation on how these pages can be useful but also lack coordination and organization and therefor can be somewhat inefficient. The interviewee then makes remarks on how this could be solved by using a different medium to make the posts in a more organized manner.
-
-2. How is he behaving and how is he doing the observed actions?
-He is talking in a relaxed manner, however you can tell a certain tone of frustration when talking about the problems he has faced with the pages. On the other hand, you can tell he is not deeply affected by the problem, and is mostly calm when talking about the subject.
-
-3. Why is he doing that in such a particular way?
-He has interacted with the pages in a mostly detached manner, as he uses them mostly to find entertainment in the gossip that is posted. This is why he is mostly calm, as he hasn't really faced the difficulties that he stated as he hasn't had any necessities that have required him to face these issues.
-
-4. Who is involved in the situation?
-The person that is involved the most is the interviewee, Esteban, a 21 year old student that is being interviewed. The interviewer is less involved as he does not speak that frequently and only asks questions. 
-
-From these answers and the interview, I gathered the following insights:
-
-- There isn't a dedicated community problem solving tool to help Los Andes university students connect and solve their problems
-- The confession pages lack organization to find certain types of posts
-- Students struggle with finding help from other students for specific problems
-- The lack of adequate moderation in the confession pages has made various students frustrated and discouraged from using the pages.
 
 - ### **Kalia Gonzalez - Brigade app:** 
 | S# | What | How | Why | Who |
@@ -269,21 +267,21 @@ From these answers and the interview, I gathered the following insights:
 
 #### Insights: 
 
-#### Situation 1:
-1. Brigadier safety is the top priority ; if they become victims, they cannot assist, and the emergency escalates. 
-2. The first few seconds are critical: quick but cautious assessment can save both rescuers and victims. 
+Situation 1:
+-Brigadier safety is the top priority ; if they become victims, they cannot assist, and the emergency escalates. 
+-The first few seconds are critical: quick but cautious assessment can save both rescuers and victims. 
 
-#### Situation 2: 
-1. Following the reporting protocol ensures the command center receives accurate information.
-2. Students nearby play a key role as first reporters, bridging the gap until professional responders arrive. 
+Situation 2: 
+-Following the reporting protocol ensures the command center receives accurate information.
+-Students nearby play a key role as first reporters, bridging the gap until professional responders arrive. 
 
-#### Situation 3: 
-1. Initial actions can save lives, even without advanced medical intervention.
-2. Brigadiers act as a vital link between the incident and medical professionals, stabilizing the victim until help arrives.
+Situation 3: 
+-Initial actions can save lives, even without advanced medical intervention.
+-Brigadiers act as a vital link between the incident and medical professionals, stabilizing the victim until help arrives.
 
-#### Situation 4: 
-1. Many students are lack of knowledge delays emergency responses, increasing risks.
-2. Empowering all students with basic knowledge creates a collective culture of safety instead of relying only on brigadiers.
+Situation 4: 
+-Many students are lack of knowledge delays emergency responses, increasing risks.
+-Empowering all students with basic knowledge creates a collective culture of safety instead of relying only on brigadiers.
 
 - ### **Adrian Suarez - tutor matching:** 
 
