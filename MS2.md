@@ -301,3 +301,7 @@ Following all the insights and data we found throughout our research process we 
 <img width="679" height="743" alt="image" src="https://github.com/user-attachments/assets/699b7f70-f8ea-4f5d-a1b2-189c5acc3ca4" />
 
 ## Prototype Video & Description
+
+[The prototype video can be found here](https://www.youtube.com/watch?v=frDjxaVsphg)
+
+The video is a presentation in which each of us show and explain each feature and idea we have planned for the product. The speakers of the video are as follows: Daniela (landing page and introduction), Kalia (home page), Adrian (map feature), Manuel (user information), Carlos (recommendations and notifications) and Juan Pablo (feature page, panic button and communication channels).
