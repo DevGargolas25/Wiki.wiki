@@ -291,6 +291,8 @@ From these answers and the interview, I gathered the following insights:
 
 ## Journey Maps
 
+Journey map about the brigadier problem:
+<img width="1024" height="768" alt="Journey Map 1" src="https://github.com/user-attachments/assets/7673e17f-8b2e-4a4c-a344-13672eac422f" />
 
 
 ## Brainstorming Process & Solutions
