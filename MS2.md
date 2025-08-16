@@ -291,7 +291,7 @@ From these answers and the interview, I gathered the following insights:
 
 ## Journey Maps
 
-Journey map about the brigadier problem:
+Journey map about the brigadier problem: in this journey map we describe the process a brigadier follows 
 <img width="1024" height="768" alt="Journey Map 1" src="https://github.com/user-attachments/assets/7673e17f-8b2e-4a4c-a344-13672eac422f" />
 
 
