@@ -300,6 +300,14 @@ Following all the insights and data we found throughout our research process we 
 
 <img width="679" height="743" alt="image" src="https://github.com/user-attachments/assets/699b7f70-f8ea-4f5d-a1b2-189c5acc3ca4" />
 
+**Rational**
+
+**Delight**
+
+**Darling**
+
+**Long shot**
+
 ## Prototype Video & Description
 
 [The prototype video can be found here](https://www.youtube.com/watch?v=frDjxaVsphg)
