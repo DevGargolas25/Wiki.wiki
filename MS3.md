@@ -24,63 +24,44 @@ List of concrete ideas derived from it:
 ---
 
 ## 3. Empathy Maps
-### 3.1 User Type 1
-- **Says:**  
-- **Thinks:**  
-- **Does:**  
-- **Feels:**  
+### 3.1 User 1
+**Brief description:** d
+(image)
 
-### 3.2 User Type 2
-- **Says:**  
-- **Thinks:**  
-- **Does:**  
-- **Feels:**  
+### 3.2 User 2
+**Brief description:** d
+(image)
 
-### 3.3 User Type 3
-- **Says:**  
-- **Thinks:**  
-- **Does:**  
-- **Feels:**  
+### 3.3 User 3
+**Brief description:** d
+(image)
 
-### 3.4 User Type 4
-- **Says:**  
-- **Thinks:**  
-- **Does:**  
-- **Feels:**  
+### 3.4 User 4
+**Brief description:** d
+(image)
 
-### 3.5 User Type 5
-- **Says:**  
-- **Thinks:**  
-- **Does:**  
-- **Feels:**  
+### 3.5 User  5
+**Brief description:** d
+(image)
 
 ---
 
 ## 4. Personas
 ### 4.1 Persona 1
-- **Name:**  
-- **Demographics (age, occupation, etc.):**  
-- **Goals:**  
-- **Frustrations:**  
-- **Motivations:**  
+**Brief description:** d
+(image)
 
 ### 4.2 Persona 2
-- **Name:**  
-- **Demographics:**  
-- **Goals:**  
-- **Frustrations:**  
-- **Motivations:**  
+**Brief description:** d
+(image) 
 
 ### 4.3 Persona 3
-- **Name:**  
-- **Demographics:**  
-- **Goals:**  
-- **Frustrations:**  
-- **Motivations:**  
+**Brief description:** d
+(image) 
 
 ---
 
 ## 5. Solution
 - Describe the proposed solution  
-- Features and functionalities  
+- Smart features and functionalities  
 - Expected outcomes and benefits  
