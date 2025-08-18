@@ -25,8 +25,9 @@ List of concrete ideas and smart features derived from it:
 
 ## 3. Empathy Maps
 ### 3.1 User 1
-**Brief description:** d
-(image)
+**Brief description:** Daniel Herrera, 2nd semester student with severe asthma issues
+<img width="481" height="645" alt="image" src="https://github.com/user-attachments/assets/48d03b21-a483-45da-902f-914e5fae8d5f" />
+
 
 ### 3.2 User 2
 **Brief description:** d
