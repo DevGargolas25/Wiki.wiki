@@ -1,8 +1,18 @@
-# Project Documentation
+# Defining a solution: problem, solution,
+empathy maps, and personas
 
 ## 1. Brainstorm
-- List all the initial ideas here  
-- Capture notes, sketches, or quick thoughts  
+Work done in previous MS
+
+(image)
+
+Changes and additions done this MS
+
+(image)
+
+List of concrete ideas derived from it:
+- d
+- d
 
 ---
 
