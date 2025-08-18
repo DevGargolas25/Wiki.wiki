@@ -1,7 +1,7 @@
 # Defining a solution: problem, solution,
 empathy maps, and personas
 
-## 1. Brainstorm
+## 1. Brainstorm (ask if we should swap 1 & 2)
 Work done in previous MS
 
 (image)
@@ -10,7 +10,7 @@ Changes and additions done this MS
 
 (image)
 
-List of concrete ideas derived from it:
+List of concrete ideas and smart features derived from it:
 - d
 - d
 
