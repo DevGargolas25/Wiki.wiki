@@ -68,8 +68,10 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 
 
 ### 3.2 User 2
-**Brief description:** d
-(image)
+**Brief description:** Laura Hurtado, 8th semester student. Witness of someone fainting at the university.
+
+<img width="731" height="796" alt="image" src="https://github.com/user-attachments/assets/06044816-fb4b-496d-ab4f-51494e907181" />
+
 
 ### 3.3 User 3
 **Brief description:** d
