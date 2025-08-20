@@ -18,7 +18,7 @@ List of concrete ideas and smart features derived from it:
 
 ## 2. Problem Selected
 - Brief description of the problem chosen  
-- Why this problem was selected  
+- Why and how this problem was selected  
 - Expected impact  
 
 ---
