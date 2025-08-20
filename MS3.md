@@ -1,25 +1,60 @@
 # Defining a solution: problem, solution,
 empathy maps, and personas
 
-## 1. Brainstorm (ask if we should swap 1 & 2)
-Work done in previous MS
+## 1. Smart features (ask if we should swap 1 & 2)
 
-(image)
+List of smart features:
+- Dynamic Medical History via NFC: when scanning a person’s phone, only the critical information is displayed (allergies, conditions, emergency contacts), adapted to the type of emergency.
 
-Changes and additions done this MS
+- Dynamic Map of Medical Resources: not only shows stretchers/first-aid kits, but also updates their availability in real time (whether they are already in use or out of service).
 
-(image)
+- Smart Evacuation Map: generates personalized routes based on the user’s location and real-time risk areas (fire, blockage, etc.).
 
-List of concrete ideas and smart features derived from it:
-- d
-- d
+- Intelligent Health Reminders: not only scheduled, but also adjusted according to detected habits.
+
+- Automatic Assignment System for Brigadiers: based on geolocation and real-time availability, it assigns the nearest brigadier to respond.
+
+- Context-Aware Health Recommendations: depending on the weather and a person’s location, it suggests actions like staying hydrated or not forgetting to use sunscreen.
+
+- Automatic Protocol Prioritization: the system detects keywords in the emergency description (“bleeding”, “unconscious”) and immediately recommends the appropriate protocol, saving time in navigation.
+
+- Adaptive Learning for Students: algorithm that adjusts training content based on common mistakes of each user. Example: if a student repeatedly fails CPR pressure, the system increases practice in that area.
+
+- Dynamic and Predictive Maps: based on historical data from drills and emergencies, the app recommends alternative meeting points with less congestion and suggests alternative routes if exits are blocked.
+
+Design Thinking Process for Smart Features
+
+The first thing I thought about regarding the NFC feature is that in many emergencies, the person in need might not be conscious when someone comes to help. On top of that, their phone could be locked, which makes it hard to access any critical medical information. That’s why I felt there had to be a way to quickly retrieve essential data in such cases.
+
+When it came to the stretchers and first aid kits, I asked myself: What if one of these items is already being used? That situation could waste valuable time when trying to save someone’s life. So, having a system to locate available resources immediately becomes very important.
+
+I also realized that an evacuation map was necessary. In emergencies like fires, earthquakes, or any large-scale problem, people need clear guidance on where to go and, just as importantly, where not to go.
+
+For the smart reminders, I saw them as optional but not negligible. Some people have medical conditions that require them to take medication or undergo treatments at specific times. For those individuals, this feature could be very helpful and even prevent future emergencies.
+
+The automatic brigadist assignment system was another key idea. I thought about how important it is not only to know who is available, but also who is closest. For example, having a responder who is available but located an hour away is far less effective than someone nearby who can assist right away.
+
+Another feature that felt crucial was the hydration and sun protection notifications. This is because some days the UV rays can be extremely harmful, and heat can put people at serious risk if they don’t stay hydrated. These notifications could help prevent emergencies before they even happen.
+
+I also considered the importance of adaptive training for students. The idea is that students should be capable of assisting affected individuals while waiting for professional responders. Emergencies don’t always allow the luxury of waiting for a brigadist, so training students with step-by-step adaptive instructions can save lives.
+
+Connected to that, I thought about the protocol guidance system. This way, students (or any person present) can follow clear, scenario-based steps on how to assist the patient until professional help arrives.
+
+Finally, I imagined a predictive evacuation map that uses historical data. Depending on the type of emergency, the system could suggest different evacuation routes to maximize safety and efficiency.
+
 
 ---
 
 ## 2. Problem Selected
+
 - Brief description of the problem chosen  
+At the university there is a group of students trained to respond to different kinds of emergency situations across campus. Right now, the way to reach them is mainly through phone calls, but this is not always the fastest or most effective option. In cases where every second matters, that extra time can make a big difference.
+
 - Why and how this problem was selected  
+We chose this problem because during our brainstorming we noticed that speed and clarity in emergency communication are key. Phones work, but they also add extra steps, delays, and possible miscommunication. Since most people already use their phones for everything, an app felt like a natural solution that could make reporting faster and easier.
+
 - Expected impact  
+With a dedicated app, emergencies could be communicated in seconds, giving the brigade more time to react. This means quicker assistance, potentially preventing risks from escalating, and giving students and staff more peace of mind on campus. In the long run, it could also improve how safe the community feels and strengthen trust in the brigade’s work.
 
 ---
 
