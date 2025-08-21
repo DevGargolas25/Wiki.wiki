@@ -97,9 +97,9 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 **Brief description:** d
 (image) 
 
-### 4.3 Persona 3
-**Brief description:** d
-(image) 
+### 4.3 Persona 3: Brigade supervisor
+<img width="1523" height="1636" alt="brigadier_admin drawio (1)" src="https://github.com/user-attachments/assets/e191b562-4ff3-4b7e-be6c-78b847dc3671" />
+
 
 ---
 
