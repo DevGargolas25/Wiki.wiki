@@ -75,7 +75,7 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 
 ### 3.3 User 3
 **Brief description:** d
-(image)
+
 
 ### 3.4 User 4
 **Brief description:** d
