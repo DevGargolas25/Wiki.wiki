@@ -65,8 +65,6 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 <img src="https://github.com/user-attachments/assets/a82aae1f-edd7-460a-8d4d-7c1d21693e27" alt="Empathy map for Daniel" width="800"/>
 
 
-
-
 ### 3.2 User 2
 **Brief description:** Laura Hurtado, 8th semester student. Witness of someone fainting at the university.
 
@@ -82,10 +80,12 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 **Brief description:** Camila Torres, 20-year-old Industrial Engineering student. Active on campus and often stays late for classes. Concerned about slow emergency response.
 <img width="607" height="610" alt="empathyMap" src="https://github.com/user-attachments/assets/3a02a4e8-5f0f-40dc-b091-accaa46eeb26" />
 
-
 ### 3.5 User  5
 **Brief description:** d
 
+### 3.6 User  6
+**Brief description:** Sebastián Ardila, 21 year old student brigade member.
+![EmpathyMap Sebastian](https://github.com/MrRobot138/DPOO_Taller1/blob/2e0cc5b556678ccef14979ef8a5a124b64e70203/imagenes%20Sw/image_2025-08-21_184353490.png)
 
 ---
 
