@@ -76,7 +76,7 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 ### 3.3 User 3
 **Brief description:** Andres Garcia, brigadeer leader of the university
 
-<img width="3087" height="4135" alt="empathymappp" src="https://github.com/user-attachments/assets/3c5f3e43-cbbc-4c8e-9514-03ef3d49da72" />
+<img width="731" height="796" alt="image"  alt="empathymappp" src="https://github.com/user-attachments/assets/3c5f3e43-cbbc-4c8e-9514-03ef3d49da72" />
 
 ### 3.4 User 4
 **Brief description:** d
