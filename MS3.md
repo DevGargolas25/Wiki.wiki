@@ -85,7 +85,7 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 
 ### 3.6 User  6
 **Brief description:** Sebastián Ardila, 21 year old student brigade member.
-![EmpathyMap Sebastian](https://github.com/MrRobot138/DPOO_Taller1/blob/2e0cc5b556678ccef14979ef8a5a124b64e70203/imagenes%20Sw/image_2025-08-21_184353490.png)
+![EmpathyMap Sebastian](https://github.com/MrRobot138/DPOO_Taller1/blob/cf2c2024ab29f2f910722f24976ba0894c596e97/imagenes%20Sw/image_2025-08-21_184936371.png)
 
 ---
 
