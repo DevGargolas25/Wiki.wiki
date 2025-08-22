@@ -16,6 +16,12 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 
 ## 2. Smart features
 
+In the previous micro-sprint we described how we focused our initial brainstorm only in the student brigade problem since we decided earlier on our issue. Taking this in mind, our first step in our creative process to come with posible features for our application was balanced between both micro-sprint. Looking forward to avoid repetition, we now document how we took advantage of our progress into the creative process and took our ideas to create concrete smart features. First, applying the **divergence** method studied in class, we came up with a bunch of features.
+
+(image)
+
+Next, we followed with the **convergence** method studied in class, were we selected from all ideas 8 that we consider are the best, regarding a criteria of feasability, group member's likebility, possible customer likability, and how well it solves the principal problem. We then present our 8 main ideas: explaining why we as a team consider them so valuable:
+
 <img width="1418" height="522" alt="smartfeatures" src="https://github.com/user-attachments/assets/7c7b8d7b-6a90-4c0d-932f-b742ebacb8a9" />
 
 List of smart features:
