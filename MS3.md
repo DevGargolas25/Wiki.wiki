@@ -14,7 +14,7 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 
 ---
 
-## 2. Smart features (ask if we should swap 1 & 2)
+## 2. Smart features
 
 <img width="1418" height="522" alt="smartfeatures" src="https://github.com/user-attachments/assets/7c7b8d7b-6a90-4c0d-932f-b742ebacb8a9" />
 
