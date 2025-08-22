@@ -1,7 +1,20 @@
 # Defining a solution: problem, solution,
 empathy maps, and personas
 
-## 1. Smart features (ask if we should swap 1 & 2)
+## 1. Problem Selection
+
+- Brief description of the problem chosen  
+At the university there is a group of students trained to respond to different kinds of emergency situations across campus, the student brigadier. Right now, the way to reach them is mainly through the university's internal phone, but it is not a fast or effective option. In cases where every second matters, that extra time can make a big difference.
+
+- Why and how this problem was selected  
+We chose this problem because during our brainstorming we noticed that speed and clarity in emergency communication are key. Phones work, but they also add extra steps, delays, and possible miscommunication. Since most people already use their phones for everything, an app felt like a natural solution that could make reporting faster and easier.
+
+- Expected impact  
+With a dedicated app, emergencies could be communicated in seconds, giving the brigade more time to react. This means quicker assistance, potentially preventing risks from escalating, and giving students and staff more peace of mind on campus. In the long run, it could also improve how safe the community feels and strengthen trust in the brigade’s work.
+
+---
+
+## 2. Smart features (ask if we should swap 1 & 2)
 
 <img width="1418" height="522" alt="smartfeatures" src="https://github.com/user-attachments/assets/7c7b8d7b-6a90-4c0d-932f-b742ebacb8a9" />
 
@@ -43,20 +56,6 @@ I also considered the importance of adaptive training for students. The idea is 
 Connected to that, I thought about the protocol guidance system. This way, students (or any person present) can follow clear, scenario-based steps on how to assist the patient until professional help arrives.
 
 Finally, I imagined a predictive evacuation map that uses historical data. Depending on the type of emergency, the system could suggest different evacuation routes to maximize safety and efficiency.
-
-
----
-
-## 2. Problem Selected
-
-- Brief description of the problem chosen  
-At the university there is a group of students trained to respond to different kinds of emergency situations across campus. Right now, the way to reach them is mainly through phone calls, but this is not always the fastest or most effective option. In cases where every second matters, that extra time can make a big difference.
-
-- Why and how this problem was selected  
-We chose this problem because during our brainstorming we noticed that speed and clarity in emergency communication are key. Phones work, but they also add extra steps, delays, and possible miscommunication. Since most people already use their phones for everything, an app felt like a natural solution that could make reporting faster and easier.
-
-- Expected impact  
-With a dedicated app, emergencies could be communicated in seconds, giving the brigade more time to react. This means quicker assistance, potentially preventing risks from escalating, and giving students and staff more peace of mind on campus. In the long run, it could also improve how safe the community feels and strengthen trust in the brigade’s work.
 
 ---
 
