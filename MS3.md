@@ -91,8 +91,8 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 
 ## 4. Personas
 ### 4.1 Persona 1
-**Brief description:** d
-(image)
+**Brief description:** Brigade member
+![BrigadeMember persona](https://github.com/MrRobot138/DPOO_Taller1/blob/39e30add371f5937df9d8863d2a4712fd84da449/imagenes%20Sw/persona.drawio.png)
 
 ### 4.2 Persona 2
 **Brief description:** d
