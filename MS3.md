@@ -96,9 +96,6 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 
 ### 4.2 Persona 2
 **Brief description:** Uniandes student with health issues
-<img width="1521" height="1636" alt="PersonaStudent drawio" src="https://github.com/user-attachments/assets/b03b61e0-ed60-4857-bcad-0d46cd6e1e09" />
-
-a 
 <img width="560" height="603" alt="image" src="https://github.com/user-attachments/assets/9d2fa3c6-ec96-4d08-bd01-cbb971a24852" />
 
 
