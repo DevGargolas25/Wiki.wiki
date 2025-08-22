@@ -95,8 +95,9 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 ![BrigadeMember persona](https://github.com/MrRobot138/DPOO_Taller1/blob/39e30add371f5937df9d8863d2a4712fd84da449/imagenes%20Sw/persona.drawio.png)
 
 ### 4.2 Persona 2
-**Brief description:** d
-(image) 
+**Brief description:** Uniandes student with health issues
+<img width="1521" height="1636" alt="PersonaStudent drawio" src="https://github.com/user-attachments/assets/b03b61e0-ed60-4857-bcad-0d46cd6e1e09" />
+
 
 ### 4.3 Persona 3: Brigade supervisor
 ![Persona supervisor](https://github.com/eltapazul57/Publico/blob/1af2fb5e78c5894fa3eef60300f935b664fdab3f/brigadierrrwhitebackground.png)
