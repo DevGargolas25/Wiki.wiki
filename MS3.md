@@ -73,8 +73,7 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 
 ### 3.3 User 3
 **Brief description:** Andres Garcia, brigadeer leader of the university
-
-<img width="731" height="796" alt="image"  alt="empathymappp" src="https://github.com/user-attachments/assets/3c5f3e43-cbbc-4c8e-9514-03ef3d49da72" />
+![Brigadier leader](https://github.com/eltapazul57/Publico/blob/a663e045c8d8746478f38eec8ed670b6fec36060/empathymappp.png)
 
 ### 3.4 User 4
 **Brief description:** Camila Torres, 20-year-old Industrial Engineering student. Active on campus and often stays late for classes. Concerned about slow emergency response.
