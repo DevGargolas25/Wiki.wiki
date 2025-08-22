@@ -3,6 +3,8 @@ empathy maps, and personas
 
 ## 1. Smart features (ask if we should swap 1 & 2)
 
+<img width="1418" height="522" alt="smartfeatures" src="https://github.com/user-attachments/assets/7c7b8d7b-6a90-4c0d-932f-b742ebacb8a9" />
+
 List of smart features:
 - Dynamic Medical History via NFC: when scanning a person’s phone, only the critical information is displayed (allergies, conditions, emergency contacts), adapted to the type of emergency.
 
