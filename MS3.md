@@ -1,5 +1,5 @@
-# Defining a solution: problem, solution,
-empathy maps, and personas
+# Defining a solution: problem, solution, empathy maps, and personas
+
 
 ## 1. Problem Selection
 
