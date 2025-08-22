@@ -7,10 +7,10 @@ empathy maps, and personas
 At the university there is a group of students trained to respond to different kinds of emergency situations across campus, the student brigadier. Right now, the way to reach them is mainly through the university's internal phone, but it is not a fast or effective option. In cases where every second matters, that extra time can make a big difference.
 
 - Why and how this problem was selected  
-We chose this problem because during our brainstorming we noticed that speed and clarity in emergency communication are key. Phones work, but they also add extra steps, delays, and possible miscommunication. Since most people already use their phones for everything, an app felt like a natural solution that could make reporting faster and easier.
+We chose this problem because during our brainstorming we noticed that speed and clarity in emergency communication are key. University's phones work, but they also add extra steps, delays, and possible miscommunication. Since most people already use their personal smartphones for daily activities, an app felt like a natural solution that could make reporting faster and easier. Other problems considered in previous micro-sprints were also very appeling, but as a team we voted for our 1st and 2nd favorite ideas, each giving 2 and 1 point respectivelly, for each member, and this issue was the winner.
 
 - Expected impact  
-With a dedicated app, emergencies could be communicated in seconds, giving the brigade more time to react. This means quicker assistance, potentially preventing risks from escalating, and giving students and staff more peace of mind on campus. In the long run, it could also improve how safe the community feels and strengthen trust in the brigade’s work.
+With a dedicated app, emergencies could be communicated in seconds, giving the brigade more time to react. This means quicker assistance, potentially preventing risks from escalating, and giving students and staff more peace of mind on campus. In the long run, it could also improve how safe the community feels and strengthen trust in the brigade’s work. We also expect to expand our impact from an easy-to-get emergency call, but to help the community become conscious on how to act and help others in case of emergencies. We'd like to grow our idea so that in can interconect the student community with administrative departments in the university such that we can all help each other and learn.
 
 ---
 
