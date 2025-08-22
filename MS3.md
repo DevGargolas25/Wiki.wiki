@@ -60,7 +60,7 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 
 ## 3. Empathy Maps
 ### 3.1 User 1
-**Brief description:** Daniel Herrera, 2nd semester student with severe asthma issues  
+**Brief description:** Daniel Herrera, 2nd semester student with severe asthma issues. He is in class, remembering a recent attack he had, wondering what he could do in a similar situation
 
 <img src="https://github.com/user-attachments/assets/a82aae1f-edd7-460a-8d4d-7c1d21693e27" alt="Empathy map for Daniel" width="800"/>
 
