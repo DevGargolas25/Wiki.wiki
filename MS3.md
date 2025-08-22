@@ -80,12 +80,12 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 <img width="607" height="610" alt="empathyMap" src="https://github.com/user-attachments/assets/3a02a4e8-5f0f-40dc-b091-accaa46eeb26" />
 
 ### 3.5 User  5
-**Brief description:** Alicia Garcia, young brigadier of the university 
-![EmpathyMap Sebastian](https://github.com/MrRobot138/DPOO_Taller1/blob/cf2c2024ab29f2f910722f24976ba0894c596e97/imagenes%20Sw/image_2025-08-21_184936371.png)
+**Brief description:** Alicia Garcia, young brigadier of the university member
+<img width="840" height="791" alt="Captura de pantalla 2025-08-22 103522" src="https://github.com/user-attachments/assets/ab02cbc7-237f-4692-b2fe-97680a81e1f3" />
 ### 3.6 User  6
 **Brief description:** Sebastián Ardila, 21 year old student brigade 
-<img width="840" height="791" alt="Captura de pantalla 2025-08-22 103522" src="https://github.com/user-attachments/assets/ab02cbc7-237f-4692-b2fe-97680a81e1f3" />
-member.
+![EmpathyMap Sebastian](https://github.com/MrRobot138/DPOO_Taller1/blob/cf2c2024ab29f2f910722f24976ba0894c596e97/imagenes%20Sw/image_2025-08-21_184936371.png)
+
 
 ---
 
