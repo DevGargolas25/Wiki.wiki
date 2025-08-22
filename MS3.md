@@ -98,7 +98,7 @@ Finally, I imagined a predictive evacuation map that uses historical data. Depen
 ### 4.2 Persona 2
 **Brief description:** Uniandes student with health issues
 
-<img width="1522" height="1700" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/a67326ab-b98f-4c96-9d60-173f5850856b" />
+<img width="1522" height="1500" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/a67326ab-b98f-4c96-9d60-173f5850856b" />
 
 
 ### 4.3 Persona 3: Brigade supervisor
