@@ -99,7 +99,8 @@ With a dedicated app, emergencies could be communicated in seconds, giving the b
 (image) 
 
 ### 4.3 Persona 3: Brigade supervisor
-<img width="731" height="796" alt="image"  src="https://github.com/user-attachments/assets/e191b562-4ff3-4b7e-be6c-78b847dc3671" />
+
+<alt="brigadierrrwhitebackground" src="https://github.com/user-attachments/assets/cfb746dd-49c7-4d90-bf99-9a5831382174" />
 
 
 ---
