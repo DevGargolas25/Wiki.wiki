@@ -45,23 +45,23 @@ List of smart features:
 
 Design Thinking Process for Smart Features
 
-The first thing I thought about regarding the NFC feature is that in many emergencies, the person in need might not be conscious when someone comes to help. On top of that, their phone could be locked, which makes it hard to access any critical medical information. That’s why I felt there had to be a way to quickly retrieve essential data in such cases.
+The first thing we thought about regarding the NFC feature is that in many emergencies, the person in need might not be conscious when someone comes to help. On top of that, their phone could be locked, which makes it hard to access any critical medical information. That’s why we felt there had to be a way to quickly retrieve essential data in such cases.
 
-When it came to the stretchers and first aid kits, I asked myself: What if one of these items is already being used? That situation could waste valuable time when trying to save someone’s life. So, having a system to locate available resources immediately becomes very important.
+When it came to the stretchers and first aid kits, we asked ourself: What if one of these items is already being used? That situation could waste valuable time when trying to save someone’s life. So, having a system to locate available resources immediately becomes very important.
 
-I also realized that an evacuation map was necessary. In emergencies like fires, earthquakes, or any large-scale problem, people need clear guidance on where to go and, just as importantly, where not to go.
+we also realized that an evacuation map was necessary. In emergencies like fires, earthquakes, or any large-scale problem, people need clear guidance on where to go and, just as importantly, where not to go.
 
-For the smart reminders, I saw them as optional but not negligible. Some people have medical conditions that require them to take medication or undergo treatments at specific times. For those individuals, this feature could be very helpful and even prevent future emergencies.
+For the smart reminders, we saw them as optional but not negligible. Some people have medical conditions that require them to take medication or undergo treatments at specific times. For those individuals, this feature could be very helpful and even prevent future emergencies.
 
-The automatic brigadist assignment system was another key idea. I thought about how important it is not only to know who is available, but also who is closest. For example, having a responder who is available but located an hour away is far less effective than someone nearby who can assist right away.
+The automatic brigadist assignment system was another key idea. We thought about how important it is not only to know who is available, but also who is closest. For example, having a responder who is available but located an hour away is far less effective than someone nearby who can assist right away.
 
 Another feature that felt crucial was the hydration and sun protection notifications. This is because some days the UV rays can be extremely harmful, and heat can put people at serious risk if they don’t stay hydrated. These notifications could help prevent emergencies before they even happen.
 
-I also considered the importance of adaptive training for students. The idea is that students should be capable of assisting affected individuals while waiting for professional responders. Emergencies don’t always allow the luxury of waiting for a brigadist, so training students with step-by-step adaptive instructions can save lives.
+We also considered the importance of adaptive training for students. The idea is that students should be capable of assisting affected individuals while waiting for professional responders. Emergencies don’t always allow the luxury of waiting for a brigadist, so training students with step-by-step adaptive instructions can save lives.
 
-Connected to that, I thought about the protocol guidance system. This way, students (or any person present) can follow clear, scenario-based steps on how to assist the patient until professional help arrives.
+Connected to that, We thought about the protocol guidance system. This way, students (or any person present) can follow clear, scenario-based steps on how to assist the patient until professional help arrives.
 
-Finally, I imagined a predictive evacuation map that uses historical data. Depending on the type of emergency, the system could suggest different evacuation routes to maximize safety and efficiency.
+Finally, We imagined a predictive evacuation map that uses historical data. Depending on the type of emergency, the system could suggest different evacuation routes to maximize safety and efficiency.
 
 ---
 
