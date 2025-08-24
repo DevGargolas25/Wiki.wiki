@@ -19,6 +19,16 @@
 - How many times has a brigadier accessed the dynamic map of medical resources during emergencies in the last 30 days? (Extra por si las moscas)
 
 #### **Type 3: Feature analysis**
+- In the last month, which emergency features have shown the highest and lowest adoption rates?
+- What percentage of students have enabled location permissions for the app?
+- Which core features are used less thank 3 times per week?
 
+#### **Type 4: Benefits from data**
+- What are the most common emergencies? (Useful for insurance companies)
+- What campus areas have the highest frequency of emergency reports? (Extra por si las moscas)
+
+
+#### **Type 5: Mixed types**
+- (¿) Ni idea
 
 ### **6. VD Map**
