@@ -29,6 +29,7 @@
 
 
 #### **Type 5: Mixed types**
-- (¿) Ni idea
+- How does the average response time for emergencies assigned through the Automatic Assignment System compare to the response time for unassigned emergencies?
+
 
 ### **6. VD Map**
