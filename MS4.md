@@ -4,15 +4,30 @@
 
 ### **3. PAS Diagram**
 
-1) For a student persona
+1) For a student persona:
 - P: I need a way to easilly and quickly communicate with the student brigade in case I'm having a health emergency
 - A: Last time something like that happened, I called a classmate who tried to use the phone, but he didn't know the extension so he rushed to call security
 - S: Have an app  in my cellphone where I can easily click a button and report my emergency, thus the whole brigade is notified and the nearest person can help me
 
-2) For a student persona
+2) For a student persona:
 - P: During any health emergency (like an asthma or epilectic attack) people need to know my health information so they know how to assist me, but logically communicating in such situation is becomes a nightmare
 - A: I've tried to always be with someone who knows me so he can communicate for me, but it is hard to always accomplish. I also try to carry with me cards with my health information, but it can be though to communicate I have them or even give them myself.
 - S: Have an app that know my health information, thus when I report my issue, the student brigade easily know my how to help.
+
+3) For the supervisor perona:
+- P: I need a way to consolidate all brigade information (availability, incidents, and reports) so I can provide precise updates to university leadership.
+- A: Right now, I gather data from fragmented sources like WhatsApp, emails, and spreadsheets, which takes a lot of time and creates errors or delays in communication.
+- S: Have an app that centralizes incident reporting and brigade availability in real time, so I can generate accurate reports quickly and improve communication with leadership.
+
+4) For the supervisor persona:
+- P: During big incidents, I need real-time visibility of brigade availability and response actions to coordinate efficiently.
+- A: Currently, I rely on manual calls and messages with the brigade, which leads to confusion, stress, and loss of valuable time during emergencies.
+- S: Have an app that shows me in real time which brigade members are available and responding, so I can coordinate resources effectively and reduce delays.
+
+5) For the supervisor persona:
+- P: I need to demonstrate the impact of the brigade to secure more budget and preventive resources.
+- A: Preparing reports is slow because I must compile information manually from different sources, and sometimes I lack precise data to convince leadership.
+- S: Have an app that automatically tracks incidents, responses, and outcomes, generating clear statistics and visualizations I can present to leadership to secure support and funding.
 
 ### **4. Context Canvas**
 
