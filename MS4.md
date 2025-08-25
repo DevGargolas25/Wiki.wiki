@@ -4,6 +4,16 @@
 
 ### **3. PAS Diagram**
 
+1) For a student persona
+- P: I need a way to easilly and quickly communicate with the student brigade in case I'm having a health emergency
+- A: Last time something like that happened, I called a classmate who tried to use the phone, but he didn't know the extension so he rushed to call security
+- S: Have an app  in my cellphone where I can easily click a button and report my emergency, thus the whole brigade is notified and the nearest person can help me
+
+2) For a student persona
+- P: During any health emergency (like an asthma or epilectic attack) people need to know my health information so they know how to assist me, but logically communicating in such situation is becomes a nightmare
+- A: I've tried to always be with someone who knows me so he can communicate for me, but it is hard to always accomplish. I also try to carry with me cards with my health information, but it can be though to communicate I have them or even give them myself.
+- S: Have an app that know my health information, thus when I report my issue, the student brigade easily know my how to help.
+
 ### **4. Context Canvas**
 
 ### **5. Business Questions**
