@@ -1,5 +1,11 @@
 ### **1. Problem and Solution Descriptions**
 
+**Problem description:**
+At the university, emergencies are currently reported mainly through phone calls to the student brigade. This method is not always fast or effective, and in critical moments where every second matters, communication delays can put people at risk and reduce the impact of the response.
+
+**Solution description:**
+A digital platform that allows students to quickly request help from the brigade through their phones. The system would provide precise location data, allow faster communication, and notify the closest responders, making emergency attention more efficient and reliable across the campus.
+
 ### **2. Extra Persona (Analytics Persona)**
 
 ### **3. PAS Diagram**
