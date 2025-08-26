@@ -49,6 +49,16 @@ A digital platform that allows students to quickly request help from the brigade
 - A: Right now I have to check different systems or even paper records, which wastes time and could put the patient at risk
 - S: Have an app that immediately shows me the most important information when reporting an emergency, so I can act faster and more safely
 
+8) For a brigadier persona:
+- P: Although there are phones on display around the university, students often don’t know how to use them during an emergency. They get confused with the extensions or hesitate, which delays the alert reaching me as a brigadier.
+- A: Currently, I depend on students figuring out how to use the phones, or on someone running to security for help. This means I usually get notified late, with incomplete information.
+- S: Have an app that allows students to trigger an alert instantly from their own phone, without needing to find or understand the campus phones. The alert includes location and key medical details, so I can respond faster and more effectively.
+
+9) For a brigadier persona:
+- P: When emergencies happen, I lose valuable time trying to figure out whether the student has chronic conditions like asthma, epilepsy, or hypertension that affect how I should treat them.
+- A: Currently, unless the student carries a health card or bracelet, which many don’t, I have no way of knowing. That means I must give generic first aid, which might not always be the safest option.
+- S: Have an app that displays the student’s pre-registered health information as soon as the emergency is reported. The system highlights only the most relevant details depending on the case, such as allergies, seizure history for epilepsy, so I can act faster and more accurately.
+
 ### **4. Context Canvas**
 
 ### **5. Business Questions**
