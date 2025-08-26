@@ -61,6 +61,9 @@ A digital platform that allows students to quickly request help from the brigade
 
 ### **4. Context Canvas**
 
+![Context Canva](https://github.com/user-attachments/assets/464b7f1d-0114-4d4f-81bf-00f85ae5bc98)
+
+
 ### **5. Business Questions**
 #### **Type 1: App's telemetry**
 - What is the average response time when sending an emergency alert?
