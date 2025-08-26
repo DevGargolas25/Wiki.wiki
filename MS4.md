@@ -61,7 +61,8 @@ A digital platform that allows students to quickly request help from the brigade
 
 ### **4. Context Canvas**
 
-https://drive.google.com/file/d/1S5qf1B5be3TrVQMO3LmQq17MVZRgOqTq/view?usp=sharing
+Take a closer look at this link: https://drive.google.com/file/d/1S5qf1B5be3TrVQMO3LmQq17MVZRgOqTq/view?usp=sharing
+
 ![Context Canva](https://github.com/user-attachments/assets/464b7f1d-0114-4d4f-81bf-00f85ae5bc98)
 
 
