@@ -8,6 +8,10 @@ A digital platform that allows students to quickly request help from the brigade
 
 ### **2. Extra Persona (Analytics Persona)**
 
+### **2. Extra Persona (nursery Persona)**
+<img width="652" height="702" alt="image" src="https://github.com/user-attachments/assets/1c656695-f639-4b50-8869-09310826138a" />
+
+
 ### **3. PAS Diagram**
 
 1) For a student persona:
@@ -34,6 +38,16 @@ A digital platform that allows students to quickly request help from the brigade
 - P: I need to demonstrate the impact of the brigade to secure more budget and preventive resources.
 - A: Preparing reports is slow because I must compile information manually from different sources, and sometimes I lack precise data to convince leadership.
 - S: Have an app that automatically tracks incidents, responses, and outcomes, generating clear statistics and visualizations I can present to leadership to secure support and funding.
+
+6) For a nursery persona:
+- P: When there’s an emergency, I need to communicate with the medical team right away, but calls or WhatsApp often cause delays and confusion
+- A: I usually try to call or send messages, but sometimes no one answers quickly, or the information gets lost between different chats
+- S: Have an app that sends alerts instantly to both the medical staff and the brigades, showing who is actually available in real time
+
+7) For a nursery persona:
+- P: In critical moments, I need instant access to my patient’s medical history — allergies, conditions, medications — but it’s not always at hand
+- A: Right now I have to check different systems or even paper records, which wastes time and could put the patient at risk
+- S: Have an app that immediately shows me the most important information when reporting an emergency, so I can act faster and more safely
 
 ### **4. Context Canvas**
 
