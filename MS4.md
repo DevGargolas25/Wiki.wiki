@@ -15,16 +15,16 @@ A digital platform that allows students to quickly request help from the brigade
 ### **3. PAS Diagram**
 
 1) For a student persona:
-- P: I need a way to easilly and quickly communicate with the student brigade in case I'm having a health emergency
+- P: I need a way to easily and quickly communicate with the student brigade in case I'm having a health emergency
 - A: Last time something like that happened, I called a classmate who tried to use the phone, but he didn't know the extension so he rushed to call security
 - S: Have an app  in my cellphone where I can easily click a button and report my emergency, thus the whole brigade is notified and the nearest person can help me
 
 2) For a student persona:
-- P: During any health emergency (like an asthma or epilectic attack) people need to know my health information so they know how to assist me, but logically communicating in such situation is becomes a nightmare
+- P: During any health emergency (like an asthma or epileptic attack) people need to know my health information so they know how to assist me, but logically communicating in such situation is becomes a nightmare
 - A: I've tried to always be with someone who knows me so he can communicate for me, but it is hard to always accomplish. I also try to carry with me cards with my health information, but it can be though to communicate I have them or even give them myself.
 - S: Have an app that know my health information, thus when I report my issue, the student brigade easily know my how to help.
 
-3) For the supervisor perona:
+3) For the supervisor persona:
 - P: I need a way to consolidate all brigade information (availability, incidents, and reports) so I can provide precise updates to university leadership.
 - A: Right now, I gather data from fragmented sources like WhatsApp, emails, and spreadsheets, which takes a lot of time and creates errors or delays in communication.
 - S: Have an app that centralizes incident reporting and brigade availability in real time, so I can generate accurate reports quickly and improve communication with leadership.
@@ -58,6 +58,16 @@ A digital platform that allows students to quickly request help from the brigade
 - P: When emergencies happen, I lose valuable time trying to figure out whether the student has chronic conditions like asthma, epilepsy, or hypertension that affect how I should treat them.
 - A: Currently, unless the student carries a health card or bracelet, which many don’t, I have no way of knowing. That means I must give generic first aid, which might not always be the safest option.
 - S: Have an app that displays the student’s pre-registered health information as soon as the emergency is reported. The system highlights only the most relevant details depending on the case, such as allergies, seizure history for epilepsy, so I can act faster and more accurately.
+
+10) For a brigadier persona:
+- P: When emergencies happen, I struggle to find the exact location of the person that needs help.
+- A: I try to talk with the caller and spend time making out what they are saying and finding out the location of the person.
+- S: Have an app that displays a map with the student’s and my exact location to navigate the campus more easily.
+
+11) For a brigadier persona:
+- P: When emergencies happen, I often spend valuable time waiting while we coordinate what to do with the other brigadiers, and I often times arrive to a situation that has already been solved by another brigadier.
+- A: We communicate through phone calls and WhatsApp to figure out who can attend the situation.
+- S: Have an app that automatically decides which brigadier should attend what situation and notifies said brigadier.
 
 ### **4. Context Canvas**
 
