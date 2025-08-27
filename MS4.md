@@ -80,6 +80,7 @@ Take a closer look at this link: https://drive.google.com/file/d/1S5qf1B5be3TrVQ
 #### **Type 1: App's telemetry**
 - What is the average response time when sending an emergency alert?
 - What app module crashes more frequently?
+
 **Justification**: These questions relate directly to app telemetry because they measure the app’s internal performance and stability. The data helps developers detect failures or bottlenecks and improve reliability without involving the end user directly.
 
 #### **Type 2: Direct user experience improvement**
@@ -87,6 +88,7 @@ Take a closer look at this link: https://drive.google.com/file/d/1S5qf1B5be3TrVQ
 - How long does it take for the nearest brigadier to respond to an emergency alert after the user sends it?
 - How many seconds does it take for the dynamic and predective maps to generate an evacuation route in an emergency?
 - How many times has a brigadier accessed the dynamic map of medical resources during emergencies in the last 30 days?
+
 **Justification**: These questions focus on the user’s direct interaction with the app. By measuring how fast or frequently critical features are used, the insights can improve daily usability and ensure users perceive the app as effective.
 
 #### **Type 3: Feature analysis**
@@ -94,15 +96,18 @@ Take a closer look at this link: https://drive.google.com/file/d/1S5qf1B5be3TrVQ
 - What percentage of students have enabled location permissions for the app?
 - Which core features are used less than 3 times per week?
 - Is the response time less than 2 seconds after using the medical history via NFC?
+
 **Justification**: These questions evaluate how features are being adopted and whether they meet performance expectations. The answers will help the team decide if features should be kept, modified, or removed, guiding the evolution of the app.
 
 #### **Type 4: Benefits from data**
 - What are the most common emergencies? (Useful for insurance companies)
 - What campus areas have the highest frequency of emergency reports? 
+
 **Justification**: These questions explore patterns in the collected data that, while not directly improving user experience, can provide value to third parties such as insurers or campus safety planners.
 
 #### **Type 5: Mixed types**
 - How does the average response time for emergencies assigned through the Automatic Assignment System compare to the response time for unassigned emergencies?
+
 **Justification:** This question combines telemetry, user experience, and feature analysis. It helps both improve the feature and validate its real impact.
 
 
