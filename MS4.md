@@ -6,6 +6,8 @@ At the university, emergencies are currently reported mainly through phone calls
 **Solution description:**
 A digital application that allows students to quickly request help from the brigade through their phones. The system would provide precise location data, allow faster communication and notify the closest responders, making emergency attention more efficient and reliable across the campus. With mutiple features focused on our main client, our app will improve not just the way students communicate with the brigade, but how the  brigade coordinates itself, evaluates its effectiveness, and integrate them with the whole university emergency response team, especially the health center. 
 
+![Persona supervisor](https://github.com/eltapazul57/Publico/blob/245e814862346a66d0e4bf37c328320e679b1387/finalpersona.drawio.png)
+
 ### **2. Extra Persona (Analytics Persona)**
 
 In our previous MS we decided to have 3 personas (student, brigadier, brigade coordinator). Considering what we learned during class, and considering the recomendations of our teacher, we consider the **brigade coordinator as the Analytics persona**, since all the value this persona can get from our solution involves data process and exposition, rather than direct features. For this reason, we decided to update the description of this persona based on the previous specification made on MS3. Futherly, we want to describe another persona, the **Nursery**, which would take the brigades coordinator place as he becomes our new analytics Persona. 
