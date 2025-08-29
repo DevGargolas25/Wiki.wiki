@@ -8,6 +8,8 @@ A digital platform that allows students to quickly request help from the brigade
 
 ### **2. Extra Persona (Analytics Persona)**
 
+In our previous MS we decided to have 3 personas (student, brigadier, brigade coordinator). Considering what we learned during class, and considering the recomendations of our teacher, we consider the **brigade coordinator as the Analytics persona**, since all the value this persona can get from our solution involves data process and exposition, rather than direct features. For this reason, we decided to update the description of this persona based on the previous specification made on MS3. Futherly, we want to describe another persona, the **Nursery**, which would take the brigades coordinator place as he becomes our new analytics Persona. 
+
 ### **2. Extra Persona (nursery Persona)**
 <img width="652" height="702" alt="image" src="https://github.com/user-attachments/assets/1c656695-f639-4b50-8869-09310826138a" />
 
