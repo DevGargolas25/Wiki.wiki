@@ -4,7 +4,7 @@
 At the university, emergencies are currently reported mainly through phone calls to the student brigade. This method is not fast nor effective, and in critical moments where every second matters, communication delays can put people at risk and reduce the impact of the response. Thus, we want to address such communication, coordination and logistic issues in the student brigade.
 
 **Solution description:**
-A digital application that allows students to quickly request help from the brigade through their phones. The system would provide precise location data, allow faster communication and notify the closest responders, making emergency attention more efficient and reliable across the campus. With mutiple features focused on our main client, our app will improve not the way students communicate with the brigade, but how the how brigade coordinates itself, evaluates its effectiveness, and integrate them with the whole university emergency response team, especially the health center. 
+A digital application that allows students to quickly request help from the brigade through their phones. The system would provide precise location data, allow faster communication and notify the closest responders, making emergency attention more efficient and reliable across the campus. With mutiple features focused on our main client, our app will improve not just the way students communicate with the brigade, but how the  brigade coordinates itself, evaluates its effectiveness, and integrate them with the whole university emergency response team, especially the health center. 
 
 ### **2. Extra Persona (Analytics Persona)**
 
