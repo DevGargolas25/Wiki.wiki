@@ -84,35 +84,35 @@ Take a closer look at this link: https://drive.google.com/file/d/1S5qf1B5be3TrVQ
 
 ### **5. Business Questions**
 #### **Type 1: App's telemetry**
-- What is the average response time when sending an emergency alert?
-- What app module crashes more frequently?
+- **What is the average response time when sending an emergency alert?** This question measures system performance, it is telemetry because it tracks a technical metric.
+- **What app module crashes more frequently?** This question measures the points of failure of the app, it is telemetry because the data comes from the app.
 
 **Justification**: These questions relate directly to app telemetry because they measure the app’s internal performance and stability. The data helps developers detect failures or bottlenecks and improve reliability without involving the end user directly.
 
 #### **Type 2: Direct user experience improvement**
-- How often do users update their medical history in the app per month?
+- **How often do users update their medical history in the app per month?** This question directly impacts the users, it measures an action that an user make. It could generate a remainder for the user to keep the medical information updated.
 - How long does it take for the nearest brigadier to respond to an emergency alert after the user sends it?
 - How many seconds does it take for the dynamic and predective maps to generate an evacuation route in an emergency?
-- How many times has a brigadier accessed the dynamic map of medical resources during emergencies in the last 30 days?
+- **How many times has a brigadier accessed the dynamic map of medical resources during emergencies in the last 30 days?** This question measures brigadier engament with a feature of the map. If the brigadier is not using the map, a notification could work as a remainder.
+- **What percentage of students have enabled location permissions for the app?** This question relates to the permisions needed by the application to work properly. If an user does not have the permision enabled, a notification could be used so the user activate the permisions.
 
 **Justification**: These questions focus on the user’s direct interaction with the app. By measuring how fast or frequently critical features are used, the insights can improve daily usability and ensure users perceive the app as effective.
 
 #### **Type 3: Feature analysis**
-- In the last month, which emergency features have shown the highest and lowest adoption rates?
-- What percentage of students have enabled location permissions for the app?
-- Which core features are used less than 3 times per week?
-- Is the response time less than 2 seconds after using the medical history via NFC?
+- **In the last month, which emergency features have shown the highest and lowest adoption rates?** This question helps to identify which features the users value the most and the lowest. It belongs to analysis because it informs decisions about improving or removing functionalities.
+- **Which core features are used less than 3 times per week?** If a feature has low usage it is necessary to understand if it is working as intended or it needs redesign.
+- **Is the response time less than 2 seconds after using the medical history via NFC?** The performance of this feature is critical in an emergency. This question answers if the performance of the feature meets the standards.
 
 **Justification**: These questions evaluate how features are being adopted and whether they meet performance expectations. The answers will help the team decide if features should be kept, modified, or removed, guiding the evolution of the app.
 
 #### **Type 4: Benefits from data**
-- What are the most common emergencies? (Useful for insurance companies)
-- What campus areas have the highest frequency of emergency reports? 
+- **What are the most common emergencies?** Insurance companies would be interested in the most common emergencies that occur in the university so they can offer a specific insurance for the students and for the university.
+- **What campus areas have the highest frequency of emergency reports?** This question help the university identify where are emergencies happening and investigate if the number is very high. If lot of emergencies happen in the same area, preventive measures could be applied.
 
 **Justification**: These questions explore patterns in the collected data that, while not directly improving user experience, can provide value to third parties such as insurers or campus safety planners.
 
 #### **Type 5: Mixed types**
-- How does the average response time for emergencies assigned through the Automatic Assignment System compare to the response time for unassigned emergencies?
+- **How does the average response time for emergencies assigned through the Automatic Assignment System compare to the response time for unassigned emergencies?** This question combines telemetry and feature analisys to measure teh system performance and the impact on how quickly users get help.
 
 **Justification:** This question combines telemetry, user experience, and feature analysis. It helps both improve the feature and validate its real impact.
 
