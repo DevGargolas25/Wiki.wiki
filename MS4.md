@@ -69,7 +69,11 @@ In our previous MS we decided to have 3 personas (student, brigadier, brigade co
 11) For a brigadier persona:
 - P: When emergencies happen, I often spend valuable time waiting while we coordinate what to do with the other brigadiers, and I often times arrive to a situation that has already been solved by another brigadier.
 - A: We communicate through phone calls and WhatsApp to figure out who can attend the situation.
-- S: Have an app that automatically decides which brigadier should attend what situation and notifies said brigadier.
+- S: Have an app that automatically decides which brigadier should attend what situation and notifies said brigadier. 
+12) For a student persona: 
+- P: I have some recurrent seizures episodes triggered by stress, lack of sleep, or environmental conditions (flashing lights, heat, noise). Without proper awareness, people around them may not recognize early warning signs, missing the chance to prevent escalation.
+- A: Ignore early symptoms until the seizure starts, use a proactive system to recognize and manage triggers in advance.
+- S: An application that has a pre-seizure warning log where students can register their symptoms like dizziness and give some recomendations about the environmetn.  
 
 ### **4. Context Canvas**
 
