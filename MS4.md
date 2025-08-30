@@ -13,7 +13,7 @@ In our previous MS we decided to have 3 personas (student, brigadier, brigade co
 <img width="852" height="902" alt="brigadier_admin drawio" src="https://github.com/user-attachments/assets/5105236f-9ae4-4e88-b80a-fd7f9ca5dac4" />
 
 ### **2. Extra Persona (nursery Persona)**
-<img width="652" height="702" alt="image" src="https://github.com/user-attachments/assets/1c656695-f639-4b50-8869-09310826138a" />
+<img width="852" height="902" alt="image" src="https://github.com/user-attachments/assets/1c656695-f639-4b50-8869-09310826138a" />
 
 
 ### **3. PAS Diagram**
