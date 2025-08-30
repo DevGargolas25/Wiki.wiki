@@ -93,8 +93,8 @@ Take a closer look at this link: https://drive.google.com/file/d/1S5qf1B5be3TrVQ
 
 #### **Type 2: Direct user experience improvement**
 - **How often do users update their medical history in the app per month?** This question directly impacts the users, it measures an action that an user make. It could generate a remainder for the user to keep the medical information updated.
-- How long does it take for the nearest brigadier to respond to an emergency alert after the user sends it?
-- How many seconds does it take for the dynamic and predective maps to generate an evacuation route in an emergency?
+- How long does it take for the nearest brigadier to respond to an emergency alert after the user sends it? This question measures the response time that take the application when there is an emergency. 
+- How many seconds does it take for the dynamic and predective maps to generate an evacuation route in an emergency? This questions meausres the update time that the application must perform in order to generate the map in real time with the most effective and available routes.
 - **How many times has a brigadier accessed the dynamic map of medical resources during emergencies in the last 30 days?** This question measures brigadier engament with a feature of the map. If the brigadier is not using the map, a notification could work as a remainder.
 - **What percentage of students have enabled location permissions for the app?** This question relates to the permisions needed by the application to work properly. If an user does not have the permision enabled, a notification could be used so the user activate the permisions.
 
