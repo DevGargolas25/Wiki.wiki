@@ -6,7 +6,7 @@ At the university, emergencies are currently reported mainly through phone calls
 **Solution description:**
 A digital application that allows students to quickly request help from the brigade through their phones. The system would provide precise location data, allow faster communication and notify the closest responders, making emergency attention more efficient and reliable across the campus. With mutiple features focused on our main client, our app will improve not just the way students communicate with the brigade, but how the  brigade coordinates itself, evaluates its effectiveness, and integrate them with the whole university emergency response team, especially the health center. 
 
-<img width="1200" height="700" alt="brigadier_admin drawio" src="https://github.com/user-attachments/assets/5105236f-9ae4-4e88-b80a-fd7f9ca5dac4" />
+<img width="652" height="702" alt="brigadier_admin drawio" src="https://github.com/user-attachments/assets/5105236f-9ae4-4e88-b80a-fd7f9ca5dac4" />
 
 ### **2. Extra Persona (Analytics Persona)**
 
