@@ -70,7 +70,7 @@ Spotify is designed to focus on a wide range of demographics, from kids to elder
 - **Secondary:** Dark Gray (#121212), Light Gray (#B3B3B3)
 
 ### Sensors
-d
+- **Multi-device fetures:** it detects what device you are playing music in and your environment. If you are in your car, if you connected your headphones or speaker, it knows in which you are playing.
 
 
 
