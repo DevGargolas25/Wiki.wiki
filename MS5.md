@@ -91,7 +91,7 @@ The app collects anonymized and aggregated data such as: most common emergencies
 - Campus safety and planning units (to identify areas that need improvements).  
 - Health service providers (to understand student health trends).  
 
-**Use of proceeds:** any income from data partnerships is redirected exclusively to app maintenance and continuous operation.  
+**Use of incomes:** any income from data partnerships is redirected exclusively to app maintenance and continuous operation.  
 
 ### 3. Principles
 - **Free access:** the app remains free for all students and brigadiers.  
