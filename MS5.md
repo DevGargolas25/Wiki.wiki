@@ -37,13 +37,20 @@ d
 **Spotify** Is an app that...
 
 ### Features
-d
+- **Personalized recommended playlist:** we love how the app itself suggest new playlists with music according to the user's taste. It saves people much time when looking for music of certain gendre or mood, but it also exposes each person to new songs, either recently launched or old ones. All of this allows their customers to discover new artists and take music experience to another level.
+- **Friends, artists and playlists following:** it is really fun to be able to share your profile with friends and family so you can either see what they usually listen too, but also collaborate in many playlists and easily recommend new music. We also like how you can follow your favorite artists and playlist, such that the app updates you inmediatelly after an album release or the like, which makes people, like us, very happy.
 
 ### Revenue Model
-d
+**Fremium model:** investigating a little we found this new term. Although we are analyzing the paid version, its worth mentioning the whole revenue model of the application itself. It has 2 tiers:
+- Free tier, supported by ads (limited skips, standard audio quality).
+- Premium subscription, with no ads, unlimited skips, offline downloads, and higher audio quality.
 
 ### Personas
-d
+Spotify is designed to focus on a wide range of demographics, from kids to elders, available and used around the whole globe. Nonetheless, we idetify certain personas that are way more relevant to the app:
+- **Young music enthusiasts (16–30):** young people want access to unlimited music, personalized recommendations, and social sharing. They are a main target audience because older people are not so much adjusted to technology, although many are getting involved. Young, emerging artists are dominating the music scenario nowadays, thus, young fanaticates and general public want a way to easily listen to them. 
+- **:**
+
+- **:**
 
 ### Navigation and design components
 d
