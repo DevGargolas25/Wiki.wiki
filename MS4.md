@@ -4,11 +4,11 @@
 At the university, emergencies are currently reported mainly through phone calls to the student brigade. This method is not fast nor effective, and in critical moments where every second matters, communication delays can put people at risk and reduce the impact of the response. Thus, we want to address such communication, coordination and logistic issues in the student brigade.
 
 **Solution description:**
-A digital application that allows students to quickly request help from the brigade through their phones. The system would provide precise location data, allow faster communication and notify the closest responders, making emergency attention more efficient and reliable across the campus. With mutiple features focused on our main client, our app will improve not just the way students communicate with the brigade, but how the  brigade coordinates itself, evaluates its effectiveness, and integrate them with the whole university emergency response team, especially the health center. 
+A digital application that allows students to quickly request help from the brigade through their phones. The system would provide precise location data, allow faster communication and notify the closest responders, making emergency attention more efficient and reliable across the campus. With multiple features focused on our main client, our app will improve not just the way students communicate with the brigade, but how the  brigade coordinates itself, evaluates its effectiveness, and integrate them with the whole university emergency response team, especially the health center. 
 
 ### **2. Extra Persona (Analytics Persona)**
 
-In our previous MS we decided to have 3 personas (student, brigadier, brigade coordinator). Considering what we learned during class, and considering the recomendations of our teacher, we consider the **brigade coordinator as the Analytics persona**, since all the value this persona can get from our solution involves data process and exposition, rather than direct features. For this reason, we decided to update the description of this persona based on the previous specification made on MS3. Futherly, we want to describe another persona, the **Nursery**, which would take the brigades coordinator place as he becomes our new analytics Persona. 
+In our previous MS we decided to have 3 personas (student, brigadier, brigade coordinator). Considering what we learned during class, and considering the recommendations of our teacher, we consider the **brigade coordinator as the Analytics persona**, since all the value this persona can get from our solution involves data process and exposition, rather than direct features. For this reason, we decided to update the description of this persona based on the previous specification made on MS3. Furtherly, we want to describe another persona, the **Nursery**, which would take the brigades coordinator place as he becomes our new analytics Persona. 
 
 <img width="852" height="902" alt="brigadier_admin drawio" src="https://github.com/user-attachments/assets/5105236f-9ae4-4e88-b80a-fd7f9ca5dac4" />
 
@@ -75,7 +75,7 @@ In our previous MS we decided to have 3 personas (student, brigadier, brigade co
 12) For a student persona: 
 - P: I have some recurrent seizures episodes triggered by stress, lack of sleep, or environmental conditions (flashing lights, heat, noise). Without proper awareness, people around them may not recognize early warning signs, missing the chance to prevent escalation.
 - A: Ignore early symptoms until the seizure starts, use a proactive system to recognize and manage triggers in advance.
-- S: An application that has a pre-seizure warning log where students can register their symptoms like dizziness and give some recomendations about the environmetn.  
+- S: An application that has a pre-seizure warning log where students can register their symptoms like dizziness and give some recommendations about the environment.  
 
 ### **4. Context Canvas**
 
@@ -95,8 +95,8 @@ Take a closer look at this link: https://drive.google.com/file/d/1S5qf1B5be3TrVQ
 - **How often do users update their medical history in the app per month?** This question directly impacts the users, it measures an action that an user make. It could generate a remainder for the user to keep the medical information updated.
 - How long does it take for the nearest brigadier to respond to an emergency alert after the user sends it? By knowing the response time we can inform the person who is having the emergency how close help is, thus helping him relax and know aid is on its way.
 - How many seconds does it take for the dynamic and predictive maps to generate an evacuation route in an emergency? In an emergency seconds are priceless. By knowing how much time it takes to create an emergency route, we can inform the user which way to take. This is crucial because during certain emergencies (such as an earthquake) all users would want to use the same feature, but sending them through the same route at the same time would be fatal, thus we need to understand how to process request in order and the time it takes such that information is updated.
-- **How many times has a brigadier accessed the dynamic map of medical resources during emergencies in the last 30 days?** This question measures brigadier engament with a feature of the map. If the brigadier is not using the map, a notification could work as a remainder.
-- **What percentage of students have enabled location permissions for the app?** This question relates to the permisions needed by the application to work properly. If an user does not have the permision enabled, a notification could be used so the user activate the permisions.
+- **How many times has a brigadier accessed the dynamic map of medical resources during emergencies in the last 30 days?** This question measures brigadier engagement with a feature of the map. If the brigadier is not using the map, a notification could work as a remainder.
+- **What percentage of students have enabled location permissions for the app?** This question relates to the permissions needed by the application to work properly. If an user does not have the permission enabled, a notification could be used so the user activate the permissions.
 
 **Justification**: These questions focus on the user’s direct interaction with the app. By measuring how fast or frequently critical features are used, the insights can improve daily usability and ensure users perceive the app as effective.
 
@@ -110,11 +110,12 @@ Take a closer look at this link: https://drive.google.com/file/d/1S5qf1B5be3TrVQ
 #### **Type 4: Benefits from data**
 - **What are the most common emergencies?** Insurance companies would be interested in the most common emergencies that occur in the university so they can offer a specific insurance for the students and for the university.
 - **What campus areas have the highest frequency of emergency reports?** This question help the university identify where are emergencies happening and investigate if the number is very high. If lot of emergencies happen in the same area, preventive measures could be applied.
+- **Which student demography is more prone to having an emergency** This question help the university identify what type of student is having more emergencies. This could help the university help the students to adapt to their needs and keep them safe.
 
 **Justification**: These questions explore patterns in the collected data that, while not directly improving user experience, can provide value to third parties such as insurers or campus safety planners.
 
 #### **Type 5: Mixed types**
-- **How does the average response time for emergencies assigned through the Automatic Assignment System compare to the response time for unassigned emergencies?** This question combines telemetry and feature analisys to measure teh system performance and the impact on how quickly users get help.
+- **How does the average response time for emergencies assigned through the Automatic Assignment System compare to the response time for unassigned emergencies?** This question combines telemetry and feature analysis to measure the system performance and the impact on how quickly users get help.
 
 **Justification:** This question combines telemetry, user experience, and feature analysis. It helps both improve the feature and validate its real impact.
 
