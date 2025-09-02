@@ -11,10 +11,49 @@ In this analysis we examine the main aspects of the popular mobile applications 
 ---
 
 ## GoTrendier
+**GoTrendier** Is an app that...
+
+### Features
+d
+
+### Revenue Model
+d
+
+### Personas
+d
+
+### Navigation and design components
+d
+
+### Color palette
+d
+
+### Sensors
+d
 
 ---
 
-## Spotify (paid version)
+## Spotify (paid version) 
+**Spotify** Is an app that...
+
+### Features
+d
+
+### Revenue Model
+d
+
+### Personas
+d
+
+### Navigation and design components
+d
+
+### Color palette
+d
+
+### Sensors
+d
+
 
 
 
