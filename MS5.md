@@ -73,6 +73,30 @@ Spotify is designed to focus on a wide range of demographics, from kids to elder
 - **Multi-device fetures:** it detects what device you are playing music in and your environment. If you are in your car, if you connected your headphones or speaker, it knows in which you are playing.
 
 
+## **Revenue model for BrigAid**:
+
+The Student Brigade App is not designed as a profit-oriented product. Its primary objective is to ensure safety and fast response during emergencies on campus. The revenue model focuses on sustainability rather than profit generation.
+
+### 1. Donation-Based Model
+- **University support:** yearly allocations from the university’s budget dedicated to student wellbeing and safety.  
+- **Alumni contributions:** a “Campus Safety Fund” for alumni who wish to give back.  
+- **Community contributions:** voluntary donations from students, faculty, or parents.  
+- **Purpose:** all donations cover operational expenses such as server costs, technical support, and feature updates.  
+
+### 2. Data Monetization Model
+The app collects anonymized and aggregated data such as: most common emergencies, response times, high-risk locations.  
+
+**Potential partners:**  
+- Insurance companies (to design student-oriented products or improve institutional coverage).  
+- Campus safety and planning units (to identify areas that need improvements).  
+- Health service providers (to understand student health trends).  
+
+**Use of proceeds:** any income from data partnerships is redirected exclusively to app maintenance and continuous operation.  
+
+### 3. Principles
+- **Free access:** the app remains free for all students and brigadiers.  
+- **Privacy first:** data monetization only involves anonymized insights, never personal information.  
+- **Sustainability focus:** the financial model ensures the app can operate long-term without relying on user fees.  
 
 
 
