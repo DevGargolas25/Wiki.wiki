@@ -11,26 +11,35 @@ In this analysis we examine the main aspects of the popular mobile applications 
 ---
 
 ## GoTrendier
-**GoTrendier** Is an app that...
 
-### Features
-d
+GoTrendier is a mobile marketplace app for buying and selling second-hand fashion. It combines elements of social media and e-commerce, promoting sustainable and affordable fashion.  
 
-### Revenue Model
-d
+### Features  
+- **Secondhand Marketplace:** Users can buy and sell clothing and accessories, making fashion both affordable and sustainable.  
+- **Free Listing:** Sellers can upload items at no cost by simply taking photos, adding descriptions, and setting a price.  
+- **Secure Transactions:** Payments are managed safely through the app, protecting both buyers and sellers until the order is completed.  
+- **Package Send:** Once sold, sellers receive prepaid shipping labels to send items easily and reliably through Servientrega.  
 
-### Personas
-d
+### Revenue Model  
+**Commission-based model:** GoTrendier takes a percentage of each transaction from the seller. This model scales with the number of sales, meaning the more activity the app has, the more revenue it generates. It also encourages GoTrendier to continuously improve the platform.  
 
-### Navigation and design components
-d
+### Personas  
+- **Eco-friendly persona:** Users motivated by sustainability, who buy second-hand clothes to reduce waste.  
+- **Trendy persona:** Users looking for affordable, fashionable clothing.  
+- **Seller persona:** Users who want to sell clothes they no longer use, earning extra income while decluttering.  
 
-### Color palette
-d
+### Navigation and design components  
+- **Navigation bar:** The app includes a search bar at the top and a bottom navigation bar with quick access to the home feed, favorites, sell option, and profile. Its intuitive design makes it easy to use without the need for a tutorial.  
+- **Cards:** Items are presented in card format, showing key details such as price, size, and brand, making browsing clear, organized, and visually appealing.  
+- **Type of app:** GoTrendier is a native app, developed separately for iOS and Android, ensuring smooth performance and integration with device features.  
 
-### Sensors
-d
+### Color palette  
+- **Primary:** Bright Pink (#FF4081) – used in the bottom navigation bar, icons, and highlights; main identity of the brand.  
+- **Secondary:** Yellow (#FFD600) – used in homepage banners; Light Blue (#3B82F6) – used in promotional badges.  
+- **Neutral:** Black – main text; Dark Gray – secondary text and inactive icons; Light Gray – background elements; White – overall background for a clean look.  
 
+### Sensors  
+- **Camera access:** Sellers can directly use the phone camera from the app to take item photos instantly. This reduces friction in the selling process and makes it easy for users to list products quickly and authentically.  
 ---
 
 ## Spotify (paid version) 
