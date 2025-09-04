@@ -93,17 +93,18 @@ Take a closer look at this link: https://drive.google.com/file/d/1S5qf1B5be3TrVQ
 
 #### **Type 2: Direct user experience improvement**
 - **How often do users update their medical history in the app per month?** This question directly impacts the users, it measures an action that an user make. It could generate a remainder for the user to keep the medical information updated.
-- How long does it take for the nearest brigadier to respond to an emergency alert after the user sends it? By knowing the response time we can inform the person who is having the emergency how close help is, thus helping him relax and know aid is on its way.
-- How many seconds does it take for the dynamic and predictive maps to generate an evacuation route in an emergency? In an emergency seconds are priceless. By knowing how much time it takes to create an emergency route, we can inform the user which way to take. This is crucial because during certain emergencies (such as an earthquake) all users would want to use the same feature, but sending them through the same route at the same time would be fatal, thus we need to understand how to process request in order and the time it takes such that information is updated.
+- **How long does it take for the nearest brigadier to respond to an emergency alert after the user sends it?** By knowing the response time we can inform the person who is having the emergency how close help is, thus helping him relax and know aid is on its way.
+- **How many seconds does it take for the dynamic and predictive maps to generate an evacuation route in an emergency?** In an emergency seconds are priceless. By knowing how much time it takes to create an emergency route, we can inform the user which way to take. This is crucial because during certain emergencies (such as an earthquake) all users would want to use the same feature, but sending them through the same route at the same time would be fatal, thus we need to understand how to process request in order and the time it takes such that information is updated.
 - **How many times has a brigadier accessed the dynamic map of medical resources during emergencies in the last 30 days?** This question measures brigadier engagement with a feature of the map. If the brigadier is not using the map, a notification could work as a remainder.
-- **What percentage of students have enabled location permissions for the app?** This question relates to the permissions needed by the application to work properly. If an user does not have the permission enabled, a notification could be used so the user activate the permissions.
+
 
 **Justification**: These questions focus on the user’s direct interaction with the app. By measuring how fast or frequently critical features are used, the insights can improve daily usability and ensure users perceive the app as effective.
 
 #### **Type 3: Feature analysis**
 - **In the last month, which emergency features have shown the highest and lowest adoption rates?** This question helps to identify which features the users value the most and the lowest. It belongs to analysis because it informs decisions about improving or removing functionalities.
 - **Which core features are used less than 3 times per week?** If a feature has low usage it is necessary to understand if it is working as intended or it needs redesign.
-- **Is the response time less than 2 seconds after using the medical history via NFC?** The performance of this feature is critical in an emergency. This question answers if the performance of the feature meets the standards.
+- **What is the average response time when using medical history via NFC, and how does it vary by device?** The performance of this feature is critical in an emergency. This question answers if the performance of the feature meets the standards.
+- **What percentage of students have enabled location permissions for the app?** This question relates to the permissions needed by the application to work properly. If an user does not have the permission enabled, a notification could be used so the user activate the permissions.
 
 **Justification**: These questions evaluate how features are being adopted and whether they meet performance expectations. The answers will help the team decide if features should be kept, modified, or removed, guiding the evolution of the app.
 
