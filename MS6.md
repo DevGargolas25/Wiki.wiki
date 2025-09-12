@@ -6,7 +6,8 @@ In this micro-sprint we define the key design decisions regarding UI/UX interfac
 - d
 - d
 - d
-** Big thanks to our teacher Vívian Gómez for sharing her experience in Senecare's development, guiding us through our design decisions and giving us constant feedback. **
+
+**Big thanks to our teacher Vívian Gómez for sharing her experience in Senecare's development, guiding us through our design decisions and giving us constant feedback.**
 
 ##  Colour palette and its rationale
 
@@ -40,19 +41,19 @@ With this considerations in mind, and taking into account the reviewed existing 
 
 ### Icons
 
-- ** Consistency and recognition: ** We chose simple, rounded, flat-design style icons because they are immediately recognizable and easy to interpret at a glance. This reduces cognitive effort, which is crucial in a health-related context.
+- **Consistency and recognition:** We chose simple, rounded, flat-design style icons because they are immediately recognizable and easy to interpret at a glance. This reduces cognitive effort, which is crucial in a health-related context.
 
-- ** Clarity over decoration: ** Icons were selected for functionality rather than aesthetics alone. They guide users through the interface and reinforce navigation without adding visual noise, while merging appropiatelly with the apps style (color pallete, font), maintaining the apps harmony. 
+- **Clarity over decoration:** Icons were selected for functionality rather than aesthetics alone. They guide users through the interface and reinforce navigation without adding visual noise, while merging appropiatelly with the apps style (color pallete, font), maintaining the apps harmony. 
 
-- ** Approachability: ** The soft and friendly style of the icons makes the app feel less intimidating. This is important in wellbeing apps where users might already feel anxious.
+- **Approachability:** The soft and friendly style of the icons makes the app feel less intimidating. This is important in wellbeing apps where users might already feel anxious.
 
 ### Images
 
-- ** Consistency with color palette: ** Images and illustrations match the chosen palette (soft teal, greens, neutrals, and warm accents), ensuring the app feels cohesive and professional.
+- **Consistency with color palette:** Images and illustrations match the chosen palette (soft teal, greens, neutrals, and warm accents), ensuring the app feels cohesive and professional.
 
-- ** Human-centered focus: ** The illustrations and images we used convey a friendly, clean, minimalistic style. They humanize the app, showing relatable people and scenarios rather than abstract symbols, inviting people to empathize with the app. 
+- **Human-centered focus:** The illustrations and images we used convey a friendly, clean, minimalistic style. They humanize the app, showing relatable people and scenarios rather than abstract symbols, inviting people to empathize with the app. 
 
-- ** Emotional connection: ** Visuals were chosen to evoke positivity, support, and trust. Instead of clinical or technical imagery, the style depicts warmth and care, making the app feel like a supportive tool rather than a medical system. We aim for people to relate with the illustrations, calm, relaxed people receiving the proper health care. 
+- **Emotional connection:** Visuals were chosen to evoke positivity, support, and trust. Instead of clinical or technical imagery, the style depicts warmth and care, making the app feel like a supportive tool rather than a medical system. We aim for people to relate with the illustrations, calm, relaxed people receiving the proper health care. 
 
 
 ## UI prototype
