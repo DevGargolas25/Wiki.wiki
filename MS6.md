@@ -24,8 +24,8 @@ With this considerations in mind, and taking into account the reviewed apps, we 
 | **Soft teal / turquoise (green-blue)**  <br>`#4CB9B1` | Combines the calmness of blue with the healing and renewal of green. Conveys freshness, serenity, and balance. | Creates a sense of safety and calm, lowering user stress when entering personal health data. Signals trustworthiness and wellbeing. |
 | **Green shades**  <br>`#6EC177` | Associated with growth, balance, recovery, and nature. | Reinforces the idea of health, prevention, and healing rather than rigid medical treatment. |
 | **White / light neutral**  <br>`#FFFFFF` | Communicate clarity, cleanliness, simplicity, and transparency. | Keep the interface uncluttered and readable. Suggest “clean space,” which builds trust when sharing sensitive information. |
-| **Soft warm accent (light coral)**  <br>`#F7AFA0` | Adds friendliness, optimism, and a human touch without overwhelming the interface. | Useful for highlighting confirmations or positive feedback (“Report submitted successfully”) in a reassuring, non-alarming way. |
-| **Moderate contrast (dark gray for text)**  <br>`#333333` | Ensures readability and accessibility. | Helps users clearly see buttons, icons, and text, which is essential for trust and usability in health apps. |
+| ** Light Coral / dark salmon colour (Soft warm accent)**  <br>`#F7AFA0` | Adds friendliness, warmth, optimism, and a human touch without overwhelming the interface. | Useful for highlighting confirmations or positive feedback (“Report submitted successfully”) in a reassuring, non-alarming way. |
+| **Moderate contrast (dark gray for text)**  <br>`#333333` | Ensures readability and accessibility through contrast with lighter tones. | Helps users clearly see buttons, icons, and text, which is essential for trust and usability in health apps. |
 
 
 ## Fonts
