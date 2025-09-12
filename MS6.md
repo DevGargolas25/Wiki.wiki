@@ -33,8 +33,7 @@ With this considerations in mind, and taking into account the reviewed existing 
 
 
 ## Fonts
-
-
+We chose Poppins as the main font for the application because of its modern, rounded sans-serif style, which balances professionalism with friendliness. In the context of a health and wellbeing app, typography must be highly legible under stress while also feeling approachable, so users can quickly read instructions and interact without confusion.
 
 
 ## Icons and images
