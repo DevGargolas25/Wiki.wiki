@@ -3,10 +3,10 @@
 
 In this micro-sprint we define the key design decisions regarding UI/UX interfaces for our app solution. We throughly explored other solutions for similar problems already implemented to guide ourselves on how to make our application appealing to the user, while maintaining an easy level usage, thus guaranteeing our solution's pratical usage and aesthetic excellence. Some consulted solutions were:
 
-- d
-- d
-- d
-- d
+- [For the images](https://storyset.com/illustration/first-aid-kit/pana)
+- [For the layout](https://www.behance.net/gallery/225232283/AlertMe-An-IncidenceEmergency-Report-Mobile-App?tracking_source=search_projects|emergency+app&l=14)
+- [For the colors and styling](https://thesoftwaredesignlab.github.io/Senecare/)
+
 
 **Big thanks to our teacher Vívian Gómez for sharing her experience in Senecare's development, guiding us through our design decisions and giving us constant feedback.**
 
