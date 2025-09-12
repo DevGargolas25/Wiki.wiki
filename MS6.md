@@ -6,9 +6,10 @@ In this micro-sprint we define the key design decisions regarding UI/UX interfac
 - d
 - d
 - d
+** Big thanks to our teacher Vívian Gómez for sharing her experience in Senecare's development, guiding us through our design decisions and giving us constant feedback. **
 
 ##  Colour palette and its rationale
-* Big thanks to our teacher Vívian Gómez for sharing her experience in Senecare's development, guiding us through our design decisions and giving us constant feedback. 
+
 
 **Why color matters in health and wellbeing applications?**
 
@@ -18,7 +19,7 @@ In this micro-sprint we define the key design decisions regarding UI/UX interfac
 
 - Guiding attention and usability: Colors structure the visual hierarchy — they indicate where to look first, which buttons to tap, and which information is most important. This reduces cognitive load and improves the flow of interaction. 
 
-With this considerations in mind, and taking into account the reviewed apps, we choose the following pallete:
+With this considerations in mind, and taking into account the reviewed existing apps, we choose the following pallete:
 
 | Color / Tone | Psychological Meaning | How it Supports a Health/Wellbeing App |
 |--------------|--------------------------|-----------------------------------------|
@@ -34,26 +35,67 @@ With this considerations in mind, and taking into account the reviewed apps, we 
 
 
 
+
 ## Icons and images
 
 ### Icons
 
-- Consistency and recognition: We chose icons in a style similar to Senecare (simple, rounded, flat-design style) because they are immediately recognizable and easy to interpret at a glance. This reduces cognitive effort, which is crucial in a health-related context.
+- ** Consistency and recognition: ** We chose simple, rounded, flat-design style icons because they are immediately recognizable and easy to interpret at a glance. This reduces cognitive effort, which is crucial in a health-related context.
 
-- Clarity over decoration: Icons were selected for functionality rather than aesthetics alone. They guide users through the interface and reinforce navigation without adding visual noise.
+- ** Clarity over decoration: ** Icons were selected for functionality rather than aesthetics alone. They guide users through the interface and reinforce navigation without adding visual noise, while merging appropiatelly with the apps style (color pallete, font), maintaining the apps harmony. 
 
-- Approachability: The soft and friendly style of the icons makes the app feel less intimidating. This is important in wellbeing apps where users might already feel anxious.
+- ** Approachability: ** The soft and friendly style of the icons makes the app feel less intimidating. This is important in wellbeing apps where users might already feel anxious.
 
 ### Images
 
-- Human-centered focus: The illustrations and images we used echo the Senecare style (friendly, clean, minimalistic, health-related) but are adapted to our university context. They humanize the app, showing relatable people and scenarios rather than abstract symbols.
+- ** Consistency with color palette: ** Images and illustrations match the chosen palette (soft teal, greens, neutrals, and warm accents), ensuring the app feels cohesive and professional.
 
-- Emotional connection: Visuals were chosen to evoke positivity, support, and trust. Instead of clinical or technical imagery, the style conveys warmth and care, making the app feel like a supportive tool rather than a medical system.
+- ** Human-centered focus: ** The illustrations and images we used convey a friendly, clean, minimalistic style. They humanize the app, showing relatable people and scenarios rather than abstract symbols, inviting people to empathize with the app. 
 
-- Consistency with color palette: Images and illustrations match the chosen palette (soft teal, greens, neutrals, and warm accents), ensuring the app feels cohesive and professional.
+- ** Emotional connection: ** Visuals were chosen to evoke positivity, support, and trust. Instead of clinical or technical imagery, the style depicts warmth and care, making the app feel like a supportive tool rather than a medical system. We aim for people to relate with the illustrations, calm, relaxed people receiving the proper health care. 
 
 
 ## UI prototype
 
+We add some pictures of the main visual sections of our mobile app prototype. We invite you to explore the following link for the complete Figma prototype: h
+
+
 ## Navigational patterns
 
+The navigation design of the app is centered around **clarity, accessibility, and speed**, ensuring students can quickly access both preventive and emergency resources. The structure follows a **home-first orientation** with a bottom navigation bar for constant access to core features.
+
+### Home Screen
+- **Greeting section**: A personalized message (“Hi *Name*!”) appears at the top to create a friendly and welcoming environment.  
+- **Profile management**: On the top-right corner, users can find a button to edit their personal information, ensuring easy access to account settings.  
+- **Brigade sign-up**: Below the greeting, a banner image directs users to join the student health brigade.  
+- **Tutorial carousel**: A video carousel highlights emergency tutorial content directly from the home page, making preventive education prominent.  
+- **Navigation bar**: At the bottom, a fixed nav bar provides access to the app’s five core sections.  
+
+### **Navigation Bar**
+
+### 1. Home (far left)
+- Redirects the user back to the **Home Screen** described above.  
+- Ensures that users can always return to a familiar starting point, maintaining a clear and consistent navigation flow.  
+
+
+### 2. Map (left-middle)
+- Provides **real-time location tracking**.  
+- Highlights **emergency meeting points** on campus, helping users quickly orient themselves during critical situations.  
+- Serves as both a preventive and reactive tool for safe navigation.  
+
+### 3. Emergency (center button)
+- The central action in the navigation bar for **fast accessibility**.  
+- **Step 1: Confirmation widget**: When tapped, it prompts users to confirm the emergency call, reducing accidental triggers.  
+- **Step 2: Emergency communication**: Upon confirmation, users are directed to a chat with a brigadier.  
+- **Step 3: Live location sharing**: The chat interface includes a map showing the brigadier’s live location for real-time assistance.  
+
+### 4. Chatbot (right-middle)
+- Opens an AI-powered chatbot trained on **health guidelines and Uniandes-specific safety protocols**.  
+- Users can ask health-related questions, receive instructions for emergencies, and access official university safety information.  
+- Ensures **24/7 access** to reliable and context-specific support.  
+
+### 5. Videos (far right)
+- A **video section** dedicated to educational and preventive content.  
+- **Search bar** at the top for targeted queries.  
+- **Filter options** below the search (e.g., “Most viewed,” “Earthquake instructions”).  
+- **Video carousel** for additional learning resources, keeping the interface consistent with the home screen.  
