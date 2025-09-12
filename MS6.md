@@ -14,11 +14,11 @@ In this micro-sprint we define the key design decisions regarding UI/UX interfac
 
 **Why color matters in health and wellbeing applications?**
 
-- Trust and anxiety reduction: In health-related contexts, colors are not just decoration. They strongly shape how users perceive credibility, calmness, and ease of use. A well-chosen palette can reduce anxiety and foster confidence in the app, specially during emergencies, when panic, nervousness and stress must be controlled to not make any mistakes and act properlly.
+- **Trust and anxiety reduction:** In health-related contexts, colors are not just decoration. They strongly shape how users perceive credibility, calmness, and ease of use. A well-chosen palette can reduce anxiety and foster confidence in the app, specially during emergencies, when panic, nervousness and stress must be controlled to not make any mistakes and act properlly.
 
-- Emotional support through visuals: Calming and welcoming tones can make users feel more comfortable when reporting symptoms or checking their wellbeing. We need users to trust the app, feel more safe just by having this quick, simple, useful app.
+- **Emotional support through visuals:** Calming and welcoming tones can make users feel more comfortable when reporting symptoms or checking their wellbeing. We need users to trust the app, feel more safe just by having this quick, simple, useful app.
 
-- Guiding attention and usability: Colors structure the visual hierarchy — they indicate where to look first, which buttons to tap, and which information is most important. This reduces cognitive load and improves the flow of interaction. 
+- **Guiding attention and usability:** Colors structure the visual hierarchy — they indicate where to look first, which buttons to tap, and which information is most important. This reduces cognitive load and improves the flow of interaction. 
 
 With this considerations in mind, and taking into account the reviewed existing apps, we choose the following pallete:
 
