@@ -8,6 +8,7 @@ In this micro-sprint we define the key design decisions regarding UI/UX interfac
 - d
 
 ##  Colour palette and its rationale
+* Big thanks to our teacher Vívian Gómez for sharing her experience in Senecare's development, guiding us through our design decisions and giving us constant feedback. 
 
 **Why color matters in health and wellbeing applications?**
 
@@ -34,6 +35,23 @@ With this considerations in mind, and taking into account the reviewed apps, we 
 
 
 ## Icons and images
+
+### Icons
+
+- Consistency and recognition: We chose icons in a style similar to Senecare (simple, rounded, flat-design style) because they are immediately recognizable and easy to interpret at a glance. This reduces cognitive effort, which is crucial in a health-related context.
+
+- Clarity over decoration: Icons were selected for functionality rather than aesthetics alone. They guide users through the interface and reinforce navigation without adding visual noise.
+
+- Approachability: The soft and friendly style of the icons makes the app feel less intimidating. This is important in wellbeing apps where users might already feel anxious.
+
+### Images
+
+- Human-centered focus: The illustrations and images we used echo the Senecare style (friendly, clean, minimalistic, health-related) but are adapted to our university context. They humanize the app, showing relatable people and scenarios rather than abstract symbols.
+
+- Emotional connection: Visuals were chosen to evoke positivity, support, and trust. Instead of clinical or technical imagery, the style conveys warmth and care, making the app feel like a supportive tool rather than a medical system.
+
+- Consistency with color palette: Images and illustrations match the chosen palette (soft teal, greens, neutrals, and warm accents), ensuring the app feels cohesive and professional.
+
 
 ## UI prototype
 
