@@ -20,7 +20,7 @@ In this micro-sprint we define the key design decisions regarding UI/UX interfac
 With this considerations in mind, and taking into account the reviewed apps, we choose the following pallete:
 
 | Color / Tone | Psychological Meaning | How it Supports a Health/Wellbeing App |
-|--------------|----------|-----------------------|-----------------------------------------|
+|--------------|--------------------------|-----------------------------------------|
 | **Soft teal / turquoise (green-blue)**  <br>`#4CB9B1` | Combines the calmness of blue with the healing and renewal of green. Conveys freshness, serenity, and balance. | Creates a sense of safety and calm, lowering user stress when entering personal health data. Signals trustworthiness and wellbeing. |
 | **Green shades**  <br>`#6EC177` | Associated with growth, balance, recovery, and nature. | Reinforces the idea of health, prevention, and healing rather than rigid medical treatment. |
 | **White / light neutral**  <br>`#FFFFFF` | Communicate clarity, cleanliness, simplicity, and transparency. | Keep the interface uncluttered and readable. Suggest “clean space,” which builds trust when sharing sensitive information. |
