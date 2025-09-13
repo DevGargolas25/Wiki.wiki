@@ -58,7 +58,7 @@ We chose Poppins as the main font for the application because of its modern, rou
 
 ## UI prototype
 
-We add some pictures of the main visual sections of our mobile app prototype. We invite you to explore the following link for the complete Figma prototype: h
+We add some pictures of the main visual sections of our mobile app prototype. We invite you to explore the following link for the complete Figma prototype: https://www.figma.com/make/RlfqKA4jwC0Dx5QWNVoMxd/Figma?node-id=0-1&p=f&t=Y08K2B0xj84vMaLn-0&fullscreen=1
 
 
 ## Navigational patterns
