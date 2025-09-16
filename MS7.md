@@ -8,7 +8,7 @@
 
 ## 2. UI/UX Applied to Native Prototype
 
-###[Explanation to important aspects of UX/UI](https://github.com/DevGargolas25/Wiki/wiki/MS6) 
+### [Explanation to important aspects of UX/UI](https://github.com/DevGargolas25/Wiki/wiki/MS6) 
 
 ### Repositories  
 - [Kotlin Repository](https://github.com/DevGargolas25/Kotlin)  
