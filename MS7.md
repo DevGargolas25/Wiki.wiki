@@ -14,5 +14,4 @@
 - [Kotlin Repository](https://github.com/DevGargolas25/Kotlin)  
 - [Flutter Repository](https://github.com/DevGargolas25/Flutter)  
 
-**Requirement:** Design and show these aspects in `2 × X` implemented views (where `X` = number of group members).  
 
