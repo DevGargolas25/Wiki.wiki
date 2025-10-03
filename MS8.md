@@ -1,22 +1,27 @@
-## 1. Business Questions (BQs)
+## 0. Project Resources
+
+- **Project Management:** [GitHub Project Board](https://github.com/orgs/DevGargolas25/projects/2)  
+- **Kotlin Repository:** [GitHub Repo](https://github.com/DevGargolas25/Kotlin)  
+- **Flutter Repository:** [GitHub Repo](https://github.com/DevGargolas25/Flutter)  
+
+## 1. Ethics Video
+Include the link or embed of the ethics video presentation created for this sprint.  
+
+## 2. Business Questions (BQs)
 List all the business questions that will be implemented in this sprint, with their respective type and rationale.  
 
-
-## 2. Analytics Pipeline (AP)
+## 3. Analytics Pipeline (AP)
 Describe and include a diagram of the designed analytics stack/pipeline.  
 
-
-## 3. Architectural Design (AD)
+## 4. Architectural Design (AD)
 Provide a complete architectural design including:
 - Architecture diagrams
 - Design patterns and tactics
 - Rationale for each diagram and design choice  
 
+## 5. List of Implemented Features 
 
-
-## 4. List of Implemented Features 
-
-### 4.1 Kotlin Features
+### 5.1 Kotlin Features
 
 - **Light Sensor for Adaptive Color Palette**  
   *Auto Theme:* Automatically switches between light and dark modes based on ambient light conditions, ensuring optimal readability and reduced eye strain while maintaining brand consistency.
@@ -35,7 +40,7 @@ Provide a complete architectural design including:
 
 ---
 
-### 4.2 Flutter Features
+### 5.2 Flutter Features
 
 - **[Feature 1]**: [Brief description here]  
 - **[Feature 2]**: [Brief description here]  
