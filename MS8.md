@@ -197,6 +197,10 @@ Each one includes a short explanation of what the feature is and a justification
 **Explanation:** The app uses the phone’s **light sensor** to detect brightness levels and automatically switch between light and dark modes.  
 **Justification:** This directly uses the smartphone’s hardware sensor to adapt the UI, improving visibility and comfort depending on environmental lighting.
 
+**Feature:** Maps API – Current Location Detection
+**Explanation:** Uses the GPS sensor in the phone to detect the user’s real-time location on campus (and actually anywhere). This allows the app to determine in which building or zone the user is during an emergency, while providing a guide for the user to locate himself in campus.
+**Justification:** Relies directly on the location sensor to retrieve contextual spatial data, enabling subsequent emergency response and navigation features.
+
 ---
 
 ### **b. Functionality that answers type 2 questions (direct user experience improvement)**
@@ -213,6 +217,13 @@ Each one includes a short explanation of what the feature is and a justification
 **Explanation:** Load key user data during an emergency and display it in a clear way; 
 **Justification:** imagine someone having an asthma problem and cannot breath, even less talk. He needs to quickly show he has an asthma conditions, thus  he shows the medical information view in the emergency view; its different from profile information because there you can see all information, email, name, doctor name, etcétera, while here you see in big letters the person's condition.
 
+**Feature:** OpenAI API – Real-time Emergency Guidance
+**Explanation:** Integrates OpenAI’s LLM API to provide real-time safety and emergency guidance (fire, earthquake, medical, etc.) through natural-language responses.
+**Justification:** Directly enhances user experience by reducing confusion and response time during emergencies, offering personalized, easy-to-follow instructions.
+
+**Feature:** Maps API – Emergency Route Visualization
+**Explanation:** It shows the user the campus' meeting points, calculates the closest one and the shortest route to it
+**Justification:** Improves UX through intuitive visual feedback and dynamic navigation, reducing cognitive load during stressful situations. It can also be very useful for people who want to know the emergency route prior to entering any building in the campus.
 
 ---
 
@@ -222,13 +233,25 @@ Each one includes a short explanation of what the feature is and a justification
 **Explanation:** When an “analytics” role user logs in, **NavShell** dynamically adapts the interface to include an extra analytics access button.  
 **Justification:** The UI adapts based on the **user’s role (context)**, modifying navigation and displayed elements according to permissions.
 
+**Feature:** Maps API – Campus Location Recognition
+**Explanation:** Detects not only the user’s coordinates but also contextually identifies which building or area of the campus they are currently in.
+**Justification:** The app adapts its displayed information (e.g., nearest exits, relevant safety routes) based on the user’s physical context, demonstrating awareness of their surroundings; this is evident when the analytics persona can filter emergencies by building. 
+
 ---
 
 ### **d. Functionality considered a smart feature**
 
-**Feature 2:** *Analytics users’ dashboard adaptation*  
+**Feature:** *Analytics users’ dashboard adaptation*  
 **Explanation:** The system shows the data for the analytics persona such that he can see data collected in an organized way.  
 **Justification:** Clearly, displaying processed data to the analytics persona such that he can quickly and comfortably see it, is a feature that uses data to improve user experience. 
+
+**Feature:** *Maps API - Emergency map for brigadist shortest path*  
+**Explanation:** The emergency view shows a map, where you can see the location of the brigadist assigned to help you, while also calculating the shortest path for him to arrive to you.
+**Justification:** this feature uses data, in this case the location of the reported emergency and the brigadist's, to calculate a path for help to arrive, which is not just useful, but calms the person in need because he knows someone is comming and where he/she is. 
+
+**Feature:** *Maps API - Emergency time calculation*  
+**Explanation:** d
+**Justification:** d
 
 ---
 
@@ -246,18 +269,18 @@ Each one includes a short explanation of what the feature is and a justification
 **Explanation:** When the SOS button is pressed, the app automatically opens the phone’s **external calling app** to contact the medical center (its currently linked to one of our phone numbers to not disturb the actual medical center with developement trials).  
 **Justification:** It relies on an **external phone service**, integrating the system’s call functionality to provide an immediate real-world response.
 
-# **Backend-Driven Features**
+**Backend-Driven Features**
 Considering our data is stored in an external service, Firebase, we list all functionalities that in different ways connect to it.
 
 | **Feature** | **Description** | **Justification** |
 |--------------|-----------------|----------------|
-| **Update profile* | Sends modified user data to Firebase via the Adapter. | Keeps data synchronized and supports authentication workflows. It is key since any student who has any change in his/her medical record or needs must be easily and quickly updated |
+| **Update profile** | Sends modified user data to Firebase via the Adapter. | Keeps data synchronized and supports authentication workflows. It is key since any student who has any change in his/her medical record or needs must be easily and quickly updated |
 | **Fetch profile data from backend** | Loads user profile data for the Profile view. | Enables personalized display, linked to both authentication and UX. |
 | **Fetch videos from backend** | Retrieves video content both for the Home and Videos section. | Supports both the smart feature (recommendations) and user experience improvement. |
 
 ---
 
-# **Summary Table**
+## **Summary Table**
 
 | **Feature** | **Category** | **Justification** |
 |--------------|--------------|-------------------|
