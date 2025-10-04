@@ -166,6 +166,8 @@ Both caches are **theoretical, not implemented yet**, but we included them in th
 
 
 # 5. List of Implemented Features 
+Below, we classify list **all the app functionalities** implemented, classifying them according to the six required feature types.  
+Each one includes a short explanation of what the feature is and a justification for its type.
 
 ## 5.1 Kotlin Features
 
@@ -188,14 +190,10 @@ Both caches are **theoretical, not implemented yet**, but we included them in th
 
 ## 5.2 Flutter Features
 
-Below, we classify list **all the app functionalities** implemented, classifying them according to the six required feature types.  
-Each one includes a short explanation of what the feature is and a justification for its type.
-
----
 
 ### **a. Functionality that uses at least one sensor in the phone**
 
-**Feature:** *NavShell changes the color palette depending on ambient light (sensor)*  
+**Feature:** *Color palette changes depending on ambient light*  
 **Explanation:** The app uses the phone’s **light sensor** to detect brightness levels and automatically switch between light and dark modes.  
 **Justification:** This directly uses the smartphone’s hardware sensor to adapt the UI, improving visibility and comfort depending on environmental lighting.
 
@@ -204,12 +202,20 @@ Each one includes a short explanation of what the feature is and a justification
 ### **b. Functionality that answers type 2 questions (direct user experience improvement)**
 
 **Feature 1:** *Carousel of recommended videos*  
-**Explanation:** Displays a dynamic carousel on the Home screen with recommended videos, allowing users to easily explore relevant content.  
+**Explanation:** Displays a dynamic carousel on the Home screen with recommended videos, allowing users to easily explore relevant content of the app, displaying how many likes each video has.  
 **Justification:** It improves **usability and engagement**, making content discovery faster and visually attractive.
 
 **Feature 2:** *Button to go to the Brigade’s Instagram page*  
-**Explanation:** Provides a shortcut from the home screen to the official Instagram of the Brigade.  
-**Justification:** It creates a more connected and interactive user experience by integrating social media presence directly into the app interface.
+**Explanation:** Provides a shortcut from the home screen to the official Instagram of the Brigade, where people can find more information.  
+**Justification:** It creates a more connected and interactive user experience by integrating social media presence directly into the app interface, making it **easy** for the user to find external information.
+
+**Feature 3:** *Display key medical information during an emergency*  
+**Explanation:** Provides a shortcut from the home screen to the official Instagram of the Brigade, where people can find more information.  
+**Justification:** It creates a more connected and interactive user experience by integrating social media presence directly into the app interface, making it **easy** for the user to find external information.
+
+**** 
+Loads user profile data for the Profile view.
+Enables personalized display, linked to both authentication and UX. |
 
 ---
 
@@ -221,15 +227,11 @@ Each one includes a short explanation of what the feature is and a justification
 
 ---
 
-### **d. Functionality considered a smart feature (uses collected data to improve UX)**
-
-**Feature 1:** *Carousel of recommended videos (powered by analytics)*  
-**Explanation:** Uses **analytics data** to personalize and refine video recommendations according to user behavior.  
-**Justification:** It’s a **smart feature** because it applies collected interaction data to improve content relevance and overall experience.
+### **d. Functionality considered a smart feature**
 
 **Feature 2:** *Analytics users’ dashboard adaptation*  
-**Explanation:** The system detects when a user belongs to analytics and activates different features or UI options.  
-**Justification:** This is a form of *adaptive intelligence*, since it uses role data (collected and stored) to modify the interface intelligently.
+**Explanation:** The system shows the data for the analytics persona such that he can see data collected in an organized way.  
+**Justification:** Clearly, displaying processed data to the analytics persona such that he can quickly and comfortably see it, is a feature that uses data to improve user experience. 
 
 ---
 
@@ -244,29 +246,25 @@ Each one includes a short explanation of what the feature is and a justification
 ### **f. Functionality that uses external services**
 
 **Feature 1:** *Emergency call button*  
-**Explanation:** During an emergency, the app automatically opens the phone’s **external calling app** to contact the medical center.  
+**Explanation:** When the SOS button is pressed, the app automatically opens the phone’s **external calling app** to contact the medical center (its currently linked to one of our phone numbers to not disturb the actual medical center with developement trials).  
 **Justification:** It relies on an **external phone service**, integrating the system’s call functionality to provide an immediate real-world response.
 
-**Feature 2:** *Brigade’s Instagram button*  
-**Explanation:** Redirects the user from the home screen to the official Brigade Instagram page.  
-**Justification:** This directly connects the app with an **external social media service**, facilitating outreach and user interaction outside the app.
+# **Backend-Driven Features**
+Considering our data is stored in an external service, Firebase, we list all functionalities that in different ways connect to it.
 
-**Feature 3:** *Auth0 integration*  
-**Explanation:** Auth0 is an external identity provider.  
-**Justification:** Since authentication is done through an external API, this feature also qualifies as an **external service integration**.
+| **Feature** | **Description** | **Justification** |
+|--------------|-----------------|----------------|
+| **Update profile* | Sends modified user data to Firebase via the Adapter. | Keeps data synchronized and supports authentication workflows. It is key since any student who has any change in his/her medical record or needs must be easily and quickly updated |
+| **Fetch profile data from backend** | Loads user profile data for the Profile view. | Enables personalized display, linked to both authentication and UX. |
+
+| **Fetch videos from backend** | Retrieves video content both for the Home and Videos section. | Supports both the smart feature (recommendations) and user experience improvement. |
+
+
+| **Fetch medical data in emergencies** | Retrieves crucial medical info stored in backend during emergencies. | Supports external service usage and ensures real-time safety response. |
 
 ---
 
-# **Additional Backend-Driven Features**
 
-These features are not exclusive to one category but are essential in backend communication:
-
-| **Feature** | **Description** | **Relevance** |
-|--------------|-----------------|----------------|
-| **Update profile to backend** | Sends modified user data to Firebase via the Adapter. | Keeps data synchronized and supports authentication workflows. |
-| **Fetch videos from backend** | Retrieves video content for the Home section. | Supports both the smart feature (recommendations) and user experience improvement. |
-| **Fetch profile data from backend** | Loads user profile data for the Profile view. | Enables personalized display, linked to both authentication and UX. |
-| **Fetch medical data in emergencies** | Retrieves crucial medical info stored in backend during emergencies. | Supports external service usage and ensures real-time safety response. |
 
 ---
 
