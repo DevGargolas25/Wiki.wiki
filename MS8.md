@@ -104,7 +104,7 @@ Provide a complete architectural design including:
 
 - **Light Sensor for Adaptive Color Palette**
 
- Automatically switches between light and dark modes based on ambient light conditions, ensuring optimal readability and reduced eye strain while maintaining brand consistency.
+  Automatically switches between light and dark modes based on ambient light conditions, ensuring optimal readability and reduced eye strain while        maintaining brand consistency.
 
 - **OpenAI API Implementation for Assistant**
 
