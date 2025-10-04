@@ -121,6 +121,16 @@ Both caches are **theoretical, not implemented yet**, but we included them in th
 
 ---
 
+## **Data Flow**
+
+To highlight how the data would flow through the project, we made the following sequence diagrams:
+
+### **Showing profile Information**
+![See Profile SD](https://github.com/DevGargolas25/Wiki/blob/ae6d0360e9a3ab8c603e8f14d087087acb75b67d/Assets/Diagrama%20de%20secuencia.png)
+
+### **Analytics Information**
+
+
 ## **Design Patterns**
 
 ### **Singleton**
@@ -171,20 +181,102 @@ Each one includes a short explanation of what the feature is and a justification
 
 ## 5.1 Kotlin Features
 
-- **Light Sensor for Adaptive Color Palette**  
-  *Auto Theme:* Automatically switches between light and dark modes based on ambient light conditions, ensuring optimal readability and reduced eye strain while maintaining brand consistency.
+### **a. Functionality that uses at least one sensor in the phone**
 
-- **GROQ API Implementation for Assistant**  
-  *AI Emergency Assistant:* Integrates GROQ's LLM API to provide real-time emergency guidance and safety instructions for fires, earthquakes, and medical emergencies with secure API key management.
+**Feature:** *Color palette changes depending on ambient light* 
+**Explanation:** The app uses the phone’s **light sensor** to detect brightness levels and automatically switch between light and dark modes in Compose (NavShell observes and applies the theme). 
+**Justification:** Direct hardware-sensor usage that adapts the UI for readability and comfort.
 
-- **Google Maps API for Navigation**  
-  *Location Services:* Provides real-time location tracking, emergency assembly point identification, distance calculations, ETA estimations, and evacuation route guidance with proper permission handling.
+**Feature:** *Maps API – Current Location Detection* 
+**Explanation:** Uses the device **GPS** and Google Maps API to obtain real-time user location, enabling on-campus positioning, nearest safe-point lookup, and dispatcher routing. 
+**Justification:** Relies on the location sensor to provide spatial context that powers navigation and emergency features.
 
-- **Emergency Reporting System**  
-  *SOS Alert System:* Quick emergency reporting for Fire, Earthquake, and Medical incidents with multi-step confirmation, telemetry tracking, and automatic emergency personnel notification.
+---
 
-- **Auth0 Authentication Implementation**  
-  *Secure Login:* OAuth 2.0/OpenID Connect authentication with social login options, secure token storage, session management, and Firebase integration for persistent authentication state.
+### **b. Functionality that answers type 2 questions (direct user experience improvement)**
+
+**Feature:** *Updating profile and medical information* 
+**Explanation:** The user can update their profile and medical information. The changes made are reflected in all the services and are live, meaning that the assisting brigadier can see the updated information reliably. This feature is also tracked in the analytics pipeline, and shows how often users update their information, so with further analysis a feature where a notification pops up reminding them to update their information could be implemented.
+**Justification:** Answers the "How often do the users update their information in a month?" question.
+
+**Feature:** *One-tap SOS flow with confirmation* 
+**Explanation:** A streamlined SOS action with a brief confirmation step reduces accidental taps and sends a well-formed alert (type, timestamp, location) to responders. 
+**Justification:** Improves UX under stress by minimizing steps and ambiguity.
+
+**Feature:** *“Center on my location” & quick route preview* 
+**Explanation:** A persistent action in the map view recenters on the user. 
+**Justification:** Immediate, visual feedback lowers cognitive load and speeds decision-making.
+
+**Feature:** *“quick route preview* 
+**Explanation:** Previews the fastest route to the assembly point or responder. 
+**Justification:** Immediate, visual feedback lowers cognitive load and speeds decision-making.
+
+**Feature:** *Emergency banner with live ETA* 
+**Explanation:** After an alert, the UI shows a compact banner with **distance and ETA** to the assigned brigadist and updates as positions change. 
+**Justification:** Answers “how long until help arrives?” directly in the interface.
+
+---
+
+### **c. Functionality that is context-aware**
+
+**Feature:** *Role-aware NavShell (Analytics role)* 
+**Explanation:** When an **analytics** user logs in, NavShell reveals an extra entry point to analytics screens and filters emergency data by building/zone. 
+**Justification:** The UI adapts to user **role** and permissions, changing navigation and content automatically.
+
+**Feature:** *Environment-aware theming* 
+**Explanation:** The theme reacts to ambient light (sensor) and persists preference overrides when the user chooses a fixed theme. 
+**Justification:** Context (environment + user choice) drives presentation for comfort and accessibility.
+
+---
+
+### **d. Functionality considered a smart feature**
+
+**Feature:** *AI Emergency Assistant (GROQ LLM)* 
+**Explanation:** An in-app assistant offers **real-time guidance** (fire, earthquake, medical) with short, actionable steps and follow-ups. 
+**Justification:** Uses data and AI to personalize responses and reduce uncertainty during incidents.
+
+**Feature:** *ETA & path quality estimation (Maps)* 
+**Explanation:** Combines user and responder coordinates with **Directions API** results to estimate **ETA**, re-estimating as positions or routes change. 
+**Justification:** Leverages live data to make the experience smarter and more reassuring.
+
+**Feature:** *Video recommendations surface* 
+**Explanation:** Uses basic interaction signals (likes/saves) to suggest training content on Home. 
+**Justification:** Data-driven content ordering that improves relevance and engagement.
+
+---
+
+### **e. Functionality that allows user authentication**
+
+**Feature:** *Auth0 authentication (login and account creation)* 
+**Explanation:** OAuth 2.0/OIDC via **Auth0** with secure token handling and persisted sessions; integrates with Firebase for user data retrieval. 
+**Justification:** Ensures secure access, identity, and session management across app flows.
+
+---
+
+### **f. Functionality that uses external services**
+
+**Feature:** *Maps & Directions (Google Maps Platform)* 
+**Explanation:** Uses external mapping, routing, and geocoding for live paths, distance, and ETA. 
+**Justification:** Offloads complex navigation to a reliable external service for accuracy and performance.
+
+**Feature:** *AI Assistant via GROQ API* 
+**Explanation:** Connects to an external LLM endpoint to deliver concise, situation-aware guidance. 
+**Justification:** External AI service enhances decision support beyond on-device logic.
+
+---
+
+### **Backend-Driven Features (Kotlin)**
+
+Considering data lives in **Firebase**, these features communicate through the **Adapter/Repository** in the VM layer.
+
+| **Feature** | **Description** | **Justification** |
+|--------------|-----------------|-------------------|
+| **Update profile** | Sends modified user data (medical notes, emergency contacts) to Firebase via Adapter. | Keeps identity and medical info current; essential for emergency screens. |
+| **Fetch profile / medical data** | Loads user profile and key medical fields for Profile and Emergency views. | Personalizes UI and supports critical information display during incidents. |
+| **Create & track SOS alerts** | Writes SOS records (type, time, coordinates) and updates status as responders engage. | Enables end-to-end emergency lifecycle and analytics. |
+| **Fetch videos & interaction signals** | Retrieves training videos, tags, and basic engagement (likes/saves). | Powers Home recommendations and analytics of learning content. |
+| **Responder location updates** | Reads responder positions for live map/ETA. | Enables reliable routing and reassurance to the user. |
+
 
 ---
 
