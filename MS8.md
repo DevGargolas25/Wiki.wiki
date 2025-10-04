@@ -11,7 +11,7 @@ Include the link or embed of the ethics video presentation created for this spri
 
 # 2. Business Questions (BQs)
 In this section we will explain and highlight the business questions that were the basic guide in the construction of the application, but more importantly, in being closer to the user. 
-### Flutter  
+## Flutter  
 ### BQ1: How long does it take for the nearest brigadier to respond to an emergency alert after the user sends it?
 #### Type 2
 #### Tool: Firebase
@@ -55,13 +55,64 @@ The app provides educational videos explaining evacuation methods, first aid, ho
 * In the Firebase database, each video has an attribute called tags, which mentions the type of content to determine which ones are the most saved.
 
 ### BQ6: How quickly does the light sensor respond when the mobile phone changes environment frequently?
-#### Type Mixted
+#### Type Mixed
 #### Tool: Sensor Light
 #### Rationale : 
 This question allows us to determine how the application can adapt to different environments as quickly and optimally as possible. It also allows us to continue providing the user with automated tools that adapt to their current context.
 infrequently viewed by users.
 #### Implementation:
 In our application we have implemented a light sensor that when changing from different environment or solar radiation, it begins to send signals to increase or decrease the light of the screen
+
+## Kotlin
+### BQ1: How long does it take for the nearest brigadier to respond to an emergency alert after the user sends it?
+#### Type 2
+#### Tool: Firebase
+#### Rationale : 
+This question lets us know how efficient and fast the application is at calculating the closest route a dispatcher must take to reach a user. This is important because as an application, we want to give the user the results as quickly as possible to address the emergency.
+#### Implementation: 
+* In the database there is a document naming emergencies and there when the student needs a brigade member, when sending the alert the response time that it took a brigade member to attend to it is shown to obtain their application. 
+* Also in the map view, thanks to the tools provided by the Google API, you can see the current student and brigade member's location. It's important to note that to access the location, users must request permission to accept it and the point can be generated on the map. 
+
+### BQ2: What percentage of students have enabled location permissions for the app??
+#### Type 3
+#### Tool: Firebase
+#### Rationale : 
+This BQ helps us determine how efficiently the application responds to a request in an emergency situation, so we can address it as quickly as possible. This is done to minimize the number of delays that may occur.
+#### Implementation: 
+* We track through the main activity every time a user enables the location permission and send it to the Firebase Analytics engine. 
+
+### BQ3: How many seconds does it take for the dynamic and predictive maps to generate an evacuation route in an emergency?
+#### Type 2
+#### Tool: API Google
+#### Rationale : 
+This BQ helps us with personal analytics since it allows us to identify, given two points (start and end), how efficient the app is in generating an optimal and appropriate route for the user.
+#### Implementation: 
+* On the map, when you have the user and brigade member's points, by pressing the "center on my location" button, it immediately generates the route so you know where to go to get to the emergency as quickly as possible.
+
+### BQ4: How often do users update their medical history in the app per month? 
+#### Type 2
+#### Tool: Firebase
+#### Rationale : 
+This question directly impacts the users, it measures an action that an user make. It could generate a remainder for the user to keep the medical information updated.
+#### Implementation: 
+* We track every time a user updates their data and send it to the Firebase Analytics Engine.
+
+### BQ5: What are the most common emergencies videos that users watch most? 
+#### Type 4
+#### Tool: Videos Filter
+#### Rationale : 
+The app provides educational videos explaining evacuation methods, first aid, how to join the brigade, and campus safety topics. By knowing which videos are most searched, you can use that information to generate new content related to that topic or improve content that's important but infrequently viewed by users.
+#### Implementation: 
+* In our app, each video has tags that correspond to the type of content being viewed. Additionally, there's a filtering system to identify the most searched videos by users. 
+* In the Firebase database, each video has an attribute called tags, which mentions the type of content to determine which ones are the most saved.
+
+### BQ6: In the last month, which emergency features have shown the highest and lowest adoption rates?
+#### Type Mixed
+#### Tool: Firebase
+#### Rationale : 
+This question helps to identify which features the users value the most and the lowest. It belongs to analysis because it informs decisions about improving or removing functionalities.
+#### Implementation:
+We track every time a user enters a certain feature/screen and send it to the analytics engine in Firebase.
 
 
 # 3. Analytics Pipeline (AP)
