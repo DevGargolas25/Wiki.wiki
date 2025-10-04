@@ -210,12 +210,9 @@ Each one includes a short explanation of what the feature is and a justification
 **Justification:** It creates a more connected and interactive user experience by integrating social media presence directly into the app interface, making it **easy** for the user to find external information.
 
 **Feature 3:** *Display key medical information during an emergency*  
-**Explanation:** Provides a shortcut from the home screen to the official Instagram of the Brigade, where people can find more information.  
-**Justification:** It creates a more connected and interactive user experience by integrating social media presence directly into the app interface, making it **easy** for the user to find external information.
+**Explanation:** Load key user data during an emergency and display it in a clear way; 
+**Justification:** imagine someone having an asthma problem and cannot breath, even less talk. He needs to quickly show he has an asthma conditions, thus  he shows the medical information view in the emergency view; its different from profile information because there you can see all information, email, name, doctor name, etcétera, while here you see in big letters the person's condition.
 
-**** 
-Loads user profile data for the Profile view.
-Enables personalized display, linked to both authentication and UX. |
 
 ---
 
@@ -256,15 +253,7 @@ Considering our data is stored in an external service, Firebase, we list all fun
 |--------------|-----------------|----------------|
 | **Update profile* | Sends modified user data to Firebase via the Adapter. | Keeps data synchronized and supports authentication workflows. It is key since any student who has any change in his/her medical record or needs must be easily and quickly updated |
 | **Fetch profile data from backend** | Loads user profile data for the Profile view. | Enables personalized display, linked to both authentication and UX. |
-
 | **Fetch videos from backend** | Retrieves video content both for the Home and Videos section. | Supports both the smart feature (recommendations) and user experience improvement. |
-
-
-| **Fetch medical data in emergencies** | Retrieves crucial medical info stored in backend during emergencies. | Supports external service usage and ensures real-time safety response. |
-
----
-
-
 
 ---
 
