@@ -127,38 +127,34 @@ Both caches are **theoretical, not implemented yet**, but we included them in th
 - **Definition:** Ensures that a class has only one instance and provides a global point of access to it.  
 - **Importance:** Prevents redundant instances and saves resources when a single shared object is needed.  
 - **In our architecture:**  
-  - **NavShell:** Acts as the central navigation handler, and there must be only one instance throughout the app.  
-  - **Orchestrator:** Coordinates interactions between Views and logic. Having a single instance avoids synchronization issues.  
-  - **Adapter:** Serves as the unique gateway to the database; one instance avoids multiple uncontrolled DB connections.  
+  - **NavShell:** Acts as the central navigation handler, which naturally can only be one, since only one view is seen at the time. It is also important to notice its global access for any view.
+  - **Orchestrator:** Coordinates interactions between Views and logic (specifically the VM). Having a single instance avoids synchronization issues, thus this is the entrance for data into the app; although not implemented, this would be furtherly crucial for security aspects. It also helps accomplish the facade pattern.  
+  - **Adapter:** Serves as the unique gateway to the database; one instance avoids multiple uncontrolled DB connections, and helps code maintainability, because we know exactly who to ask for data, no other component can do it. 
 
 ### **Observer (NavShell)**
 - **Definition:** Establishes a one-to-many dependency, where a change in one object automatically notifies and updates dependent objects.  
 - **Importance:** Helps keep different parts of the UI consistent without tight coupling.  
-- **In our architecture:** The **NavShell** observes external factors (e.g., sensors, user authentication status) and updates views accordingly.  
-  For example, it may change the app’s color palette at night or redirect to login/logout depending on user state.  
+- **In our architecture:** The **NavShell** observes external factors (e.g., sensors, user authentication status, navigation buttons in the navigation bar) and updates views accordingly.  
 
 ### **DAO (Data Access Object)**
 - **Definition:** Provides an abstract interface to the database, isolating business logic from persistence logic.  
 - **Importance:** Improves maintainability and testability by decoupling storage operations from application logic.  
-- **In our architecture:** The **DAO** connects the **Orchestrator** with the data operations handled by the Adapter, ensuring that VM logic does not directly deal with low-level database code.  
+- **In our architecture:** The **Adapter** is the only component that handles connection to the DB, thus, the only who can to direct queries to data, ensuring that VM logic does not directly deal with low-level database code.  
 
 ### **Facade**
 - **Definition:** Provides a simplified interface to a complex subsystem.  
 - **Importance:** Reduces dependencies between clients and subsystems, making the architecture easier to use and extend.  
-- **In our architecture:** The **Facade** connects external services (e.g., ChatGPT API) to the rest of the system.  
-  Instead of Views dealing with multiple API calls and complexities, they simply use the Facade, which abstracts away those details.  
+- **In our architecture:** The **Facade** is evident in the mentione difference between front and back. The View doesn't know anything about the business logic, it only knows the orchestrator, asks him things and forgets. Instead of Views dealing with multiple API calls and complexities, they simply use the Facade, which abstracts away those details.  
 
 ### **Factory (User Logic)**
 - **Definition:** Provides a way to create objects without specifying the exact class of the object that will be created.  
 - **Importance:** Centralizes and standardizes object creation, making code easier to extend and maintain.  
-- **In our architecture:** The **User Logic Factory** creates different user-related objects depending on context (e.g., new users, authenticated users, cached users).  
-  This ensures flexibility in managing user data sources.  
+- **In our architecture:** The **User Logic** creates different user-related objects, specifically students, brigadiers and analytics. By doing so, we can easily create new users with many similar characteristics (over 20 attributes) and still distinguish specific data and functionalities from each, while also ensuring flexibility in managing user data sources.  
 
 ### **Adapter**
 - **Definition:** Allows incompatible interfaces to work together by translating one into another.  
 - **Importance:** Improves reusability by making new or existing components interoperable without rewriting them.  
-- **In our architecture:** The **Adapter** translates between the database (Firebase documents) and the app’s Model objects.  
-  This means the VM can always work with consistent objects, regardless of how the database structures its data.  
+- **In our architecture:** The **Adapter** translates between the database (Firebase documents) and the app’s Model objects. This means the VM can always work with consistent objects, regardless of how the database structures its data. Furtherly, we would access the caches (user and analytics) thorugh the Adapter too, and, considering our app aims to become part of our university, which manages its data with a whole different architecture and services, it will help us into the future to easily interact with other required data from the university.
 
 ### **Repository (Adapter)**
 - **Definition:** Mediates between the domain and data mapping layers using a collection-like interface for accessing data.  
