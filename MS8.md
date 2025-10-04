@@ -103,14 +103,22 @@ Provide a complete architectural design including:
 ### 5.2 Flutter Features
 
 - **Light Sensor for Adaptive Color Palette**
+
  Automatically switches between light and dark modes based on ambient light conditions, ensuring optimal readability and reduced eye strain while maintaining brand consistency.
+
 - **OpenAI API Implementation for Assistant**
+
  Integrates OpenAI's LLM API to provide real-time emergency guidance and safety instructions for fires, earthquakes, and medical emergencies with secure API key management.
+
 - **Google Maps API for Navigation**
+
 Provides real-time location tracking, emergency assembly point identification, distance calculations, ETA estimations, and evacuation route guidance with proper permission handling. 
+
 - **Emergency Reporting System**
  Quick emergency reporting for Fire, Earthquake, and Medical incidents with multi-step confirmation, telemetry tracking, and automatic emergency personnel notification. 
+
 - **Auth0 Authentication Implementation**
  OAuth /OpenID Connect authentication with social login options, secure token storage, session management, and Firebase integration for persistent authentication state.
+
 - **Videos  Implementation**
  Educational videos that explain topics such as first aid, evacuations, fires, and campus protocol.
