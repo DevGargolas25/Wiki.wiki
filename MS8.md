@@ -188,23 +188,99 @@ Both caches are **theoretical, not implemented yet**, but we included them in th
 
 ## 5.2 Flutter Features
 
-- **Light Sensor for Adaptive Color Palette**
+Below, we classify list **all the app functionalities** implemented, classifying them according to the six required feature types.  
+Each one includes a short explanation of what the feature is and a justification for its type.
 
-  Automatically switches between light and dark modes based on ambient light conditions, ensuring optimal readability and reduced eye strain while        maintaining brand consistency.
+---
 
-- **OpenAI API Implementation for Assistant**
+### **a. Functionality that uses at least one sensor in the phone**
 
- Integrates OpenAI's LLM API to provide real-time emergency guidance and safety instructions for fires, earthquakes, and medical emergencies with secure API key management.
+**Feature:** *NavShell changes the color palette depending on ambient light (sensor)*  
+**Explanation:** The app uses the phone’s **light sensor** to detect brightness levels and automatically switch between light and dark modes.  
+**Justification:** This directly uses the smartphone’s hardware sensor to adapt the UI, improving visibility and comfort depending on environmental lighting.
 
-- **Google Maps API for Navigation**
+---
 
-Provides real-time location tracking, emergency assembly point identification, distance calculations, ETA estimations, and evacuation route guidance with proper permission handling. 
+### **b. Functionality that answers type 2 questions (direct user experience improvement)**
 
-- **Emergency Reporting System**
- Quick emergency reporting for Fire, Earthquake, and Medical incidents with multi-step confirmation, telemetry tracking, and automatic emergency personnel notification. 
+**Feature 1:** *Carousel of recommended videos*  
+**Explanation:** Displays a dynamic carousel on the Home screen with recommended videos, allowing users to easily explore relevant content.  
+**Justification:** It improves **usability and engagement**, making content discovery faster and visually attractive.
 
-- **Auth0 Authentication Implementation**
- OAuth /OpenID Connect authentication with social login options, secure token storage, session management, and Firebase integration for persistent authentication state.
+**Feature 2:** *Button to go to the Brigade’s Instagram page*  
+**Explanation:** Provides a shortcut from the home screen to the official Instagram of the Brigade.  
+**Justification:** It creates a more connected and interactive user experience by integrating social media presence directly into the app interface.
 
-- **Videos  Implementation**
- Educational videos that explain topics such as first aid, evacuations, fires, and campus protocol.
+---
+
+### **c. Functionality that is context-aware**
+
+**Feature:** *If the user belongs to Analytics, the view changes (adds a button to enter)*  
+**Explanation:** When an “analytics” role user logs in, **NavShell** dynamically adapts the interface to include an extra analytics access button.  
+**Justification:** The UI adapts based on the **user’s role (context)**, modifying navigation and displayed elements according to permissions.
+
+---
+
+### **d. Functionality considered a smart feature (uses collected data to improve UX)**
+
+**Feature 1:** *Carousel of recommended videos (powered by analytics)*  
+**Explanation:** Uses **analytics data** to personalize and refine video recommendations according to user behavior.  
+**Justification:** It’s a **smart feature** because it applies collected interaction data to improve content relevance and overall experience.
+
+**Feature 2:** *Analytics users’ dashboard adaptation*  
+**Explanation:** The system detects when a user belongs to analytics and activates different features or UI options.  
+**Justification:** This is a form of *adaptive intelligence*, since it uses role data (collected and stored) to modify the interface intelligently.
+
+---
+
+### **e. Functionality that allows user authentication**
+
+**Feature:** *Auth0 authentication (login and account creation)*  
+**Explanation:** The app integrates **Auth0** for secure authentication, managing login, token verification, and session control.  
+**Justification:** This feature ensures **secure access and identity verification**, protecting user data and controlling who can use the app.
+
+---
+
+### **f. Functionality that uses external services**
+
+**Feature 1:** *Emergency call button*  
+**Explanation:** During an emergency, the app automatically opens the phone’s **external calling app** to contact the medical center.  
+**Justification:** It relies on an **external phone service**, integrating the system’s call functionality to provide an immediate real-world response.
+
+**Feature 2:** *Brigade’s Instagram button*  
+**Explanation:** Redirects the user from the home screen to the official Brigade Instagram page.  
+**Justification:** This directly connects the app with an **external social media service**, facilitating outreach and user interaction outside the app.
+
+**Feature 3:** *Auth0 integration*  
+**Explanation:** Auth0 is an external identity provider.  
+**Justification:** Since authentication is done through an external API, this feature also qualifies as an **external service integration**.
+
+---
+
+# **Additional Backend-Driven Features**
+
+These features are not exclusive to one category but are essential in backend communication:
+
+| **Feature** | **Description** | **Relevance** |
+|--------------|-----------------|----------------|
+| **Update profile to backend** | Sends modified user data to Firebase via the Adapter. | Keeps data synchronized and supports authentication workflows. |
+| **Fetch videos from backend** | Retrieves video content for the Home section. | Supports both the smart feature (recommendations) and user experience improvement. |
+| **Fetch profile data from backend** | Loads user profile data for the Profile view. | Enables personalized display, linked to both authentication and UX. |
+| **Fetch medical data in emergencies** | Retrieves crucial medical info stored in backend during emergencies. | Supports external service usage and ensures real-time safety response. |
+
+---
+
+# **Summary Table**
+
+| **Feature** | **Category** | **Justification** |
+|--------------|--------------|-------------------|
+| Color palette change (NavShell) | Sensor-based | Uses phone’s light sensor to adjust UI theme |
+| Recommended video carousel | UX improvement / Smart | Improves navigation and uses data to personalize results |
+| Instagram button | UX improvement / External service | Improves engagement and connects to social media |
+| Analytics role view change | Context-aware / Smart | UI adapts dynamically based on user role |
+| Auth0 authentication | Authentication / External service | Manages secure login through external API |
+| Emergency call button | External service | Uses external phone call system for real emergencies |
+| Profile update to backend | Backend | Synchronizes user data updates with database |
+| Fetch videos / profile / medical data | Backend | Retrieves dynamic data to support other features |
+
+
