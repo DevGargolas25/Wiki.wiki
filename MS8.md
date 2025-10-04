@@ -1,13 +1,15 @@
-## 0. Project Resources
+# 0. Project Resources
 
 - **Project Management:** [GitHub Project Board](https://github.com/orgs/DevGargolas25/projects/2)  
 - **Kotlin Repository:** [GitHub Repo](https://github.com/DevGargolas25/Kotlin)  
 - **Flutter Repository:** [GitHub Repo](https://github.com/DevGargolas25/Flutter)  
 
-## 1. Ethics Video
+
+# 1. Ethics Video
 Include the link or embed of the ethics video presentation created for this sprint.  
 
-## 2. Business Questions (BQs)
+
+# 2. Business Questions (BQs)
 In this section we will explain and highlight the business questions that were the basic guide in the construction of the application, but more importantly, in being closer to the user. 
 ### Flutter  
 ### BQ1: How long does it take for the nearest brigadier to respond to an emergency alert after the user sends it?
@@ -61,7 +63,8 @@ infrequently viewed by users.
 #### Implementation:
 In our application we have implemented a light sensor that when changing from different environment or solar radiation, it begins to send signals to increase or decrease the light of the screen
 
-## 3. Analytics Pipeline (AP)
+
+# 3. Analytics Pipeline (AP)
   
 [Pipeline.drawio](https://github.com/user-attachments/files/22691644/Pipeline.drawio)
 
@@ -73,8 +76,8 @@ In our application we have implemented a light sensor that when changing from di
 5. Presentation Layer: Once the processing is complete, the presentation layer simply displays the final, desired result to the user. In our application, the views are responsible for interacting, receiving, and displaying the response to a user's action. Since we're talking about mobile applications, this one will be run in Android Studio to put it into production.
 
 
-## 4. Architectural Design (AD)
-# General Architecture: **MVVM**
+# 4. Architectural Design (AD)
+## General Architecture: **MVVM**
 
 **Legend:** We represented the architecture in five parts for better understanding, and later each component will be explained thoroughly. Here we only explain the *architecture design*. Starting from the top: **UI, Views, VM, Model, DB.**
 
@@ -130,7 +133,7 @@ Both caches are **theoretical, not implemented yet**, but we included them in th
 
 ---
 
-# **Design Patterns**
+## **Design Patterns**
 
 ### **Singleton**
 - **Definition:** Ensures that a class has only one instance and provides a global point of access to it.  
@@ -189,9 +192,9 @@ Both caches are **theoretical, not implemented yet**, but we included them in th
   It is the only connection to the database and will also handle future caches.  
   By doing so, it increases the system’s flexibility and performance, especially once caching is fully implemented.
 
-## 5. List of Implemented Features 
+# 5. List of Implemented Features 
 
-### 5.1 Kotlin Features
+## 5.1 Kotlin Features
 
 - **Light Sensor for Adaptive Color Palette**  
   *Auto Theme:* Automatically switches between light and dark modes based on ambient light conditions, ensuring optimal readability and reduced eye strain while maintaining brand consistency.
@@ -210,7 +213,7 @@ Both caches are **theoretical, not implemented yet**, but we included them in th
 
 ---
 
-### 5.2 Flutter Features
+## 5.2 Flutter Features
 
 - **Light Sensor for Adaptive Color Palette**
 
