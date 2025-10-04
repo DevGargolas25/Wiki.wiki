@@ -74,10 +74,120 @@ In our application we have implemented a light sensor that when changing from di
 
 
 ## 4. Architectural Design (AD)
-Provide a complete architectural design including:
-- Architecture diagrams
-- Design patterns and tactics
-- Rationale for each diagram and design choice  
+# General Architecture: **MVVM**
+
+**Legend:** We represented the architecture in five parts for better understanding, and later each component will be explained thoroughly. Here we only explain the *architecture design*. Starting from the top: **UI, Views, VM, Model, DB.**
+
+- We refer to **“views”** as files belonging to the *View*, which only manage the aesthetic parts of the application.  
+- We refer to **“components”** as files that are **not views**, and are in charge of specific logic in the code, regardless of where they are in the architecture.  
+- In the diagram, **patterns** are specified in the arrows with their names, so that it is easier to identify where exactly each pattern is.  
+
+---
+
+### **UI**
+Contains the *Login* and *Create Account* views. These are part of the **View**, but we represent them independently because they connect externally with **Auth0** to securely authenticate users.  
+
+---
+
+### **Views**
+Represent all views, including **NavShell**. This name is representative of the navigation center, since it manages that component. It is **central**, because all views connect to it, but we avoided drawing extra lines to prevent overloading the diagram.  
+
+---
+
+### **VM (ViewModel)**
+This section of the architecture oversees the connection between all the views and the logic part of the app.  
+Basically, the **Views** manage the *front*, while the rest manages the *back*, and through the **Orchestrator** we connect both.  
+
+Specifically, in the VM, the data transferred from the **Orchestrator** is received and then sent to each of the specific components to manage it.  
+For example, something related to user information is transferred to **User Logic**, which manages it.  
+
+Each VM component is in charge of:
+- Operations and calculations  
+- Connections to external components (some, not all)  
+- Database requests through the **Adapter**
+
+The **Adapter** is the **only** component directly connected to the database. Therefore, all VM components connect to it.
+
+---
+
+### **Model**
+When any VM component needs or requests anything regarding data—either reading or writing in the database—it communicates with the **Adapter**.  
+
+The **Model** is where we have the main classes to manage data. For example, all data from users in the database would be received as *maps*, specifically *documents* (as Firebase declares them). The **Adapter** transforms these documents into *objects*, which the VM can use.  
+
+All components in the Model are connected to the **Adapter**; again, we did not draw the lines for clarity.
+
+---
+
+### **DB (Database)**
+This is where our data is finally stored—in our case, specifically **Firebase**.  
+
+Notice that we have 2 **caches**: one for *users* and one for *analytics*.  
+- The first is intended to store user data separately once the user has logged in. This data is crucial for our app’s development and needs to be accessed quickly.  
+- The second works the same way but with *analytics data*. Since many calculations (averages, groupings, filtering, etc.) are performed, we want them to be done only once, reducing database queries without excessive memory usage.  
+
+Both caches are **theoretical, not implemented yet**, but we included them in the architecture diagram because they are part of the design and will later be added.  
+
+---
+
+# **Design Patterns**
+
+### **Singleton**
+- **Definition:** Ensures that a class has only one instance and provides a global point of access to it.  
+- **Importance:** Prevents redundant instances and saves resources when a single shared object is needed.  
+- **In our architecture:**  
+  - **NavShell:** Acts as the central navigation handler, and there must be only one instance throughout the app.  
+  - **Orchestrator:** Coordinates interactions between Views and logic. Having a single instance avoids synchronization issues.  
+  - **Adapter:** Serves as the unique gateway to the database; one instance avoids multiple uncontrolled DB connections.  
+
+---
+
+### **Observer (NavShell)**
+- **Definition:** Establishes a one-to-many dependency, where a change in one object automatically notifies and updates dependent objects.  
+- **Importance:** Helps keep different parts of the UI consistent without tight coupling.  
+- **In our architecture:** The **NavShell** observes external factors (e.g., sensors, user authentication status) and updates views accordingly.  
+  For example, it may change the app’s color palette at night or redirect to login/logout depending on user state.  
+
+---
+
+### **DAO (Data Access Object)**
+- **Definition:** Provides an abstract interface to the database, isolating business logic from persistence logic.  
+- **Importance:** Improves maintainability and testability by decoupling storage operations from application logic.  
+- **In our architecture:** The **DAO** connects the **Orchestrator** with the data operations handled by the Adapter, ensuring that VM logic does not directly deal with low-level database code.  
+
+---
+
+### **Facade**
+- **Definition:** Provides a simplified interface to a complex subsystem.  
+- **Importance:** Reduces dependencies between clients and subsystems, making the architecture easier to use and extend.  
+- **In our architecture:** The **Facade** connects external services (e.g., ChatGPT API) to the rest of the system.  
+  Instead of Views dealing with multiple API calls and complexities, they simply use the Facade, which abstracts away those details.  
+
+---
+
+### **Factory (User Logic)**
+- **Definition:** Provides a way to create objects without specifying the exact class of the object that will be created.  
+- **Importance:** Centralizes and standardizes object creation, making code easier to extend and maintain.  
+- **In our architecture:** The **User Logic Factory** creates different user-related objects depending on context (e.g., new users, authenticated users, cached users).  
+  This ensures flexibility in managing user data sources.  
+
+---
+
+### **Adapter**
+- **Definition:** Allows incompatible interfaces to work together by translating one into another.  
+- **Importance:** Improves reusability by making new or existing components interoperable without rewriting them.  
+- **In our architecture:** The **Adapter** translates between the database (Firebase documents) and the app’s Model objects.  
+  This means the VM can always work with consistent objects, regardless of how the database structures its data.  
+
+---
+
+### **Repository (Adapter)**
+- **Definition:** Mediates between the domain and data mapping layers using a collection-like interface for accessing data.  
+- **Importance:** Separates business logic from data storage, making code easier to test and maintain.  
+  It also makes it possible to change the data source without affecting the rest of the app.  
+- **In our architecture:** The **Adapter** plays the role of Repository.  
+  It is the only connection to the database and will also handle future caches.  
+  By doing so, it increases the system’s flexibility and performance, especially once caching is fully implemented.
 
 ## 5. List of Implemented Features 
 
