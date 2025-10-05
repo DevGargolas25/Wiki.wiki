@@ -339,10 +339,16 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Feature:** *Color palette changes depending on ambient light*  
 **Explanation:** The app uses the phone’s **light sensor** to detect brightness levels and automatically switch between light and dark modes.  
 **Justification:** This directly uses the smartphone’s hardware sensor to adapt the UI, improving visibility and comfort depending on environmental lighting.
+**Image:** 
+
+![L1](https://github.com/user-attachments/assets/0ad123f1-42de-4671-863a-6d73221eb49a) 
+
+![L2](https://github.com/user-attachments/assets/3f793f48-5009-4007-8e78-34d00fefd61a)
 
 **Feature:** Maps API – Current Location Detection
 **Explanation:** Uses the GPS sensor in the phone to detect the user’s real-time location on campus (and actually anywhere). This allows the app to determine in which building or zone the user is during an emergency, while providing a guide for the user to locate himself in campus.
 **Justification:** Relies directly on the location sensor to retrieve contextual spatial data, enabling subsequent emergency response and navigation features.
+
 
 ---
 
