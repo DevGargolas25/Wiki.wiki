@@ -339,7 +339,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Feature:** *Color palette changes depending on ambient light*  
 **Explanation:** The app uses the phone’s **light sensor** to detect brightness levels and automatically switch between light and dark modes.  
 **Justification:** This directly uses the smartphone’s hardware sensor to adapt the UI, improving visibility and comfort depending on environmental lighting.
-**Image:** 
+
 
 ![L1](https://github.com/user-attachments/assets/0ad123f1-42de-4671-863a-6d73221eb49a) 
 
@@ -349,18 +349,28 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Explanation:** Uses the GPS sensor in the phone to detect the user’s real-time location on campus (and actually anywhere). This allows the app to determine in which building or zone the user is during an emergency, while providing a guide for the user to locate himself in campus.
 **Justification:** Relies directly on the location sensor to retrieve contextual spatial data, enabling subsequent emergency response and navigation features.
 
+<img width="993" height="526" alt="Captura de pantalla 2025-10-04 204106" src="https://github.com/user-attachments/assets/fbd1c547-ee31-4069-a11b-0f67b6ed2744" />
 
 ---
+
 
 ### **b. Functionality that answers type 2 questions (direct user experience improvement)**
 
 **Feature 1:** *Carousel of recommended videos*  
 **Explanation:** Displays a dynamic carousel on the Home screen with recommended videos, allowing users to easily explore relevant content of the app, displaying how many likes each video has.  
-**Justification:** It improves **usability and engagement**, making content discovery faster and visually attractive.
+**Justification:** It improves **usability and engagement**, making content discovery faster and visually attractive. 
+
+<img width="952" height="569" alt="Captura de pantalla 2025-10-04 204311" src="https://github.com/user-attachments/assets/34918a2c-a9f0-4ffe-91fe-b002fb154021" />
+
 
 **Feature 2:** *Button to go to the Brigade’s Instagram page*  
 **Explanation:** Provides a shortcut from the home screen to the official Instagram of the Brigade, where people can find more information.  
 **Justification:** It creates a more connected and interactive user experience by integrating social media presence directly into the app interface, making it **easy** for the user to find external information.
+
+<img width="272" height="152" alt="image" src="https://github.com/user-attachments/assets/a39617e2-1081-4afe-88cd-e065adc6c34f" />
+
+
+<img width="1004" height="900" alt="Captura de pantalla 2025-10-04 204404" src="https://github.com/user-attachments/assets/18619bc0-251c-483b-aa23-6ed24de9223c" />
 
 **Feature 3:** *Display key medical information during an emergency*  
 **Explanation:** Load key user data during an emergency and display it in a clear way; 
