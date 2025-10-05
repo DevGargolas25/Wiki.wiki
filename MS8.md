@@ -344,7 +344,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 ![L2](https://github.com/user-attachments/assets/3f793f48-5009-4007-8e78-34d00fefd61a)
 
-
+<br>
 
 **Feature 2:** Maps API – Current Location Detection
 **Explanation:** Uses the GPS sensor in the phone to detect the user’s real-time location on campus (and actually anywhere). This allows the app to determine in which building or zone the user is during an emergency, while providing a guide for the user to locate himself in campus.
