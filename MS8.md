@@ -6,7 +6,8 @@
 
 
 # 1. Ethics Video
-Include the link or embed of the ethics video presentation created for this sprint.  
+YouTube link: [▶️ Sprint 2 ethics video](https://youtu.be/UaP-uj6HjRI)
+
 
 
 # 2. Business Questions (BQs)
