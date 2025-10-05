@@ -189,7 +189,8 @@ To highlight how the data would flow through the project, we made the following 
 ![See Profile SD](https://github.com/DevGargolas25/Wiki/blob/ae6d0360e9a3ab8c603e8f14d087087acb75b67d/Assets/Diagrama%20de%20secuencia.png)
 
 ### **Analytics Information**
-
+![Imagen de WhatsApp 2025-10-04 a las 21 16 14_8a7d43d1](https://github.com/user-attachments/assets/3b3fb15c-3ba9-4d11-83fe-afdb77dbfff0)
+( In our analytics pipeline we discussed how data visualization is finally done through FireBase Analytics Real Time. This diagrams shows the intended sequence for further development, when we include analytics version in the app, appart from the FireBase one)
 
 ## **Design Patterns**
 
