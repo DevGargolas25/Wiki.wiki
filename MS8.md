@@ -120,6 +120,11 @@ We track every time a user enters a certain feature/screen and send it to the an
   
 [Pipeline.drawio](https://github.com/user-attachments/files/22691644/Pipeline.drawio)
 
+<img width="1101" height="410" alt="image" src="https://github.com/user-attachments/assets/8e400609-06bf-4648-9d7b-71ba2c3a4466" />
+
+![Imagen de WhatsApp 2025-10-04 a las 21 24 59_9b7a114c](https://github.com/user-attachments/assets/7f3fe2a2-561f-4e3c-a99e-9525db673f44)
+
+
 ### Pipeline Description 
 1. Data Sources : Our transformation system begins with data from our light sensor, the database with initial data such as videos and user information when registering their data.
 2. Integration and Ingestion Layer: In this layer we have two important parts, the Firebase API and the VMs. Remember that this is an architecture that implements the MVVM pattern, where when calling the API it takes the data from the data source and sends it to the VM so that it can begin processing it. 
