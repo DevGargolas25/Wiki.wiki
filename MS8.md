@@ -364,6 +364,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 <img width="952" height="569" alt="Captura de pantalla 2025-10-04 204311" src="https://github.com/user-attachments/assets/34918a2c-a9f0-4ffe-91fe-b002fb154021" />
 
 <br>
+<br>
 
 **Feature 2:** *Button to go to the Brigade’s Instagram page*  
 **Explanation:** Provides a shortcut from the home screen to the official Instagram of the Brigade, where people can find more information.  
@@ -373,6 +374,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 <img width="1004" height="900" alt="Captura de pantalla 2025-10-04 204404" src="https://github.com/user-attachments/assets/18619bc0-251c-483b-aa23-6ed24de9223c" />
 
+<br>
 <br>
 
 **Feature 3:** *Display key medical information during an emergency*  
