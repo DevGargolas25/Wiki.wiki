@@ -120,8 +120,6 @@ We track every time a user enters a certain feature/screen and send it to the an
   
 [Pipeline.drawio](https://github.com/user-attachments/files/22691644/Pipeline.drawio)
 
-<img width="1101" height="410" alt="image" src="https://github.com/user-attachments/assets/8e400609-06bf-4648-9d7b-71ba2c3a4466" />
-
 ![Imagen de WhatsApp 2025-10-04 a las 21 24 59_9b7a114c](https://github.com/user-attachments/assets/7f3fe2a2-561f-4e3c-a99e-9525db673f44)
 
 
@@ -133,8 +131,8 @@ We track every time a user enters a certain feature/screen and send it to the an
 5. Presentation layer: In this final layer, Firebase Analytics will be responsible for displaying the results of the user's  actions. To do this, we have Real-Time Analytics, which displays the screens visited, buttons pressed, the number of active users, and other features.
 
 
-# 4. Architectural Design (AD)
-## General Architecture: **MVVM**
+# 4. Architectural Design 
+## General Architecture Style: **MVVM**
 
 **Legend:** We represented the architecture in five parts for better understanding, and later each component will be explained thoroughly. Here we only explain the *architecture design*. Starting from the top: **UI, Views, VM, Model, DB.**
 
@@ -175,6 +173,11 @@ This is where our data is finally stored—in our case, specifically **Firebase*
 - The second works the same way but with *analytics data*. Since many calculations (averages, groupings, filtering, etc.) are performed, we want them to be done only once, reducing database queries without excessive memory usage.  
 
 Both caches are **theoretical, not implemented yet**, but we included them in the architecture diagram because they are part of the design and will later be added.  
+
+<img width="3259" height="3874" alt="Sprint2_architecture" src="https://github.com/user-attachments/assets/83ce85e8-c612-4ffa-b1d9-3b491f935c00" />
+
+https://lucid.app/lucidchart/a194e248-20c1-4aa2-8331-2a76e1fc35f6/edit?viewport_loc=-1320%2C-710%2C4253%2C2200%2C0_0&invitationId=inv_e7df5730-c46d-44c2-a3aa-5f7c7a883d5e
+
 
 ---
 
