@@ -376,13 +376,15 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Explanation:** Load key user data during an emergency and display it in a clear way; 
 **Justification:** imagine someone having an asthma problem and cannot breath, even less talk. He needs to quickly show he has an asthma conditions, thus  he shows the medical information view in the emergency view; its different from profile information because there you can see all information, email, name, doctor name, etcétera, while here you see in big letters the person's condition.
 
-**Feature:** OpenAI API – Real-time Emergency Guidance
-**Explanation:** Integrates OpenAI’s LLM API to provide real-time safety and emergency guidance (fire, earthquake, medical, etc.) through natural-language responses.
-**Justification:** Directly enhances user experience by reducing confusion and response time during emergencies, offering personalized, easy-to-follow instructions.
+![emergency](https://github.com/user-attachments/assets/b4b5a4a7-add6-4182-8fa7-85aecaacb6f5)
 
 **Feature:** Maps API – Emergency Route Visualization
 **Explanation:** It shows the user the campus' meeting points, calculates the closest one and the shortest route to it
 **Justification:** Improves UX through intuitive visual feedback and dynamic navigation, reducing cognitive load during stressful situations. It can also be very useful for people who want to know the emergency route prior to entering any building in the campus.
+
+<img width="557" height="534" alt="Captura de pantalla 2025-10-04 205035" src="https://github.com/user-attachments/assets/117907ee-129d-4e71-9849-e1ad82c8e12d" />
+
+<img width="287" height="184" alt="image" src="https://github.com/user-attachments/assets/ae4fea17-b81b-41f3-b462-e886c8cc1a4c" />
 
 ---
 
@@ -392,9 +394,15 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Explanation:** When an “analytics” role user logs in, **NavShell** dynamically adapts the interface to include an extra analytics access button.  
 **Justification:** The UI adapts based on the **user’s role (context)**, modifying navigation and displayed elements according to permissions.
 
+
 **Feature:** Maps API – Campus Location Recognition
 **Explanation:** Detects not only the user’s coordinates but also contextually identifies which building or area of the campus they are currently in.
 **Justification:** The app adapts its displayed information (e.g., nearest exits, relevant safety routes) based on the user’s physical context, demonstrating awareness of their surroundings; this is evident when the analytics persona can filter emergencies by building. 
+
+<img width="124" height="112" alt="image" src="https://github.com/user-attachments/assets/b98daa06-3665-4b59-b9e9-abec40ded155" />
+
+<img width="95" height="64" alt="image" src="https://github.com/user-attachments/assets/8d0e29b9-c1bb-4cf3-a587-67789a0953e5" />
+
 
 ---
 
@@ -404,9 +412,14 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Explanation:** The system shows the data for the analytics persona such that he can see data collected in an organized way.  
 **Justification:** Clearly, displaying processed data to the analytics persona such that he can quickly and comfortably see it, is a feature that uses data to improve user experience. 
 
+![Imagen de WhatsApp 2025-10-04 a las 20 24 15_2a8ccb04](https://github.com/user-attachments/assets/cf45b1e0-259e-4f01-99e4-58ab10e54b77)
+
+
 **Feature:** *Maps API - Emergency map for brigadist shortest path*  
 **Explanation:** The emergency view shows a map, where you can see the location of the brigadist assigned to help you, while also calculating the shortest path for him to arrive to you.
 **Justification:** this feature uses data, in this case the location of the reported emergency and the brigadist's, to calculate a path for help to arrive, which is not just useful, but calms the person in need because he knows someone is comming and where he/she is. 
+
+
 
 **Feature:** *Maps API - Emergency time calculation*  
 **Explanation:** d
