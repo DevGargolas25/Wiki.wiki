@@ -390,18 +390,11 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 ### **c. Functionality that is context-aware**
 
-**Feature:** *If the user belongs to Analytics, the view changes (adds a button to enter)*  
-**Explanation:** When an “analytics” role user logs in, **NavShell** dynamically adapts the interface to include an extra analytics access button.  
-**Justification:** The UI adapts based on the **user’s role (context)**, modifying navigation and displayed elements according to permissions.
-
-
 **Feature:** Maps API – Campus Location Recognition
 **Explanation:** Detects not only the user’s coordinates but also contextually identifies which building or area of the campus they are currently in.
 **Justification:** The app adapts its displayed information (e.g., nearest exits, relevant safety routes) based on the user’s physical context, demonstrating awareness of their surroundings; this is evident when the analytics persona can filter emergencies by building. 
 
-<img width="124" height="112" alt="image" src="https://github.com/user-attachments/assets/b98daa06-3665-4b59-b9e9-abec40ded155" />
-
-<img width="95" height="64" alt="image" src="https://github.com/user-attachments/assets/8d0e29b9-c1bb-4cf3-a587-67789a0953e5" />
+<img width="638" height="868" alt="image" src="https://github.com/user-attachments/assets/d4a7156a-4c69-49ef-b17e-0513f1d0ecdd" />
 
 
 ---
@@ -423,8 +416,11 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 
 **Feature:** *Maps API - Emergency time calculation*  
-**Explanation:** d
-**Justification:** d
+**Explanation:** During an emergency the map shows the path the Brigadist's who's attending the emergency should follow, while it also calculates the time taken for him to arrive. This time is then displayed for the user to see, and it updates as the distance shortens.
+**Justification:** This is a smart feature as it helps the person who reported the emergency know how much time is left for help to arrive, which is calculated taking into account the emergency's life location and the brigadist's. By using real time data, it updates the time. 
+
+<img width="644" height="307" alt="image" src="https://github.com/user-attachments/assets/5d3dacf9-2437-42cf-ada3-c87fc0ee0dd0" />
+
 
 ---
 
