@@ -336,16 +336,17 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 ### **a. Functionality that uses at least one sensor in the phone**
 
-**Feature:** *Color palette changes depending on ambient light*  
+**Feature 1:** *Color palette changes depending on ambient light*  
 **Explanation:** The app uses the phone’s **light sensor** to detect brightness levels and automatically switch between light and dark modes.  
 **Justification:** This directly uses the smartphone’s hardware sensor to adapt the UI, improving visibility and comfort depending on environmental lighting.
-
 
 ![L1](https://github.com/user-attachments/assets/0ad123f1-42de-4671-863a-6d73221eb49a) 
 
 ![L2](https://github.com/user-attachments/assets/3f793f48-5009-4007-8e78-34d00fefd61a)
 
-**Feature:** Maps API – Current Location Detection
+
+
+**Feature 2:** Maps API – Current Location Detection
 **Explanation:** Uses the GPS sensor in the phone to detect the user’s real-time location on campus (and actually anywhere). This allows the app to determine in which building or zone the user is during an emergency, while providing a guide for the user to locate himself in campus.
 **Justification:** Relies directly on the location sensor to retrieve contextual spatial data, enabling subsequent emergency response and navigation features.
 
@@ -363,20 +364,24 @@ Considering data lives in **Firebase**, these features communicate through the *
 <img width="952" height="569" alt="Captura de pantalla 2025-10-04 204311" src="https://github.com/user-attachments/assets/34918a2c-a9f0-4ffe-91fe-b002fb154021" />
 
 
+
 **Feature 2:** *Button to go to the Brigade’s Instagram page*  
 **Explanation:** Provides a shortcut from the home screen to the official Instagram of the Brigade, where people can find more information.  
 **Justification:** It creates a more connected and interactive user experience by integrating social media presence directly into the app interface, making it **easy** for the user to find external information.
 
 <img width="272" height="152" alt="image" src="https://github.com/user-attachments/assets/a39617e2-1081-4afe-88cd-e065adc6c34f" />
 
-
 <img width="1004" height="900" alt="Captura de pantalla 2025-10-04 204404" src="https://github.com/user-attachments/assets/18619bc0-251c-483b-aa23-6ed24de9223c" />
+
+
 
 **Feature 3:** *Display key medical information during an emergency*  
 **Explanation:** Load key user data during an emergency and display it in a clear way; 
 **Justification:** imagine someone having an asthma problem and cannot breath, even less talk. He needs to quickly show he has an asthma conditions, thus  he shows the medical information view in the emergency view; its different from profile information because there you can see all information, email, name, doctor name, etcétera, while here you see in big letters the person's condition.
 
 ![emergency](https://github.com/user-attachments/assets/b4b5a4a7-add6-4182-8fa7-85aecaacb6f5)
+
+
 
 **Feature 4:** Maps API – Emergency Route Visualization
 **Explanation:** It shows the user the campus' meeting points, calculates the closest one and the shortest route to it
@@ -385,6 +390,8 @@ Considering data lives in **Firebase**, these features communicate through the *
 <img width="557" height="534" alt="Captura de pantalla 2025-10-04 205035" src="https://github.com/user-attachments/assets/117907ee-129d-4e71-9849-e1ad82c8e12d" />
 
 <img width="287" height="184" alt="image" src="https://github.com/user-attachments/assets/ae4fea17-b81b-41f3-b462-e886c8cc1a4c" />
+
+
 
 **Feature 5:** Video filtering
 **Explanation:** In the video section you can filter videos depending on their category
