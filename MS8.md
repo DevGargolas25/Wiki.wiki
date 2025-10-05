@@ -432,7 +432,10 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 **Feature:** *Auth0 authentication (login and account creation)*  
 **Explanation:** The app integrates **Auth0** for secure authentication, managing login, token verification, and session control.  
-**Justification:** This feature ensures **secure access and identity verification**, protecting user data and controlling who can use the app.
+**Justification:** This feature ensures **secure access and identity verification**, protecting user data and controlling who can use the app. 
+
+![Imagen de WhatsApp 2025-10-04 a las 20 36 03_406f8da9](https://github.com/user-attachments/assets/2924cffc-2578-4a25-9663-48de5e708a8b)
+
 
 ---
 
@@ -441,6 +444,9 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Feature 1:** *Emergency call button*  
 **Explanation:** When the SOS button is pressed, the app automatically opens the phone’s **external calling app** to contact the medical center (its currently linked to one of our phone numbers to not disturb the actual medical center with developement trials).  
 **Justification:** It relies on an **external phone service**, integrating the system’s call functionality to provide an immediate real-world response.
+
+![Imagen de WhatsApp 2025-10-04 a las 21 09 44_5459e712](https://github.com/user-attachments/assets/11b46a10-afd1-44d8-9d51-52afe3932738)
+(When button is selected an immediate call triggers) 
 
 **Backend-Driven Features**
 Considering our data is stored in an external service, Firebase, we list all functionalities that in different ways connect to it.
