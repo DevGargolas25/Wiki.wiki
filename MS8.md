@@ -174,9 +174,9 @@ This is where our data is finally stored—in our case, specifically **Firebase*
 
 Both caches are **theoretical, not implemented yet**, but we included them in the architecture diagram because they are part of the design and will later be added.  
 
-<img width="3259" height="3874" alt="Sprint2_architecture" src="https://github.com/user-attachments/assets/83ce85e8-c612-4ffa-b1d9-3b491f935c00" />
+<img width="3259" height="2200" alt="Sprint2_architecture" src="https://github.com/user-attachments/assets/83ce85e8-c612-4ffa-b1d9-3b491f935c00" />
 
-https://lucid.app/lucidchart/a194e248-20c1-4aa2-8331-2a76e1fc35f6/edit?viewport_loc=-1320%2C-710%2C4253%2C2200%2C0_0&invitationId=inv_e7df5730-c46d-44c2-a3aa-5f7c7a883d5e
+Diagram link: [▶️ Sprint 2 Architecture Design](https://lucid.app/lucidchart/a194e248-20c1-4aa2-8331-2a76e1fc35f6/edit?viewport_loc=-1320%2C-710%2C4253%2C2200%2C0_0&invitationId=inv_e7df5730-c46d-44c2-a3aa-5f7c7a883d5e)
 
 
 ---
