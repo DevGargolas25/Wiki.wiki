@@ -363,7 +363,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 <img width="952" height="569" alt="Captura de pantalla 2025-10-04 204311" src="https://github.com/user-attachments/assets/34918a2c-a9f0-4ffe-91fe-b002fb154021" />
 
-
+<br>
 
 **Feature 2:** *Button to go to the Brigade’s Instagram page*  
 **Explanation:** Provides a shortcut from the home screen to the official Instagram of the Brigade, where people can find more information.  
@@ -373,7 +373,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 <img width="1004" height="900" alt="Captura de pantalla 2025-10-04 204404" src="https://github.com/user-attachments/assets/18619bc0-251c-483b-aa23-6ed24de9223c" />
 
-
+<br>
 
 **Feature 3:** *Display key medical information during an emergency*  
 **Explanation:** Load key user data during an emergency and display it in a clear way; 
@@ -381,7 +381,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 ![emergency](https://github.com/user-attachments/assets/b4b5a4a7-add6-4182-8fa7-85aecaacb6f5)
 
-
+<br>
 
 **Feature 4:** Maps API – Emergency Route Visualization
 **Explanation:** It shows the user the campus' meeting points, calculates the closest one and the shortest route to it
@@ -391,13 +391,15 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 <img width="287" height="184" alt="image" src="https://github.com/user-attachments/assets/ae4fea17-b81b-41f3-b462-e886c8cc1a4c" />
 
-
+<br>
 
 **Feature 5:** Video filtering
 **Explanation:** In the video section you can filter videos depending on their category
 **Justification:** Improves UX by making browsing videos easier, helping the user find quicly what he/she desires.
 
 <img width="620" height="600" alt="image" src="https://github.com/user-attachments/assets/c4f7f9bb-8fc3-4e51-a253-a57860c3f12e" />
+
+<br>
 
 **Feature 6:** Smart video searching
 **Explanation:** In the video section you can search videos by topic, and it shows you those with words related in their title; for example, if you want to learn what are the campuse's emergency protocols, just search "procedure" and the app would help you find it.
@@ -428,6 +430,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 ![Imagen de WhatsApp 2025-10-04 a las 20 24 15_2a8ccb04](https://github.com/user-attachments/assets/cf45b1e0-259e-4f01-99e4-58ab10e54b77)
 
+<br>
 
 **Feature:** *Maps API - Emergency map for brigadist shortest path*  
 **Explanation:** The emergency view shows a map, where you can see the location of the brigadist assigned to help you, while also calculating the shortest path for him to arrive to you.
@@ -435,6 +438,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 ![Imagen de WhatsApp 2025-10-04 a las 21 04 37_74e5f1c5](https://github.com/user-attachments/assets/30f0a42d-7d42-49b9-b14a-ebcf58e38f91)
 
+<br>
 
 **Feature:** *Maps API - Emergency time calculation*  
 **Explanation:** During an emergency the map shows the path the Brigadist's who's attending the emergency should follow, while it also calculates the time taken for him to arrive. This time is then displayed for the user to see, and it updates as the distance shortens.
@@ -464,6 +468,8 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 ![Imagen de WhatsApp 2025-10-04 a las 21 09 44_5459e712](https://github.com/user-attachments/assets/11b46a10-afd1-44d8-9d51-52afe3932738)
 (When button is selected an immediate call triggers) 
+
+<br>
 
 **Backend-Driven Features**
 Considering our data is stored in an external service, Firebase, we list all functionalities that in different ways connect to it.
