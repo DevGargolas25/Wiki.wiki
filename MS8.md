@@ -419,6 +419,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Explanation:** The emergency view shows a map, where you can see the location of the brigadist assigned to help you, while also calculating the shortest path for him to arrive to you.
 **Justification:** this feature uses data, in this case the location of the reported emergency and the brigadist's, to calculate a path for help to arrive, which is not just useful, but calms the person in need because he knows someone is comming and where he/she is. 
 
+![Imagen de WhatsApp 2025-10-04 a las 21 04 37_74e5f1c5](https://github.com/user-attachments/assets/30f0a42d-7d42-49b9-b14a-ebcf58e38f91)
 
 
 **Feature:** *Maps API - Emergency time calculation*  
