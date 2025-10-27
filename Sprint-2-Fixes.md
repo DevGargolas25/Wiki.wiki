@@ -25,7 +25,7 @@ This question lets us know how efficient and fast the application is at calculat
 * Also in the map view, thanks to the tools provided by the Google API, you can see the current student and brigade member's location. It's important to note that to access the location, users must request permission to accept it and the point can be generated on the map. 
 
 ### BQ2: What is the average response time when sending an emergency alert?
-#### Type 1
+#### Type 4
 #### Tool: Firebase
 #### Rationale : 
 This BQ helps us determine how efficiently the application responds to a request in an emergency situation, so we can address it as quickly as possible. This is done to minimize the number of delays that may occur.
