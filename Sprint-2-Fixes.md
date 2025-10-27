@@ -80,7 +80,7 @@ This question lets us know how efficient and fast the application is at calculat
 #### Type 3
 #### Tool: Firebase
 #### Rationale : 
-This BQ helps us determine how efficiently the application responds to a request in an emergency situation, so we can address it as quickly as possible. This is done to minimize the number of delays that may occur.
+This question helps measure how many users have granted location permissions, which are essential for core features like real-time brigadier assignment and evacuation maps. It helps determine if users understand their importance and whether the app needs to improve how it requests or explains these permissions.
 #### Implementation: 
 * We track through the main activity every time a user enables the location permission and send it to the Firebase Analytics engine. 
 
