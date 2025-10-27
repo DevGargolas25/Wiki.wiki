@@ -50,7 +50,7 @@ Knowing the types of emergencies most needed by users is essential for improving
 
 ### BQ5: What are the most liked emergency videos?
 #### Type 4
-#### Tool: Videos Filter
+#### Tool: Videos Filter and Likes
 #### Rationale : 
 The app provides educational videos explaining evacuation methods, first aid, how to join the brigade, and campus safety topics. By knowing which videos are most searched, you can use that information to generate new content related to that topic or improve content that's important but infrequently viewed by users.
 #### Implementation: 
