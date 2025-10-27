@@ -122,7 +122,7 @@ We track every time a user enters a certain feature/screen and send it to the an
   
 [Pipeline.drawio](https://github.com/user-attachments/files/22691644/Pipeline.drawio)
 
-<img width="1791" height="466" alt="Captura de pantalla 2025-10-27 103140" src="https://github.com/user-attachments/assets/22a00b37-f030-415c-84bc-af744787b401" />
+<img width="1790" height="460" alt="Captura de pantalla 2025-10-27 103140" src="https://github.com/user-attachments/assets/22a00b37-f030-415c-84bc-af744787b401" />
 
 
 ### Pipeline Description 
