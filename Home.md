@@ -12,7 +12,7 @@
 - [MS6](MS6)
 - [MS7](MS7)
 - [MS8](MS8) 
--[Corrections Sprint 2](Corrections Sprint 2)
+- [Corrections Sprint 2](Corrections Sprint 2)
 
 ---
 
