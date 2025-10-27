@@ -48,9 +48,9 @@ Knowing the types of emergencies most needed by users is essential for improving
 #### Implementation: 
 * In our implementation, when the SOS button is pressed, it displays the different types of emergencies that may occur, such as fire, earthquake, and medical assistance. From this information, we can determine which emergencies are the most common and which are not.
 
-### BQ5: What are the most liked emergency videos?
+### BQ5: What are the most viewed emergency videos?
 #### Type 4
-#### Tool: Videos Filter and Likes
+#### Tool: Videos Filter and Views
 #### Rationale : 
 The app provides educational videos explaining evacuation methods, first aid, how to join the brigade, and campus safety topics. By knowing which videos are most searched, you can use that information to generate new content related to that topic or improve content that's important but infrequently viewed by users.
 #### Implementation: 
