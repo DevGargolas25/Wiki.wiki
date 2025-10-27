@@ -16,7 +16,7 @@ YouTube link: [▶️ Sprint 2 ethics video](https://youtu.be/UaP-uj6HjRI)
 In this section we will explain and highlight the business questions that were the basic guide in the construction of the application, but more importantly, in being closer to the user. 
 ## Flutter  
 ### BQ1: How long does it take for the nearest brigadier to respond to an emergency alert after the user sends it?
-#### Type 2
+#### Type 4
 #### Tool: Firebase
 #### Rationale : 
 This question lets us know how efficient and fast the application is at calculating the closest route a dispatcher must take to reach a user. This is important because as an application, we want to give the user the results as quickly as possible to address the emergency.
@@ -25,7 +25,7 @@ This question lets us know how efficient and fast the application is at calculat
 * Also in the map view, thanks to the tools provided by the Google API, you can see the current student and brigade member's location. It's important to note that to access the location, users must request permission to accept it and the point can be generated on the map. 
 
 ### BQ2: What is the average response time when sending an emergency alert?
-#### Type 4
+#### Type 1
 #### Tool: Firebase
 #### Rationale : 
 This BQ helps us determine how efficiently the application responds to a request in an emergency situation, so we can address it as quickly as possible. This is done to minimize the number of delays that may occur.
