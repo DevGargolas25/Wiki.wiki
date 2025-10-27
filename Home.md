@@ -12,7 +12,6 @@
 - [MS6](MS6)
 - [MS7](MS7)
 - [MS8](MS8) 
-- [Sprint 2 Fixes](Sprint 2 Fixes)
 
 ---
 
