@@ -122,7 +122,7 @@ We track every time a user enters a certain feature/screen and send it to the an
   
 [Pipeline.drawio](https://github.com/user-attachments/files/22691644/Pipeline.drawio)
 
-<img width="1700" height="437" alt="Captura de pantalla 2025-10-27 102348" src="https://github.com/user-attachments/assets/712095da-973d-41b3-8889-8d0766e07e2e" />
+<img width="1700" height="430" alt="Captura de pantalla 2025-10-27 102348" src="https://github.com/user-attachments/assets/712095da-973d-41b3-8889-8d0766e07e2e" />
 
 ### Pipeline Description 
 1. Data Sources : Our transformation system begins with data from our light sensor, the database with initial data such as videos and user information when registering their data.
