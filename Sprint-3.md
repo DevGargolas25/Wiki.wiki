@@ -34,16 +34,16 @@ In this section we will explain and highlight the business questions developed d
 
 ## Kotlin
 ### BQ1: How likely is a student to use the AI assistant during and emergency?
-#### Type 
-#### Tool: d
-#### Rationale: d
-#### Implementation: d
+#### Type 3
+#### Tool: Firebase and analytics dashboard
+#### Rationale: This question will help us understand how effective and useful the AI assistant can be during emergencies, as some users may prefer to just talk to a human or wait for the help, so answering this question can help us see if the feature actually provides value during those critical moments.
+#### Implementation: Everytime an emergency is sent, it has the attribute of "ChatUsed", which is a boolean. If the user interacts with the chat during and emergency it changes to true, and if they don't it stays in false. The analytics pipeline then queries all the emergencies and shows the result in a pie chart, comparing the two possible scenarios.
 
 ### BQ2: What is the satisfaction rate for the AI assistant?
-#### Type 
-#### Tool: d
-#### Rationale: d
-#### Implementation: d
+#### Type 3
+#### Tool: Firebase and Analytics Dashboard
+#### Rationale: This question will help us understand the general effectiveness of the AI assistant and will help us improve its performance overtime with constant feedback.
+#### Implementation: Like and dislike button for every AI answer. The likes and dislikes are stored in firebase and then shown in the dashboard as a pie chart comparing the two.
 
 ### BQ3: How many alerts have been sent in the last 7 days?
 #### Type 
