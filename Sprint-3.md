@@ -28,8 +28,8 @@ In this section we will explain and highlight the business questions developed d
 ### BQ3: What is the distribution of blood type among students and faculty?
 #### Type 4
 #### Tool: Firebase and Analytics dashboard
-#### Rationale : d
-#### Implementation: d
+#### Rationale: Emergencies are always very unexpected, and blood is of critical need during them. By understanding the distribution of people by their blood type our client can prepare and respond more appropiatelly to emergencies
+#### Implementation: When people register into the application we ask them for their blood type. Thus, in our data base we already have the data, we just implement an adecuate query through our analytics dashboard to filter only the blood type and make the corresponding addition. The final result is a bar graph to show the blootype distribution of our users. 
 
 
 ## Kotlin
