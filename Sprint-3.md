@@ -22,7 +22,7 @@ In this section we will explain and highlight the business questions developed d
 ### BQ2: Which are the most common medical issues and allergies type among students and faculty?
 #### Type 4
 #### Tool: Firebase and Analytics dashboard
-#### Rationale : d
+#### Rationale : This question helps us identify students who are requesting or experiencing an emergency, what medical history or allergies they have, so we know how to act and what material or information we can add to the application to make it as user-friendly as possible.
 #### Implementation: d
 
 ### BQ3: What is the distribution of blood type among students and faculty?
