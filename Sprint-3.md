@@ -312,21 +312,23 @@ Considering our data is stored in an external service, Firebase, we list all fun
 
 # 4. Eventual Connectivity Solutions
 
+## Kotlin
+
+
 ## Flutter
 
-
-## Kotlin
 
 
 
 # 5. Multi-threading / concurrency strategy 
 
+## Kotlin
 ## Flutter
 
 ### Data base access
 All queries sent and received from the database are done through the "adapter", as explained in the previous sprint. All services that this component provides are done using concurrency strategies (i.e. all functions), thus ensuring good concurrency management in our data. We prefer to explain it generally since there are way to many queries to the database; examples are fetching and changing users' data, emergency reports, videos fetching, among others.
 
-## Kotlin
+
 
 
 # 6. Local storage management strategy
