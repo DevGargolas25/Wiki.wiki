@@ -317,10 +317,23 @@ Considering our data is stored in an external service, Firebase, we list all fun
 
 ## Flutter
 
-### EC scenario 1
-|Titulo|
-|a1|a2|a3|
-|text1|text1|text1|
+### EC scenario 1: Authentication
+| **Feature** | **Description** | **Justification** |
+|--------------|-----------------|----------------|
+| **Update profile** | Sends modified user data to Firebase via the Adapter. | Keeps data synchronized and supports authentication workflows. It is key since any student who has any change in his/her medical record or needs must be easily and quickly updated |
+| **Fetch profile data from backend** | Loads user profile data for the Profile view. | Enables personalized display, linked to both authentication and UX. |
+| **Fetch videos from backend** | Retrieves video content both for the Home and Videos section. | Supports both the smart feature (recommendations) and user experience improvement. |
+
+
+| **Id connectivity scenario** | 5 |
+|-------------------------------|---|
+| **Event description** | The user is going to query the same search he has done before |
+| **System response** | Since the system has stored the last 5 queries in cache, we don't have to call the cloud function again, just bring the query from the cache and render those products again |
+| **Possible Antipatterns** | 2, 4, 9 |
+| **Caching + Retrieving strategy** | 1, 4 |
+| **Storage Type** | Local Storage |
+| **Stored data type** | Key-value `<string, string>` |
+
 
 ### EC scenario 2
 
