@@ -13,11 +13,11 @@ YouTube link: [▶️ Sprint 3 ethics video]()
 In this section we will explain and highlight the business questions developed during this spring for the application.
 
 ## Flutter  
-### BQ1: What are the most common emergencies presented in campus during the last month? 
-#### Type 
+### BQ1: What are the most common emergencies presented in campus? 
+#### Type 4
 #### Tool: Firebase and Analytics dashboard
-#### Rationale: d
-#### Implementation: d
+#### Rationale:  Insurance companies would be interested in the most common emergencies that occur in the university so they can offer a specific insurance for the students and for the university.
+#### Implementation: When a user reports an emergency, the app writes an Emergency object to Firebase with a type (medical, earthquake, or fire) and location metadata. The analytics dashboard aggregates these records to render: (1) a pie chart showing the proportion of incidents by type, and (2) a heat map visualizing incident frequency across locations.
 
 ### BQ2: Which are the most common medical issues and allergies type among students and faculty?
 #### Type 4
@@ -320,11 +320,15 @@ Considering our data is stored in an external service, Firebase, we list all fun
 ### EC scenario 1: Authentication
 |-----------------|--------------------------|
 | **Event description** | User attempts to log into the application|
-| **System response** | d |
-| **Possible Antipatterns** | , |
-| **Caching + Retrieving strategy** | , |
-| **Storage Type** | d |
-| **Stored data type** | Key-value `<string, string>` |
+| **System response** |Let the user enter using the last login (local session).|
+| **Possible Antipatterns** | REDIRECTION W/O CONNECTIVITY CHECK: this is possible beacuse for login we use auth0 |
+| **Caching + Retrieving strategy** |If there’s no internet, first check SharedPreferences for the flag sb_has_logged_before.
+If it’s true, read sb_last_email and use it to load the user profile from local cache (in-memory LRU, then SharedPreferences key user_profile_<email_norm>). |
+| **Storage Type** |Shared Preference|
+| **Stored data type** |String for the email of the user and Bool to show if the person had already login|
+
+<img width="1138" height="580" alt="image" src="https://github.com/user-attachments/assets/e6cc7c34-b5f0-4555-99ae-f9bae81539f0" />
+
 
 
 ### EC scenario 2: color theme change on light change
@@ -342,14 +346,17 @@ Take into account the app has 2 maps (one is the normal one, accessed through th
 | **Stored data type** | Key-value `<string, string>` |
 
 
-### EC scenario 4: Authentication
+### EC scenario 4: User Profile
 |-----------------|--------------------------|
-| **Event description** | User attempts to log into the application|
-| **System response** | d |
-| **Possible Antipatterns** | , |
-| **Caching + Retrieving strategy** | , |
-| **Storage Type** | d |
+| **Event description** | User wants to se ando make modification to his profile|
+| **System response** | The system save it and then when it has internet it is update on firebase  |
+| **Possible Antipatterns** | LOST CONTENT: you do not show the content because yo can not retrieve it form firebase |
+| **Caching + Retrieving strategy** | We use an in-memory LRU cache for fast reads, and we also persist the profile locally (e.g., SharedPreferences under user_profile_<email_norm>) to ensure it still exists after the app is closed or restarted. |
+| **Storage Type** | Shared Preference|
 | **Stored data type** | Key-value `<string, string>` |
+
+<img width="895" height="427" alt="image" src="https://github.com/user-attachments/assets/7aad803c-4811-4ede-b9e2-49ffd33939fb" />
+
 
 # 5. Multi-threading / concurrency strategy 
 
@@ -361,6 +368,9 @@ Take into account the app has 2 maps (one is the normal one, accessed through th
 ### Data base access
 All queries sent and received from the database are done through the "adapter", as explained in the previous sprint. All services that this component provides are done using concurrency strategies (i.e. all functions), thus ensuring good concurrency management in our data. We prefer to explain it generally since there are way to many queries to the database; examples are fetching and changing users' data, emergency reports, videos fetching, among others.
 
+### Auth0
+
+The Auth0 flow employs Future/async because its operations are inherently I/O-bound—network interactions with Auth0, secure-storage reads and writes, connectivity checks, SharedPreferences access, and offline-queue synchronization. In Flutter/Dart, such tasks are asynchronous to preserve UI responsiveness. Awaited results enable accurate state transitions (e.g., restoring a session, exposing a “Continue” option, presenting login/sign-up, or enforcing first-time online requirements), while unawaited(...) is used to preload the user profile without blocking navigation. Although continuous, multi-event updates would warrant a Stream, single-shot actions such as login and restore are appropriately handled with Future.
 
 
 # 6. Local storage management strategy
@@ -372,6 +382,12 @@ All queries sent and received from the database are done through the "adapter", 
 
 ### Map meeting points
 We implemented 2 maps. One is accessible through the apps navigation bar, which shows you the campus, your current location and the meeting points around campus. We now developed a local storage strategy to store the meeting points because they are always the same, they do not change. The rest is explained in the cache section. The other map does not use any local storage strategy.
+
+### Auth0
+SharedPreferences is used alongside Auth0 to persist only non-sensitive, lightweight state that improves UX and enables the “offline-light” flow. Specifically, it stores a boolean flag indicating that the user has successfully signed in before (to allow “Continue offline” when there’s no network) and the last email used (for prefill and hints), providing fast key-value reads at startup without initializing a database
+
+### User Profile
+We use SharedPreferences to keep a tiny, non-sensitive snapshot of the user profile (normalized email + a few fields) because it’s fast, simple, and persists across app restarts—perfect for instant UI and offline mode. It’s stored in the app’s private sandbox (not accessible to other apps), so the data isn’t publicly readable.
 
 
 
@@ -387,6 +403,9 @@ We implemented 2 maps. One is accessible through the apps navigation bar, which 
 We implemented 2 maps. One is accessible through the apps navigation bar, which shows you the campus, your current location and the meeting points around campus. We now developed a caché strategy for certain tiles (pieces of the map) to be stored in cache, thus, in case the internet goes down, this can still be visible in the map. The current location is the last reported one, and the meeting points are not in caché, they are in local storage.
 
 For the other map, which is implemented in the emergency view (opened when an emergency is reported), the same idea stands, some tiles are stored in the cache. The current location is still the last one reported, and the brigadie's location is the universiti's medical center. 
+
+### User Profile
+Our LRU cache keeps recent user profiles in memory (keyed by normalized email). Each access promotes an entry; when full, it evicts the least-recently used. Reads hit LRU first for O(1) speed; writes update it immediately so the UI reflects changes instantly. It’s in-memory (cleared on app restart), paired with persistent storage for durability.
 
 
 
