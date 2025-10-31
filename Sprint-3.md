@@ -323,6 +323,8 @@ Considering our data is stored in an external service, Firebase, we list all fun
 
 ## Flutter
 
+### Data base access
+All queries sent and received from the database are done through the "adapter", as explained in the previous sprint. All services that this component provides are done using concurrency strategies (i.e. all functions), thus ensuring good concurrency management in our data. We prefer to explain it generally since there are way to many queries to the database; examples are fetching and changing users' data, emergency reports, videos fetching, among others.
 
 ## Kotlin
 
@@ -330,6 +332,9 @@ Considering our data is stored in an external service, Firebase, we list all fun
 # 6. Local storage management strategy
 
 ## Flutter
+
+### Map meeting points
+We implemented 2 maps. One is accessible through the apps navigation bar, which shows you the campus, your current location and the meeting points around campus. We now developed a local storage strategy to store the meeting points because they are always the same, they do not change. The rest is explained in the cache section. The other map does not use any local storage strategy.
 
 
 ## Kotlin
@@ -340,6 +345,10 @@ Considering our data is stored in an external service, Firebase, we list all fun
 
 ## Flutter
 
+### Map image
+We implemented 2 maps. One is accessible through the apps navigation bar, which shows you the campus, your current location and the meeting points around campus. We now developed a caché strategy for certain tiles (pieces of the map) to be stored in cache, thus, in case the internet goes down, this can still be visible in the map. The current location is the last reported one, and the meeting points are not in caché, they are in local storage.
+
+For the other map, which is implemented in the emergency view (opened when an emergency is reported), the same idea stands, some tiles are stored in the cache. The current location is still the last one reported, and the brigadie's location is the universiti's medical center. 
 
 ## Kotlin
 
