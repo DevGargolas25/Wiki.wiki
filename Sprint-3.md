@@ -337,6 +337,7 @@ After discussion with our teacher we evidently conveyed that it was not necesarr
 
 ### EC scenario 3: Map
 Take into account the app has 2 maps (one is the normal one, accessed through the navigation bar, the other appears after declaring an emergency). For the normal one uses 2 storage methods, meanwhile the second only uses cache; see "Storage Type" for details.
+|**Category**|**Description**|
 |-----------------|--------------------------|
 | **Event description** | User wants to see the map to check campus' meeting points|
 | **System response** | d |
