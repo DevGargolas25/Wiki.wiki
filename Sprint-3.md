@@ -310,12 +310,22 @@ Considering our data is stored in an external service, Firebase, we list all fun
 
 
 
-# 4. Eventual Connectivity Solutions
+# 4. Eventual Connectivity Solutions (EC)
 
 ## Kotlin
 
 
 ## Flutter
+
+### EC scenario 1
+|Titulo|
+|a1|a2|a3|
+|text1|text1|text1|
+
+### EC scenario 2
+
+
+### EC scenario 3
 
 
 
