@@ -318,6 +318,7 @@ Considering our data is stored in an external service, Firebase, we list all fun
 ## Flutter
 
 ### EC scenario 1: Authentication
+|**Category**|**Description**|
 |-----------------|--------------------------|
 | **Event description** | User attempts to log into the application|
 | **System response** |Let the user enter using the last login (local session).|
@@ -348,6 +349,7 @@ Take into account the app has 2 maps (one is the normal one, accessed through th
 
 
 ### EC scenario 4: User Profile
+|**Category**|**Description**|
 |-----------------|--------------------------|
 | **Event description** | User wants to se ando make modification to his profile|
 | **System response** | The system save it and then when it has internet it is update on firebase  |
