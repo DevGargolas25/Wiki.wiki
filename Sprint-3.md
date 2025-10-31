@@ -333,6 +333,9 @@ Considering our data is stored in an external service, Firebase, we list all fun
 | **Caching + Retrieving strategy** | 1, 4 |
 | **Storage Type** | Local Storage |
 | **Stored data type** | Key-value `<string, string>` |
+| **Id connectivity scenario** |
+|------------------------------|
+| 5 |
 
 
 ### EC scenario 2
