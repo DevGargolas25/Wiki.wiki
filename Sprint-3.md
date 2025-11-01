@@ -359,16 +359,6 @@ Take into account the app has 2 maps (one is the normal one, accessed through th
 ### EC scenario 8: Authomatic call when reporting an emergency
 As described in features, we developed a system such that an authomatic call to the university's medical center is triggered when reportin an emergency. In this case it works perfectly with and without internet, thus we did not changed it. 
 
-### EC scenario 9: Back-end features
-|**Category**|**Description**|
-|-----------------|--------------------------|
-| **Event description** | d|
-| **System response** | d  |
-| **Possible Antipatterns** | d|
-| **Caching + Retrieving strategy** | d |
-| **Storage Type** | d|
-| **Stored data type** | d`<string, string>` |
-
 
 # 5. Multi-threading / concurrency strategy 
 
@@ -390,7 +380,7 @@ Network calls and heavy operations run in background coroutines while keeping th
 ## Flutter
 
 ### Data base access
-All queries sent and received from the database are done through the "adapter", as explained in the previous sprint. All services that this component provides are done using concurrency strategies (i.e. all functions), thus ensuring good concurrency management in our data. We prefer to explain it generally since there are way to many queries to the database; examples are fetching and changing users' data, emergency reports, videos fetching, among others.
+All queries sent and received from the database are done through the "adapter", as explained in the previous sprint. All services that this component provides are done using concurrency strategies (i.e. all functions), thus ensuring good concurrency management in our data. We prefer to explain it generally since there are way to many queries to the database; examples are fetching and changing users' data, emergency reports, videos fetching, among others. The main strategy applied was "async with future", in which we sent all processes related to data base queries to future execution time, when the main thread is free. 
 
 ### Auth0
 
