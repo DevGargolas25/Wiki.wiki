@@ -306,7 +306,7 @@ Take into account the app has 2 maps (one is the normal one, accessed through th
 | **System response** | The map stills displays, but only a few meters around the campus (it is being stored locally). The current location is still displayed, but it remains still, since it cannot continue to be tracked without internet. In the emergency map the same happens, and by default the location of the brigadier is the medical center |
 | **Possible Antipatterns** | 1, 4, 7 |
 | **Caching + Retrieving strategy** | Cache - Network failling, back to cache (1st map is fetched from internet, if connection is lost we go to the cache) |
-| **Storage Type** | d |
+| **Storage Type** | Shared preferences  |
 | **Stored data type** | Key-value `<string, string>` |
 
 
@@ -341,7 +341,7 @@ Take into account the app has 2 maps (one is the normal one, accessed through th
 | **System response** | The app shows the normal video catalog as regular (internet lost is notified, but videos still work) |
 | **Possible Antipatterns** | 1, 2, 4, 6|
 | **Caching + Retrieving strategy** | Cache then network - all videos are uploaded to cache when the app starts, thus a connection loss does not affect the videos; they are shown always from cache initially |
-| **Storage Type** | mp4 videos are in cache - thumbnail are in |
+| **Storage Type** | mp4 videos are in cache - thumbnails are in app-specific files|
 | **Stored data type** | JSON files (metadata, like title and likes) - mp4 (images and videos) |
 
 
