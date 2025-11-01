@@ -295,7 +295,6 @@ If it’s true, read sb_last_email and use it to load the user profile from loca
 <img width="1138" height="580" alt="image" src="https://github.com/user-attachments/assets/e6cc7c34-b5f0-4555-99ae-f9bae81539f0" />
 
 
-
 ### EC scenario 2: color theme change on light change
 After discussion with our teacher we evidently conveyed that it was not necesarry to evaluate this feature with or without connectivity, which makes total sense as it just uses the phone's light sensor. 
 
@@ -323,6 +322,61 @@ Take into account the app has 2 maps (one is the normal one, accessed through th
 | **Stored data type** | Key-value `<string, string>` |
 
 <img width="895" height="427" alt="image" src="https://github.com/user-attachments/assets/7aad803c-4811-4ede-b9e2-49ffd33939fb" />
+
+
+### EC scenario 5: Chat
+|**Category**|**Description**|
+|-----------------|--------------------------|
+| **Event description** | The user wants to use the brigade chat (both in the normal chat and in emergency chat) for a request|
+| **System response** | Because without internet we cannot access OpenAI's endpoint, the app sends a fallback response, which is a generic menu with the main scenarios we can handle |
+| **Possible Antipatterns** | 1, 3, 4, 7, 8|
+| **Caching + Retrieving strategy** | No cache strategy was implemented |
+| **Storage Type** | No local storage was implemented (the fallback anwsers are set by default, saved in string variables) |
+| **Stored data type** | d`<string, string>` |
+
+
+### EC scenario 6: Videos 
+|**Category**|**Description**|
+|-----------------|--------------------------|
+| **Event description** | The user wants to see a video |
+| **System response** | The app shows the normal video catalog as regular (internet lost is notified, but videos still work) |
+| **Possible Antipatterns** | 1, 2, 4, 6|
+| **Caching + Retrieving strategy** | Cache then network - all videos are uploaded to cache when the app starts, thus a connection loss does not affect the videos; they are shown always from cache initially |
+| **Storage Type** | d|
+| **Stored data type** | JSON files |
+
+
+### EC scenario 7: d
+|**Category**|**Description**|
+|-----------------|--------------------------|
+| **Event description** | d|
+| **System response** | d  |
+| **Possible Antipatterns** | d|
+| **Caching + Retrieving strategy** | d |
+| **Storage Type** | d|
+| **Stored data type** | d`<string, string>` |
+
+
+### EC scenario 8: d
+|**Category**|**Description**|
+|-----------------|--------------------------|
+| **Event description** | d|
+| **System response** | d  |
+| **Possible Antipatterns** | d|
+| **Caching + Retrieving strategy** | d |
+| **Storage Type** | d|
+| **Stored data type** | d`<string, string>` |
+
+
+### EC scenario 9: d
+|**Category**|**Description**|
+|-----------------|--------------------------|
+| **Event description** | d|
+| **System response** | d  |
+| **Possible Antipatterns** | d|
+| **Caching + Retrieving strategy** | d |
+| **Storage Type** | d|
+| **Stored data type** | d`<string, string>` |
 
 
 # 5. Multi-threading / concurrency strategy 
