@@ -255,6 +255,29 @@ Considering our data is stored in an external service, Firebase, we list all fun
 
 ## Kotlin
 
+### 1. Real-Time Network Monitoring
+- Uses `ConnectivityManager.NetworkCallback` to monitor connectivity changes in real time.  
+- Detects when the device goes online/offline and updates the UI accordingly.  
+- Implemented in both Chat screen and Videos screen.  
+
+### 2. Firebase Automatic Sync
+- With Firebase persistence enabled, writes made offline are automatically queued and synced when connection is restored.  
+- No manual retry needed; Firebase handles it automatically.  
+- **Example:** Emergency alerts created offline are automatically sent when connection returns.  
+
+### 3. Offline Message Handling in Chat
+- Messages sent offline are marked as "pending" and stored locally.  
+- An offline banner appears with retry and emergency tips options.  
+- When connection is restored, users can retry sending pending messages.  
+
+### 4. Graceful Offline Behavior
+- Videos screen detects offline status and disables video preloading when offline.  
+- Cached videos remain playable offline.  
+- Chat shows clear offline indicators and fallback options.  
+
+### 5. Error Handling with Retry
+- Network errors are detected and handled gracefully.  
+- Retry mechanisms allow users to resend failed operations when connection is restored.  
 
 ## Flutter
 
