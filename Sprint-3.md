@@ -306,6 +306,18 @@ Take into account the app has 2 maps (one is the normal one, accessed through th
 
 ## Kotlin
 
+### 1. Kotlin Coroutines with Dispatchers
+Uses coroutines with `Dispatchers.IO` for disk and network work, and `Dispatchers.Main` for UI updates. Switches between dispatchers using `withContext()`.  
+**Example:** Video preloading runs on `Dispatchers.IO` and switches to `Dispatchers.Main` to update UI.
+
+### 2. ViewModel Scope Management
+Uses `viewModelScope` for lifecycle-aware coroutines in ViewModels. Cancels automatically when the ViewModel is cleared.
+
+### 3. Thread-Safe Cache Management
+Uses `synchronized` blocks for thread-safe LRU video cache management to prevent race conditions.
+
+### 4. Background Processing
+Network calls and heavy operations run in background coroutines while keeping the UI responsive
 
 ## Flutter
 
@@ -321,6 +333,23 @@ The Auth0 flow employs Future/async because its operations are inherently I/O-bo
 
 ## Kotlin
 
+
+### 1. SharedPreferences for User Preferences
+- Stores theme mode (Light, Dark, Auto) in SharedPreferences.  
+- Persists across app restarts.  
+- File: `theme_preferences`.  
+
+### 2. SharedPreferences for Authentication
+- Stores Auth0 credentials in SharedPreferences.  
+- Allows automatic login on app restart.  
+
+### 3. Firebase Offline Persistence
+- Firebase Realtime Database offline persistence is enabled.  
+- Automatically caches data locally and syncs when connection is restored.  
+- Users can read cached data and queue writes while offline.  
+
+### 4. Compose State Persistence
+- Uses `rememberSaveable` to persist UI state (chat messages, input fields, votes) across configuration changes (e.g., screen rotation).  
 
 ## Flutter
 
@@ -339,6 +368,20 @@ We use SharedPreferences to keep a tiny, non-sensitive snapshot of the user prof
 
 ## Kotlin
 
+### 1. Video Caching with LRU Eviction
+- Caches up to 2 videos using a Least Recently Used (LRU) strategy.  
+- Maximum cache size: 70 MB on disk.  
+- Automatically removes oldest videos when the limit is reached.  
+- Allows offline playback of cached videos.  
+
+### 2. Image Caching with Coil
+- Memory cache: 25% of available app memory.  
+- Disk cache: 2% of available disk space in a dedicated image cache directory.  
+- Speeds up image loading by serving from cache.  
+
+### 3. Video Preloading
+- Preloads the most recently viewed videos in the background.  
+- Preloaded videos start playing faster when opened.  
 
 
 ## Flutter
