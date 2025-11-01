@@ -229,6 +229,8 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 ![Imagen de WhatsApp 2025-10-04 a las 20 36 03_406f8da9](https://github.com/user-attachments/assets/2924cffc-2578-4a25-9663-48de5e708a8b)
 
+<img width="620" height="600" alt="image" src = "https://github.com/user-attachments/assets/2924cffc-2578-4a25-9663-48de5e708a8b">
+
 ---
 
 **Feature 1:** *Emergency call button*  
