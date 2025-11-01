@@ -20,7 +20,7 @@
 - [MS10](MS10)
 - [MS11](MS11)
 - [MS12](MS12)
-- [Final deliverable](Sprint 3)
+- [Final deliverable](https://github.com/DevGargolas25/Wiki/wiki/Sprint-3))
 
 ---
 
