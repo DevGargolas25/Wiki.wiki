@@ -285,10 +285,9 @@ Considering our data is stored in an external service, Firebase, we list all fun
 |**Category**|**Description**|
 |-----------------|--------------------------|
 | **Event description** | User attempts to log into the application|
-| **System response** |Let the user enter using the last login (local session).|
+| **System response** |Let the user enter using the last login (local session); load the user profile from local cache (in-memory LRU, then SharedPreferences key user_profile_<email_norm>).|
 | **Possible Antipatterns** | REDIRECTION W/O CONNECTIVITY CHECK: this is possible beacuse for login we use auth0 |
-| **Caching + Retrieving strategy** |If there’s no internet, first check SharedPreferences for the flag sb_has_logged_before.
-If it’s true, read sb_last_email and use it to load the user profile from local cache (in-memory LRU, then SharedPreferences key user_profile_<email_norm>). |
+| **Caching + Retrieving strategy** |If there’s no internet, first check SharedPreferences for the flag sb_has_logged_before.|
 | **Storage Type** |Shared Preference|
 | **Stored data type** |String for the email of the user and Bool to show if the person had already login|
 
