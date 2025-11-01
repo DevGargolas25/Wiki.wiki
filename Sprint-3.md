@@ -163,11 +163,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Explanation:** The app uses the phone’s **light sensor** to detect brightness levels and automatically switch between light and dark modes.  
 **Justification:** This directly uses the smartphone’s hardware sensor to adapt the UI, improving visibility and comfort depending on environmental lighting.
 
-![L1](https://github.com/user-attachments/assets/0ad123f1-42de-4671-863a-6d73221eb49a) 
-
 <img width="300" height="600" alt="Captura de pantalla 2025-10-04 205035" src="https://github.com/user-attachments/assets/0ad123f1-42de-4671-863a-6d73221eb49a" />
-
-![L2](https://github.com/user-attachments/assets/3f793f48-5009-4007-8e78-34d00fefd61a)
 
 <img width="300" height="600" alt="Captura de pantalla 2025-10-04 205035" src="https://github.com/user-attachments/assets/3f793f48-5009-4007-8e78-34d00fefd61a" />
 
@@ -177,9 +173,9 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Explanation:** It shows the user the campus' meeting points, calculates the closest one and the shortest route to it
 **Justification:** Improves UX through intuitive visual feedback and dynamic navigation, reducing cognitive load during stressful situations. It can also be very useful for people who want to know the emergency route prior to entering any building in the campus.
 
-<img width="557" height="534" alt="Captura de pantalla 2025-10-04 205035" src="https://github.com/user-attachments/assets/117907ee-129d-4e71-9849-e1ad82c8e12d" />
+<img width="300" height="400" alt="Captura de pantalla 2025-10-04 205035" src="https://github.com/user-attachments/assets/117907ee-129d-4e71-9849-e1ad82c8e12d" />
 
-<img width="287" height="184" alt="image" src="https://github.com/user-attachments/assets/ae4fea17-b81b-41f3-b462-e886c8cc1a4c" />
+<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/ae4fea17-b81b-41f3-b462-e886c8cc1a4c" />
 
 ---
 
