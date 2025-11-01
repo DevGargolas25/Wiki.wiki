@@ -6,7 +6,7 @@
 
 
 # 1. Ethics Video
-YouTube link: [▶️ Sprint 3 ethics video]()
+YouTube link: [▶️ Sprint 3 ethics video](https://youtu.be/kneqBNWFFis)
 
 
 # 2. Business Questions (BQs)
