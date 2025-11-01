@@ -199,9 +199,9 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Explanation:** Provides a shortcut from the home screen to the official Instagram of the Brigade, where people can find more information.  
 **Justification:** It creates a more connected and interactive user experience by integrating social media presence directly into the app interface, making it **easy** for the user to find external information.
 
-<img width="272" height="152" alt="image" src="https://github.com/user-attachments/assets/a39617e2-1081-4afe-88cd-e065adc6c34f" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/a39617e2-1081-4afe-88cd-e065adc6c34f" />
 
-<img width="1004" height="900" alt="Captura de pantalla 2025-10-04 204404" src="https://github.com/user-attachments/assets/18619bc0-251c-483b-aa23-6ed24de9223c" />
+<img width="500" height="450" alt="Captura de pantalla 2025-10-04 204404" src="https://github.com/user-attachments/assets/18619bc0-251c-483b-aa23-6ed24de9223c" />
 
 ---
 
@@ -227,9 +227,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Explanation:** The app integrates **Auth0** for secure authentication, managing login, token verification, and session control.  
 **Justification:** This feature ensures **secure access and identity verification**, protecting user data and controlling who can use the app. 
 
-![Imagen de WhatsApp 2025-10-04 a las 20 36 03_406f8da9](https://github.com/user-attachments/assets/2924cffc-2578-4a25-9663-48de5e708a8b)
-
-<img width="620" height="600" alt="image" src = "https://github.com/user-attachments/assets/2924cffc-2578-4a25-9663-48de5e708a8b">
+<img width="420" height="600" alt="image" src = "https://github.com/user-attachments/assets/2924cffc-2578-4a25-9663-48de5e708a8b">
 
 ---
 
