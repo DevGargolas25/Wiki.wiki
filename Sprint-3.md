@@ -173,9 +173,9 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Explanation:** It shows the user the campus' meeting points, calculates the closest one and the shortest route to it
 **Justification:** Improves UX through intuitive visual feedback and dynamic navigation, reducing cognitive load during stressful situations. It can also be very useful for people who want to know the emergency route prior to entering any building in the campus.
 
-<img width="300" height="400" alt="Captura de pantalla 2025-10-04 205035" src="https://github.com/user-attachments/assets/117907ee-129d-4e71-9849-e1ad82c8e12d" />
+<img width="450" height="300" alt="Captura de pantalla 2025-10-04 205035" src="https://github.com/user-attachments/assets/117907ee-129d-4e71-9849-e1ad82c8e12d" />
 
-<img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/ae4fea17-b81b-41f3-b462-e886c8cc1a4c" />
+<img width="450" height="300" alt="image" src="https://github.com/user-attachments/assets/ae4fea17-b81b-41f3-b462-e886c8cc1a4c" />
 
 ---
 
@@ -191,7 +191,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 **Explanation:** Displays a dynamic carousel on the Home screen with recommended videos, allowing users to easily explore relevant content of the app, displaying how many likes each video has.  
 **Justification:** It improves **usability and engagement**, making content discovery faster and visually attractive. 
 
-<img width="952" height="569" alt="Captura de pantalla 2025-10-04 204311" src="https://github.com/user-attachments/assets/34918a2c-a9f0-4ffe-91fe-b002fb154021" />
+<img width="700" height="550" alt="Captura de pantalla 2025-10-04 204311" src="https://github.com/user-attachments/assets/34918a2c-a9f0-4ffe-91fe-b002fb154021" />
 
 ---
 
@@ -223,7 +223,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 ---
 
-**Feature:** *Auth0 authentication (login and account creation)*  
+**Feature: 8** *Auth0 authentication (login and account creation)*  
 **Explanation:** The app integrates **Auth0** for secure authentication, managing login, token verification, and session control.  
 **Justification:** This feature ensures **secure access and identity verification**, protecting user data and controlling who can use the app. 
 
@@ -231,7 +231,7 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 ---
 
-**Feature 1:** *Emergency call button*  
+**Feature 9:** *Emergency call button*  
 **Explanation:** When the SOS button is pressed, the app automatically opens the phone’s **external calling app** to contact the medical center (its currently linked to one of our phone numbers to not disturb the actual medical center with developement trials).  
 **Justification:** It relies on an **external phone service**, integrating the system’s call functionality to provide an immediate real-world response.
 
