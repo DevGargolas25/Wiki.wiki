@@ -305,9 +305,9 @@ Take into account the app has 2 maps (one is the normal one, accessed through th
 |**Category**|**Description**|
 |-----------------|--------------------------|
 | **Event description** | User wants to see the map to check campus' meeting points|
-| **System response** | d |
-| **Possible Antipatterns** | , |
-| **Caching + Retrieving strategy** | , |
+| **System response** | The map stills displays, but only a few meters around the campus (it is being stored locally). The current location is still displayed, but it remains still, since it cannot continue to be tracked without internet. In the emergency map the same happens, and by default the location of the brigadier is the medical center |
+| **Possible Antipatterns** | 1, 4, 7 |
+| **Caching + Retrieving strategy** | Cache - Network failling, back to cache (1st map is fetched from internet, if connection is lost we go to the cache) |
 | **Storage Type** | d |
 | **Stored data type** | Key-value `<string, string>` |
 
