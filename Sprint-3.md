@@ -240,6 +240,14 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 ---
 
+**Feature: 10** *Brigadier chat*  
+**Explanation:** The app integrates OpenAi to connect to a prompt of chatGPT in order to respond specific questions regarind the application, the brigadier, and what to do during any emergency.
+**Justification:** This feature ensures **proper assistant for students and faculty** during any emergency
+
+<img width="420" height="600" alt="image" src = "https://github.com/user-attachments/assets/2924cffc-2578-4a25-9663-48de5e708a8b">
+
+---
+
 **Backend-Driven Features**
 Considering our data is stored in an external service, Firebase, we list all functionalities that in different ways connect to it. This functionalities would not work without internet, thus we planned for eventual connectivity scenarios to manage data during and after connectivity loss. 
 
