@@ -342,33 +342,25 @@ Take into account the app has 2 maps (one is the normal one, accessed through th
 | **System response** | The app shows the normal video catalog as regular (internet lost is notified, but videos still work) |
 | **Possible Antipatterns** | 1, 2, 4, 6|
 | **Caching + Retrieving strategy** | Cache then network - all videos are uploaded to cache when the app starts, thus a connection loss does not affect the videos; they are shown always from cache initially |
-| **Storage Type** | d|
-| **Stored data type** | JSON files |
+| **Storage Type** | mp4 videos are in cache - thumbnail are in |
+| **Stored data type** | JSON files (metadata, like title and likes) - mp4 (images and videos) |
 
 
-### EC scenario 7: d
+### EC scenario 7: Brigade IG page
 |**Category**|**Description**|
 |-----------------|--------------------------|
-| **Event description** | d|
-| **System response** | d  |
-| **Possible Antipatterns** | d|
-| **Caching + Retrieving strategy** | d |
-| **Storage Type** | d|
-| **Stored data type** | d`<string, string>` |
+| **Event description** | The user selects the "Learn more" button to find out more information about the student brigade|
+| **System response** | Because without internet one cannot access IG, the app would detect the connection loss and redirect to a new view page, where it notifies that internet was lost, and we would furtherly add more information about the brigade. |
+| **Possible Antipatterns** | 2, 3, 4, 6, 8|
+| **Caching + Retrieving strategy** | None was used |
+| **Storage Type** | None was used|
+| **Stored data type** | No data was stored|
 
 
-### EC scenario 8: d
-|**Category**|**Description**|
-|-----------------|--------------------------|
-| **Event description** | d|
-| **System response** | d  |
-| **Possible Antipatterns** | d|
-| **Caching + Retrieving strategy** | d |
-| **Storage Type** | d|
-| **Stored data type** | d`<string, string>` |
+### EC scenario 8: Authomatic call when reporting an emergency
+As described in features, we developed a system such that an authomatic call to the university's medical center is triggered when reportin an emergency. In this case it works perfectly with and without internet, thus we did not changed it. 
 
-
-### EC scenario 9: d
+### EC scenario 9: Back-end features
 |**Category**|**Description**|
 |-----------------|--------------------------|
 | **Event description** | d|
