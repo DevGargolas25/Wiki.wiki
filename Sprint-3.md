@@ -165,7 +165,11 @@ Considering data lives in **Firebase**, these features communicate through the *
 
 ![L1](https://github.com/user-attachments/assets/0ad123f1-42de-4671-863a-6d73221eb49a) 
 
+<img width="300" height="600" alt="Captura de pantalla 2025-10-04 205035" src="https://github.com/user-attachments/assets/0ad123f1-42de-4671-863a-6d73221eb49a" />
+
 ![L2](https://github.com/user-attachments/assets/3f793f48-5009-4007-8e78-34d00fefd61a)
+
+<img width="300" height="600" alt="Captura de pantalla 2025-10-04 205035" src="https://github.com/user-attachments/assets/3f793f48-5009-4007-8e78-34d00fefd61a" />
 
 ---
 
